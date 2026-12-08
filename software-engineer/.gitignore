@@ -1,5 +1,5 @@
-node_modules
-dist
-.tilde
+node_modules/
+tilde-build/
+dist/
+.env
 *.local
-/build
