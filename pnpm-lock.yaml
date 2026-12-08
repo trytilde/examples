@@ -9,14 +9,14 @@ importers:
   .:
     devDependencies:
       '@trytilde/agent':
-        specifier: 0.0.5
-        version: 0.0.5(@trytilde/cli@0.0.5)(ai@6.0.326(zod@4.6.7))(zod@4.6.7)
+        specifier: 0.0.7
+        version: 0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)
       '@trytilde/cli':
-        specifier: 0.0.5
-        version: 0.0.5
+        specifier: 0.0.7
+        version: 0.0.7
       '@trytilde/iac':
-        specifier: 0.0.5
-        version: 0.0.5
+        specifier: 0.0.7
+        version: 0.0.7
       '@types/node':
         specifier: 24.3.0
         version: 24.3.0
@@ -27,14 +27,11 @@ importers:
   agents/code-review-bot:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.5
-        version: 0.0.5(@trytilde/cli@0.0.5)(ai@6.0.326(zod@4.6.7))(zod@4.6.7)
+        specifier: 0.0.7
+        version: 0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.5
-        version: 0.0.5
-      ai:
-        specifier: 6.0.326
-        version: 6.0.326(zod@4.6.7)
+        specifier: 0.0.7
+        version: 0.0.7
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -49,14 +46,11 @@ importers:
   agents/customer-service:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.5
-        version: 0.0.5(@trytilde/cli@0.0.5)(ai@6.0.326(zod@4.6.7))(zod@4.6.7)
+        specifier: 0.0.7
+        version: 0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.5
-        version: 0.0.5
-      ai:
-        specifier: 6.0.326
-        version: 6.0.326(zod@4.6.7)
+        specifier: 0.0.7
+        version: 0.0.7
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -74,11 +68,8 @@ importers:
   agents/hello-world-agent:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.5
-        version: 0.0.5(@trytilde/cli@0.0.5)(ai@6.0.326(zod@4.6.7))(zod@4.6.7)
-      ai:
-        specifier: 6.0.326
-        version: 6.0.326(zod@4.6.7)
+        specifier: 0.0.7
+        version: 0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -93,14 +84,11 @@ importers:
   agents/sales:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.5
-        version: 0.0.5(@trytilde/cli@0.0.5)(ai@6.0.326(zod@4.6.7))(zod@4.6.7)
+        specifier: 0.0.7
+        version: 0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.5
-        version: 0.0.5
-      ai:
-        specifier: 6.0.326
-        version: 6.0.326(zod@4.6.7)
+        specifier: 0.0.7
+        version: 0.0.7
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -118,14 +106,11 @@ importers:
   agents/software-engineer:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.5
-        version: 0.0.5(@trytilde/cli@0.0.5)(ai@6.0.326(zod@4.6.7))(zod@4.6.7)
+        specifier: 0.0.7
+        version: 0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.5
-        version: 0.0.5
-      ai:
-        specifier: 6.0.326
-        version: 6.0.326(zod@4.6.7)
+        specifier: 0.0.7
+        version: 0.0.7
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -463,58 +448,56 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@trytilde/agent@0.0.5':
-    resolution: {integrity: sha512-drNdNKxF3HrqOKvZLBSW7+wHQN1+T5OW7iO77YCcdfgIe1o9YMph5ZSzqwT6//knyvwYnznUkjpTC4dgKWQ95g==}
+  '@trytilde/agent@0.0.7':
+    resolution: {integrity: sha512-24shu8CVA+F64xjkeASKqeFQ6tmkKC7UZFxsZ/FRBFt8/3f2e8FzzTs0H54WqPO9W/CV/TXtLrCg0ntUNwXWfw==}
     hasBin: true
-    peerDependencies:
-      ai: ^6.0.280
 
-  '@trytilde/cli-darwin-arm64@0.0.5':
-    resolution: {integrity: sha512-FFO54E3F7FurElzjHTq1mzCR+qz+S4yUa2baSuz6M2sS6lqZn4N0a4KwLz+RGw3Vvagc3zrs/qFwsinzerG4+g==}
+  '@trytilde/cli-darwin-arm64@0.0.7':
+    resolution: {integrity: sha512-vGygeQOmIRY5277eDun8roL5zh/+e50KfI2PzoSa/aTJ3sj2YysXaHO0PRziBo0SeePYk4exun7T7a+4+L1Mow==}
     cpu: [arm64]
     os: [darwin]
 
-  '@trytilde/cli-darwin-x64@0.0.5':
-    resolution: {integrity: sha512-EdXBxR4lkCpklDclkTVJisStT1HVaK/GJxBX4w8lf9d9b37mjhmw9lwu4DtfiwfgztlPrhP91kPr7CAOgbTRCg==}
+  '@trytilde/cli-darwin-x64@0.0.7':
+    resolution: {integrity: sha512-xrKFFvZlvU9BmlRUdsj3115j9vCu/gdujSzxNnMSFEYIScjqR3gz0qEMiRxr8dNk0qRdi7DIGWEjOV03phxBMw==}
     cpu: [x64]
     os: [darwin]
 
-  '@trytilde/cli-linux-arm64@0.0.5':
-    resolution: {integrity: sha512-2hWxVi8d9oXnkcCrU/L7mDk1frqzeGTUmN0r50XArAEJNUD+PCcnl/MIHR2DfK2UTo6f2ZKqVs2JSlX/lvKdrg==}
+  '@trytilde/cli-linux-arm64@0.0.7':
+    resolution: {integrity: sha512-klUZnzddtiEnpr2a4pH0KJuU7/IsWOj6OtDoHEO7VMygL8f6RX5oVwhcvpr36gQwNSI3iEouepugVZdt1fHDGQ==}
     cpu: [arm64]
     os: [linux]
 
-  '@trytilde/cli-linux-x64@0.0.5':
-    resolution: {integrity: sha512-rxRSB6WNvuOZqNFLpKT0unePGI5fhGRD1081EFxWwm/S3Kv4wWLM4AH2+L7KoXbZQgS3fZqTchEnLGZR3PPFYA==}
+  '@trytilde/cli-linux-x64@0.0.7':
+    resolution: {integrity: sha512-FOYf9Er8h56hFGnNL6UcuOTPKYjhP0KXP4G1d07s70qPlHUP7JDFnvsl0xHACfnFRkO7J2ULnm4ibWUYA/lpdg==}
     cpu: [x64]
     os: [linux]
 
-  '@trytilde/cli-win32-x64@0.0.5':
-    resolution: {integrity: sha512-eSS88rYb2ZGz4D3CTfJy7FxV8zNaVp+fwKXxJrkoQ956EwhW/Z51wfDcsROYxJVHRF0whX3WnLxieR8n2icgig==}
+  '@trytilde/cli-win32-x64@0.0.7':
+    resolution: {integrity: sha512-7HguxPdmUGbauVOvqFTiByd0rlmmsNUKd71XjH6e1Q+QSL4w3WZ+h7hGDvT6mB581cxilZAY1mrJTRhNsB+O2Q==}
     cpu: [x64]
     os: [win32]
 
-  '@trytilde/cli@0.0.5':
-    resolution: {integrity: sha512-n1vFNWyOe+XfTesNbI4vsDKVeqNhmhMcQPpwcxHJvX+mIhhdATKOKpm5W3nEC1urk1KBlEnsE9/ix/o0+IxqGw==}
+  '@trytilde/cli@0.0.7':
+    resolution: {integrity: sha512-1kaXIUCgHgTG7Lqg2YR0xOu8/IRuYflbee7/KawkxA0vTb8BKCNAgS9bG1ILGhB6gmo+YF+FvWh64M9VtRua6Q==}
     engines: {node: '>=20'}
     hasBin: true
 
-  '@trytilde/contracts@0.0.5':
-    resolution: {integrity: sha512-uQt5jPcyWqpJD3BLQuigJ36rthnNsT8MyhxW/MO6uDXZyLSnUn4ycIAx6twp8mgoUYr3edY/yUitZeN+iFw1iQ==}
+  '@trytilde/contracts@0.0.7':
+    resolution: {integrity: sha512-b4611JXskccU3qtff828g2RLkaimTlIL8Z4i/IoblZK9cKu9WzRkjVw+wbxRdHRJaoCaOs2mn92az0XAeo+nNA==}
 
-  '@trytilde/iac@0.0.5':
-    resolution: {integrity: sha512-l5JmO11e73CmuciAJSbINUr0igZMtfimPW2rpNyC6+G2XVrgwGnW0D5TR07dAaR+IWou/LyywY0nanxGdbNRZg==}
+  '@trytilde/iac@0.0.7':
+    resolution: {integrity: sha512-f6YYAUg3imCdtTKvEYGtdARI3ypPDyb/uuyVQws48PhR/QLYVIhrfRqzLgeLFuPxO6Y51uCxf2w5kG+MxRrh6g==}
 
-  '@trytilde/sdk-vercel-ai-node@0.0.5':
-    resolution: {integrity: sha512-iRwmOHfB3strdyZkGr0MFpFo744U4KuIGQqON6+maAtyXaqh10E61I9JZMou93qMwugpSowILiPmWoP9azSpmA==}
+  '@trytilde/sdk-vercel-ai-node@0.0.7':
+    resolution: {integrity: sha512-XLnRQyPv9BN6WHuLIP8XOThgBIJf4cJl84t/rkooGTXsJ0xZ7ivY36jkNPZ508AZaaxVM/d2I700G7uuCus2MA==}
     peerDependencies:
       ai: ^6.0.280
 
-  '@trytilde/sdk@0.0.5':
-    resolution: {integrity: sha512-55zX7K/MnVDaM6p3jupLC+1iXNmgc/1Ij2vwAqcq5swW2wngx6kSnBhGuvc8c6wq36KA/8csDjdYCn8NvcW6pA==}
+  '@trytilde/sdk@0.0.7':
+    resolution: {integrity: sha512-qXCPjiKFSH+jbTlqQTW96vAfGqAKnLyODgTjhua96Jtm6UFwN9UgXGUXDrodvtk/6aDuR2hqxD4pO92425LuzQ==}
     hasBin: true
     peerDependencies:
-      '@trytilde/cli': 0.0.5
+      '@trytilde/cli': 0.0.7
       zod: ^4.6.1
 
   '@types/node@24.3.0':
@@ -813,57 +796,57 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@trytilde/agent@0.0.5(@trytilde/cli@0.0.5)(ai@6.0.326(zod@4.6.7))(zod@4.6.7)':
+  '@trytilde/agent@0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)':
     dependencies:
       '@ai-sdk/anthropic': 3.0.146(zod@4.6.7)
       '@ai-sdk/openai': 3.0.147(zod@4.6.7)
-      '@trytilde/iac': 0.0.5
-      '@trytilde/sdk': 0.0.5(@trytilde/cli@0.0.5)(zod@4.6.7)
-      '@trytilde/sdk-vercel-ai-node': 0.0.5(@trytilde/cli@0.0.5)(ai@6.0.326(zod@4.6.7))(zod@4.6.7)
+      '@trytilde/iac': 0.0.7
+      '@trytilde/sdk': 0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)
+      '@trytilde/sdk-vercel-ai-node': 0.0.7(@trytilde/cli@0.0.7)(ai@6.0.326(zod@4.6.7))(zod@4.6.7)
       ai: 6.0.326(zod@4.6.7)
       xlsx: https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz
     transitivePeerDependencies:
       - '@trytilde/cli'
       - zod
 
-  '@trytilde/cli-darwin-arm64@0.0.5':
+  '@trytilde/cli-darwin-arm64@0.0.7':
     optional: true
 
-  '@trytilde/cli-darwin-x64@0.0.5':
+  '@trytilde/cli-darwin-x64@0.0.7':
     optional: true
 
-  '@trytilde/cli-linux-arm64@0.0.5':
+  '@trytilde/cli-linux-arm64@0.0.7':
     optional: true
 
-  '@trytilde/cli-linux-x64@0.0.5':
+  '@trytilde/cli-linux-x64@0.0.7':
     optional: true
 
-  '@trytilde/cli-win32-x64@0.0.5':
+  '@trytilde/cli-win32-x64@0.0.7':
     optional: true
 
-  '@trytilde/cli@0.0.5':
+  '@trytilde/cli@0.0.7':
     optionalDependencies:
-      '@trytilde/cli-darwin-arm64': 0.0.5
-      '@trytilde/cli-darwin-x64': 0.0.5
-      '@trytilde/cli-linux-arm64': 0.0.5
-      '@trytilde/cli-linux-x64': 0.0.5
-      '@trytilde/cli-win32-x64': 0.0.5
+      '@trytilde/cli-darwin-arm64': 0.0.7
+      '@trytilde/cli-darwin-x64': 0.0.7
+      '@trytilde/cli-linux-arm64': 0.0.7
+      '@trytilde/cli-linux-x64': 0.0.7
+      '@trytilde/cli-win32-x64': 0.0.7
 
-  '@trytilde/contracts@0.0.5':
+  '@trytilde/contracts@0.0.7':
     dependencies:
       '@bufbuild/protobuf': 2.14.1
 
-  '@trytilde/iac@0.0.5': {}
+  '@trytilde/iac@0.0.7': {}
 
-  '@trytilde/sdk-vercel-ai-node@0.0.5(@trytilde/cli@0.0.5)(ai@6.0.326(zod@4.6.7))(zod@4.6.7)':
+  '@trytilde/sdk-vercel-ai-node@0.0.7(@trytilde/cli@0.0.7)(ai@6.0.326(zod@4.6.7))(zod@4.6.7)':
     dependencies:
-      '@trytilde/sdk': 0.0.5(@trytilde/cli@0.0.5)(zod@4.6.7)
+      '@trytilde/sdk': 0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)
       ai: 6.0.326(zod@4.6.7)
     transitivePeerDependencies:
       - '@trytilde/cli'
       - zod
 
-  '@trytilde/sdk@0.0.5(@trytilde/cli@0.0.5)(zod@4.6.7)':
+  '@trytilde/sdk@0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)':
     dependencies:
       '@bufbuild/protobuf': 2.14.1
       '@connectrpc/connect': 2.2.0(@bufbuild/protobuf@2.14.1)
@@ -877,8 +860,8 @@ snapshots:
       '@opentelemetry/sdk-logs': 0.222.0(@opentelemetry/api@1.10.0)
       '@opentelemetry/sdk-trace-base': 2.12.0(@opentelemetry/api@1.10.0)
       '@opentelemetry/sdk-trace-node': 2.12.0(@opentelemetry/api@1.10.0)
-      '@trytilde/cli': 0.0.5
-      '@trytilde/contracts': 0.0.5
+      '@trytilde/cli': 0.0.7
+      '@trytilde/contracts': 0.0.7
       zod: 4.6.7
 
   '@types/node@24.3.0':

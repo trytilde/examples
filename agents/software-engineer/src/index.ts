@@ -11,7 +11,8 @@
  * link that creates it. Rename the references below to your own connections' names.
  */
 import { defineAgent, serve } from "@trytilde/agent";
-import { blueprint, connection, egress, github, sentry, type Routine } from "@trytilde/iac";
+import { egress, sandbox, type Routine } from "@trytilde/iac";
+import { connection, github, sentry } from "@trytilde/iac/connections";
 
 /** The repository it fixes, as `owner/name`. Change this to yours. */
 const repository = "acme/api";
@@ -30,7 +31,7 @@ const errors = sentry.ref("sentry", { type: "token" });
  * App's token and allows this grant and nothing more: this repository, branches named
  * `sentry/*` (never the default branch), and pull requests.
  */
-const sandbox = blueprint({
+const workspace = sandbox({
   name: "software-engineer",
   // Tilde Cloud's managed sandbox, which every team has. On self-hosted Tilde: an E2B or Modal
   // connection (`e2b.ref("<name>")`) and one of its templates.
@@ -82,7 +83,7 @@ export const agent = defineAgent({
   ],
   // Gives it the sandbox tools: exec, exec_output, read_file, write_file, edit_file, apply_patch,
   // list_dir, glob and grep.
-  sandbox,
+  sandbox: workspace,
   routines: [fixSentryIssue],
 });
 export const handler = serve(agent);

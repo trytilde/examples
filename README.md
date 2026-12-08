@@ -68,7 +68,7 @@ Check your changes without contacting Tilde:
 
 ```sh
 pnpm -r exec tsc --noEmit                 # type-check every agent
-tilde build --agent sales                 # what a deploy would publish, into tilde-build/
+tilde build                               # what a deploy would publish, into tilde-build/
 ```
 
 ## Add an agent

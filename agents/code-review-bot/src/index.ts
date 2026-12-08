@@ -11,7 +11,8 @@
  * link that creates it. Rename the reference below to your own connection's name.
  */
 import { defineAgent, serve } from "@trytilde/agent";
-import { blueprint, connection, egress, github, type Routine } from "@trytilde/iac";
+import { egress, sandbox, type Routine } from "@trytilde/iac";
+import { connection, github } from "@trytilde/iac/connections";
 
 /** The code: a GitHub App installed on the repositories it reviews, connected in Tilde as `github/github`. */
 const code = github.ref("github", { type: "github_app" });
@@ -25,7 +26,7 @@ const mention = "@code-review-bot";
  * grant has no `push` and no `pull_requests`, so the sandbox can only read; the review is
  * written with the GitHub tools.
  */
-const sandbox = blueprint({
+const workspace = sandbox({
   name: "code-review-bot",
   // Tilde Cloud's managed sandbox, which every team has. On self-hosted Tilde: an E2B or Modal
   // connection (`modal.ref("<name>")`) and one of its images.
@@ -99,7 +100,7 @@ export const agent = defineAgent({
   ],
   // Gives it the sandbox tools: exec, exec_output, read_file, write_file, edit_file, apply_patch,
   // list_dir, glob and grep.
-  sandbox,
+  sandbox: workspace,
   routines: [reviewOpened, reviewReady, answerComment],
 });
 export const handler = serve(agent);

@@ -10,7 +10,8 @@
  * link that creates it. Rename the references below to your own connections' names.
  */
 import { defineAgent, serve, tool } from "@trytilde/agent";
-import { hubspot, tavily, type Routine } from "@trytilde/iac";
+import type { Routine } from "@trytilde/iac";
+import { hubspot, tavily } from "@trytilde/iac/connections";
 import { z } from "zod";
 
 /** The CRM: HubSpot's hosted MCP server, connected in Tilde as `hubspot/hubspot`. */

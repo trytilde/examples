@@ -25,7 +25,4 @@ jobs:
         run: pnpm exec tsc --noEmit && pnpm -r exec tsc --noEmit
       # What `tilde deploy` would publish for each agent, contacting no server.
       - name: Build every agent
-        run: |
-          for agent in agents/*/; do
-            pnpm exec tilde build --agent "$(basename "$agent")" --out "tilde-build/$(basename "$agent")"
-          done
+        run: pnpm exec tilde build
