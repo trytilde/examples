@@ -1,0 +1,95 @@
+/**
+ * A sales agent in one file: what Tilde's registry holds for it and how it runs. The folder is
+ * the agent: `prompts/instructions.md` is its system prompt and `skills/` its skills.
+ *
+ * It qualifies an inbound lead: looks the person up in HubSpot, researches the company on the
+ * web, scores the fit with `scoreLead`, drafts a reply and logs the result on the contact.
+ * It drafts and never sends: a person sends the reply.
+ *
+ * Connections are referenced, never created: `tilde deploy --dry-run` lists a missing one with a
+ * link that creates it. Rename the references below to your own connections' names.
+ */
+import { defineAgent, serve, tool } from "@trytilde/agent";
+import type { Routine } from "@trytilde/iac";
+import { hubspot, tavily } from "@trytilde/iac/connections";
+import { z } from "zod";
+
+/** The CRM: HubSpot's hosted MCP server, connected in Tilde as `hubspot/hubspot`. */
+const crm = hubspot.ref("hubspot");
+/** Web research, connected in Tilde as `tavily/tavily`. */
+const web = tavily.ref("tavily");
+
+/** Your ideal customer, as numbers. Change these to your own market. */
+const fit = {
+  employees: { min: 20, max: 2000 },
+  industries: ["software", "fintech", "healthcare", "logistics"],
+  seniorTitles: ["founder", "chief", "cto", "ceo", "coo", "vp", "head", "director"],
+};
+
+/**
+ * The score is arithmetic, so it is code and not the model's guess: the same lead always gets
+ * the same score, and the reasons say which rule gave each point.
+ */
+const scoreLead = tool({
+  name: "scoreLead",
+  description:
+    "Score how well a lead fits the ideal customer, from what you found about them. Call it once you know the company's size and industry and the person's title; pass null for what you could not find.",
+  summary: "Scored the lead",
+  input: z.object({
+    employees: z.number().int().positive().nullable().describe("Company headcount"),
+    industry: z.string().nullable().describe("The company's industry, one or two words"),
+    title: z.string().nullable().describe("The person's job title"),
+    askedForDemo: z.boolean().describe("Whether their message asks for a demo, pricing or a call"),
+    usesCompetitor: z.boolean().describe("Whether they say they use, or are leaving, a competing product"),
+  }),
+  execute: ({ employees, industry, title, askedForDemo, usesCompetitor }) => {
+    const reasons: string[] = [];
+    let score = 0;
+    const add = (points: number, reason: string) => {
+      score += points;
+      reasons.push(`+${points} ${reason}`);
+    };
+    if (employees !== null && employees >= fit.employees.min && employees <= fit.employees.max) add(30, `${employees} employees is in range`);
+    if (industry && fit.industries.some((name) => industry.toLowerCase().includes(name))) add(20, `${industry} is a target industry`);
+    if (title && fit.seniorTitles.some((word) => title.toLowerCase().includes(word))) add(20, `${title} can decide`);
+    if (askedForDemo) add(20, "asked for a demo, pricing or a call");
+    if (usesCompetitor) add(10, "uses a competing product");
+    const unknown = [employees === null && "headcount", !industry && "industry", !title && "title"].filter(Boolean);
+    return {
+      score,
+      tier: score >= 70 ? "hot" : score >= 40 ? "warm" : "cold",
+      reasons,
+      unknown,
+    };
+  },
+});
+
+/**
+ * Created disabled: turn it on in Tilde (the agent's Routines tab) once the agent's replies read
+ * the way you want. Add `enabled: true` here to have the deploy turn it on.
+ */
+const followUp: Routine = {
+  name: "Follow up",
+  cron: "0 8 * * 1-5",
+  threadTitle: "Follow-ups",
+  prompt:
+    "Find the contacts you qualified as hot or warm in the last 14 days that have had no reply or activity for 3 days. For each, read the `write-the-reply` skill and draft one short follow-up. List the drafts here, most promising first, and log each on its contact. Send nothing.",
+};
+
+export const agent = defineAgent({
+  key: "sales",
+  name: "Sales",
+  description: "Qualifies inbound leads, drafts the reply and logs both in the CRM.",
+  model: "anthropic/claude-sonnet-5.5",
+  maxSteps: 30,
+  capabilities: { threadRead: true, toolsInvoke: "all" },
+  concurrency: "queue",
+  tools: [
+    scoreLead,
+    // HubSpot's tools come from its MCP server, so their names are checked by the deploy, not by TypeScript.
+    crm.untypedTools("search_crm_objects", "get_crm_objects", "manage_crm_objects", "search_owners"),
+    web.tools("search", "extract"),
+  ],
+  routines: [followUp],
+});
+export const handler = serve(agent);

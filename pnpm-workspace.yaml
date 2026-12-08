@@ -1,0 +1,5 @@
+# One workspace, one lockfile: every agent is a package in agents/.
+packages:
+  - agents/*
+onlyBuiltDependencies:
+  - esbuild
