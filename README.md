@@ -11,9 +11,8 @@ is an agent written with `defineAgent`, and `tilde deploy` from the root deploys
 | [`software-engineer`](./agents/software-engineer) | Fixes the bugs Sentry reports: reproduces and fixes the fault in a sandbox and opens a pull request. A person merges. | GitHub (a GitHub App that may push) and Sentry (an internal integration's token) connections, a sandbox |
 | [`code-review-bot`](./agents/code-review-bot) | Reviews pull requests when they open or when a comment mentions it: inline P0-P2 findings and a summary. It never approves or merges. | A GitHub connection (a GitHub App), a sandbox |
 
-All of them run `anthropic/claude-sonnet-5.5` on Tilde's managed inference (Tilde Cloud), and the
-sandbox is Tilde Cloud's own. Each agent's README says what to change on self-hosted Tilde and
-lists the setup steps the code cannot do for you.
+All of them run `anthropic/claude-sonnet-5.5` on Tilde Cloud's managed inference, and the sandbox
+is Tilde Cloud's own. Each agent's README lists the setup steps the code cannot do for you.
 
 ## Layout
 
