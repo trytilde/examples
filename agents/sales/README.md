@@ -50,7 +50,3 @@ replacing our current tool, can we see a demo next week?" dana@example.com`
 - **Drafts in the inbox:** add `googleMail.ref("<name>").tools("google_mail_create_draft")` and
   tell the agent to save each draft there. Leave `google_mail_send_email` out unless you want it
   to send.
-
-## Licence
-
-Apache-2.0: see [LICENSE](./LICENSE).

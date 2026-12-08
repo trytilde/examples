@@ -79,5 +79,4 @@ Copy `agents/hello-world-agent` to `agents/<key>`, then set `name` in its `packa
 
 ## Licence
 
-`sales`, `customer-service` and `software-engineer` are Apache-2.0 (each has its `LICENSE`), like
-the Tilde SDKs they embed. The rest of the repository is MIT: see [LICENSE](./LICENSE).
+MIT: see [LICENSE](./LICENSE).

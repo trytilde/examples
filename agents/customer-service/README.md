@@ -48,7 +48,3 @@ explains the policy, asks for the order number and escalates) and `How do I expo
   `slack.ref("<name>").tools("slack_post_message")` to `tools` and a line to
   `skills/escalate/SKILL.md` saying where to post.
 - **Who may talk to it:** `channels` in `src/index.ts`. `public` is anyone the channel delivers.
-
-## Licence
-
-Apache-2.0: see [LICENSE](./LICENSE).

@@ -85,7 +85,3 @@ the routine.
 - **Watching CI:** add `github_list_check_runs_for_ref` and `github_get_workflow_run_logs` to
   the GitHub tools and a step to `skills/open-the-pull-request/SKILL.md` that waits for the
   checks and fixes what fails.
-
-## Licence
-
-Apache-2.0: see [LICENSE](./LICENSE).
