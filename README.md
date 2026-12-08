@@ -1,50 +1,83 @@
-# Tilde Agent Examples
+# Tilde examples
 
-Production-oriented examples for building agents with Tilde.
+Example agents for [Tilde](https://trytilde.ai), as one Tilde project: every folder in `agents/`
+is an agent written with `defineAgent`, and `tilde deploy` from the root deploys them all.
 
-Each top-level folder is an independent project with its own dependencies,
-application code, Tilde state, setup guide, and deployment instructions.
-
-| Example | What it demonstrates |
-| --- | --- |
-| [`sales`](./sales) | Starting agent. Qualifies an inbound lead: looks it up in HubSpot, researches the company, scores the fit in code, drafts the reply and logs it. A person sends. |
-| [`customer-service`](./customer-service) | Starting agent. Answers support questions from skills and a Tilde wiki, and hands over to a person when it is not sure. |
-| [`software-engineer`](./software-engineer) | Starting agent. Fixes the bugs Sentry reports: a new Sentry issue starts it, it reproduces and fixes the fault in a sandbox with the repository cloned, and opens a pull request. A person merges. |
-| [`hello-world-agent`](./hello-world-agent) | Minimal signed ChatKit agent with Next.js, the Vercel AI SDK, and a Vercel UI channel. |
-| [`code-review-bot`](./code-review-bot) | GitHub-triggered pull request reviews with Vercel AI SDK, Tilde MCP, GitHub reverse proxying, and an ephemeral Modal sandbox. |
-| [`sentry-remediation-bot`](./sentry-remediation-bot) | Sentry issue signals routed to one per-issue ChatKit session that fixes the repository in Modal, opens a GitHub PR, and links it back to Sentry. |
-
-The examples intentionally keep application code separate. You can copy one
-folder without adopting a monorepo or workspace layout.
-
-## Starting agents
-
-`sales`, `customer-service` and `software-engineer` are written with `defineAgent`
-and deployed with the Tilde CLI. They use pnpm and commit their `pnpm-lock.yaml`.
-
-| Example | Connections | Model |
+| Agent | What it does | What it needs |
 | --- | --- | --- |
-| `sales` | HubSpot, Tavily | `anthropic/claude-sonnet-5.5` on Tilde's managed inference |
-| `customer-service` | None (optional: a Tilde wiki, a Slack or WhatsApp channel) | `anthropic/claude-sonnet-5.5` on Tilde's managed inference |
-| `software-engineer` | GitHub (a GitHub App that may push), Sentry (an internal integration's token), a sandbox (Tilde Cloud's own, or E2B or Modal) | `anthropic/claude-sonnet-5.5` on Tilde's managed inference |
+| [`hello-world-agent`](./agents/hello-world-agent) | The smallest agent: a model and a system prompt, in its own Tilde chat. | Nothing |
+| [`sales`](./agents/sales) | Qualifies an inbound lead: looks it up in HubSpot, researches the company, scores the fit in code, drafts the reply and logs it. A person sends. | HubSpot and Tavily connections |
+| [`customer-service`](./agents/customer-service) | Answers support questions from skills and a Tilde wiki, and hands over to a person when it is not sure. | Nothing (optional: a Tilde wiki, a Slack or WhatsApp channel) |
+| [`software-engineer`](./agents/software-engineer) | Fixes the bugs Sentry reports: reproduces and fixes the fault in a sandbox and opens a pull request. A person merges. | GitHub (a GitHub App that may push) and Sentry (an internal integration's token) connections, a sandbox |
+| [`code-review-bot`](./agents/code-review-bot) | Reviews pull requests when they open or when a comment mentions it: inline P0-P2 findings and a summary. It never approves or merges. | A GitHub connection (a GitHub App), a sandbox |
+
+All of them run `anthropic/claude-sonnet-5.5` on Tilde's managed inference (Tilde Cloud), and the
+sandbox is Tilde Cloud's own. Each agent's README says what to change on self-hosted Tilde and
+lists the setup steps the code cannot do for you.
+
+## Layout
+
+```
+tilde.config.ts        the project: names the team its agents belong to (optional)
+package.json           the workspace's tools: the Tilde CLI and TypeScript
+pnpm-workspace.yaml    one workspace and one lockfile; every agents/* folder is a package
+agents/<key>/          one agent
+  src/index.ts         the agent: its model, tools, sandbox, routines and channels
+  prompts/             instructions.md is its system prompt
+  skills/              its skills
+  package.json         its dependencies; depending on @trytilde/agent makes the folder an agent
+```
+
+## Use it
+
+You need Node.js 22 or newer and pnpm 10.
 
 ```sh
 npm install -g @trytilde/cli      # the tilde command
 tilde login                       # approve this machine in the browser
 
-cp -r sales ../my-agent && cd ../my-agent     # or fork the repository and work in the folder
+git clone https://github.com/trytilde/examples.git && cd examples
 pnpm install
-
-tilde deploy --dry-run            # the plan, and a link for every connection that is missing
-tilde deploy                      # create the agent and run its code hosted by Tilde
-tilde dev --url https://api.trytilde.ai --name "Sales"    # then run local code as that agent
 ```
 
-`tilde dev` runs your local code as an agent that already exists, so deploy once
-first. `tilde build` writes what a deploy would publish to `tilde-build/` without
-contacting Tilde. `software-engineer` has three setup steps
-of its own (the repository's name, the GitHub App's push permission and Sentry's webhook):
-see [its README](./software-engineer/README.md).
+Deploy one agent from its folder:
 
-These three folders are Apache-2.0 (each has its `LICENSE`), like the Tilde SDKs
-they embed. The rest of the repository is under the root [LICENSE](./LICENSE).
+```sh
+cd agents/sales
+tilde deploy --dry-run            # the plan, and a link for every connection that is missing
+tilde deploy                      # create the agent and run its code hosted by Tilde
+```
+
+Or all of them from the root, in one apply:
+
+```sh
+tilde deploy --dry-run
+tilde deploy
+```
+
+A missing connection blocks the whole apply, so from the root every agent's connections must
+exist first. Delete the folders of the agents you do not want.
+
+Run one locally, as an agent that already exists (so deploy it once first):
+
+```sh
+cd agents/sales
+tilde dev --url https://api.trytilde.ai --name "Sales"
+```
+
+Check your changes without contacting Tilde:
+
+```sh
+pnpm -r exec tsc --noEmit                 # type-check every agent
+tilde build --agent sales                 # what a deploy would publish, into tilde-build/
+```
+
+## Add an agent
+
+Copy `agents/hello-world-agent` to `agents/<key>`, then set `name` in its `package.json` and
+`key` and `name` in its `src/index.ts`. Run `pnpm install`.
+
+## Licence
+
+`sales`, `customer-service` and `software-engineer` are Apache-2.0 (each has its `LICENSE`), like
+the Tilde SDKs they embed. The rest of the repository is MIT: see [LICENSE](./LICENSE).

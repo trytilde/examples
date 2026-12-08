@@ -1,5 +1,0 @@
-node_modules/
-tilde-build/
-dist/
-.env
-*.local

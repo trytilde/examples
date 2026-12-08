@@ -1,0 +1,16 @@
+{
+  "name": "tilde-example-hello-world-agent",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@trytilde/agent": "0.0.5",
+    "ai": "6.0.326"
+  },
+  "devDependencies": {
+    "@types/node": "24.3.0",
+    "esbuild": "0.25.12",
+    "typescript": "5.9.3"
+  }
+}
