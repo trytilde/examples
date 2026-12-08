@@ -1,0 +1,11 @@
+{
+  "name": "factory-tests",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.0",
+    "@trytilde/iac": "0.0.1",
+    "@types/node": "24.3.0",
+    "typescript": "5.9.3"
+  }
+}

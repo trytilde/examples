@@ -1,0 +1,16 @@
+# One workspace, one lockfile: the ontology and its spaces (what `tilde deploy` builds:
+# `ontologies/<name>/` and `ontologies/<name>/spaces/`), the agents and the tests.
+packages:
+  - ontologies/*
+  - ontologies/*/spaces
+  - agents/*
+  - test
+onlyBuiltDependencies:
+  - esbuild
+ignoredBuiltDependencies:
+  - "@parcel/watcher"
+# One protobuf and Connect runtime for the spaces and chat-ui, so generated messages are typed alike.
+overrides:
+  "@bufbuild/protobuf": 2.17.0
+  "@connectrpc/connect": 2.3.0
+  "@connectrpc/connect-web": 2.3.0
