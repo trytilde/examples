@@ -32,5 +32,5 @@ you think the score is wrong for this lead, say why in your answer beside it.
 ## Lead status in the CRM
 
 Set the contact's lead status from the tier: hot is `OPEN_DEAL`, warm is `IN_PROGRESS`, cold is
-`UNQUALIFIED`. Read the property's allowed values first if the write is refused: a HubSpot
-account may have renamed them.
+`UNQUALIFIED`. Those are HubSpot's default values: another CRM names them differently, and an
+account may have renamed them. Read the property's allowed values first if the write is refused.

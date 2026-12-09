@@ -24,6 +24,44 @@ importers:
         specifier: 5.9.3
         version: 5.9.3
 
+  agents/bug-triage:
+    dependencies:
+      '@trytilde/agent':
+        specifier: 0.0.7
+        version: 0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)
+      '@trytilde/iac':
+        specifier: 0.0.7
+        version: 0.0.7
+    devDependencies:
+      '@types/node':
+        specifier: 24.3.0
+        version: 24.3.0
+      esbuild:
+        specifier: 0.25.12
+        version: 0.25.12
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
+  agents/ci-triage:
+    dependencies:
+      '@trytilde/agent':
+        specifier: 0.0.7
+        version: 0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)
+      '@trytilde/iac':
+        specifier: 0.0.7
+        version: 0.0.7
+    devDependencies:
+      '@types/node':
+        specifier: 24.3.0
+        version: 24.3.0
+      esbuild:
+        specifier: 0.25.12
+        version: 0.25.12
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
   agents/code-review-bot:
     dependencies:
       '@trytilde/agent':
@@ -81,6 +119,104 @@ importers:
         specifier: 5.9.3
         version: 5.9.3
 
+  agents/inbox-triage:
+    dependencies:
+      '@trytilde/agent':
+        specifier: 0.0.7
+        version: 0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)
+      '@trytilde/iac':
+        specifier: 0.0.7
+        version: 0.0.7
+    devDependencies:
+      '@types/node':
+        specifier: 24.3.0
+        version: 24.3.0
+      esbuild:
+        specifier: 0.25.12
+        version: 0.25.12
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
+  agents/meeting-prep:
+    dependencies:
+      '@trytilde/agent':
+        specifier: 0.0.7
+        version: 0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)
+      '@trytilde/iac':
+        specifier: 0.0.7
+        version: 0.0.7
+    devDependencies:
+      '@types/node':
+        specifier: 24.3.0
+        version: 24.3.0
+      esbuild:
+        specifier: 0.25.12
+        version: 0.25.12
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
+  agents/pr-digest:
+    dependencies:
+      '@trytilde/agent':
+        specifier: 0.0.7
+        version: 0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)
+      '@trytilde/iac':
+        specifier: 0.0.7
+        version: 0.0.7
+    devDependencies:
+      '@types/node':
+        specifier: 24.3.0
+        version: 24.3.0
+      esbuild:
+        specifier: 0.25.12
+        version: 0.25.12
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
+  agents/release-notes:
+    dependencies:
+      '@trytilde/agent':
+        specifier: 0.0.7
+        version: 0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)
+      '@trytilde/iac':
+        specifier: 0.0.7
+        version: 0.0.7
+    devDependencies:
+      '@types/node':
+        specifier: 24.3.0
+        version: 24.3.0
+      esbuild:
+        specifier: 0.25.12
+        version: 0.25.12
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
+  agents/research-assistant:
+    dependencies:
+      '@trytilde/agent':
+        specifier: 0.0.7
+        version: 0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)
+      '@trytilde/iac':
+        specifier: 0.0.7
+        version: 0.0.7
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+    devDependencies:
+      '@types/node':
+        specifier: 24.3.0
+        version: 24.3.0
+      esbuild:
+        specifier: 0.25.12
+        version: 0.25.12
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
   agents/sales:
     dependencies:
       '@trytilde/agent':
@@ -104,6 +240,25 @@ importers:
         version: 5.9.3
 
   agents/software-engineer:
+    dependencies:
+      '@trytilde/agent':
+        specifier: 0.0.7
+        version: 0.0.7(@trytilde/cli@0.0.7)(zod@4.6.7)
+      '@trytilde/iac':
+        specifier: 0.0.7
+        version: 0.0.7
+    devDependencies:
+      '@types/node':
+        specifier: 24.3.0
+        version: 24.3.0
+      esbuild:
+        specifier: 0.25.12
+        version: 0.25.12
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
+  agents/web-monitor:
     dependencies:
       '@trytilde/agent':
         specifier: 0.0.7

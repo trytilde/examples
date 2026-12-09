@@ -10,6 +10,14 @@ is an agent written with `defineAgent`, and `tilde deploy` from the root deploys
 | [`customer-service`](./agents/customer-service) | Answers support questions from a knowledge base of skills, and hands over to a person when it is not sure. | Nothing (optional: a channel such as Slack, email or embedded chat) |
 | [`software-engineer`](./agents/software-engineer) | Fixes the bugs your error tracker reports: reproduces and fixes the fault in a sandbox and opens a pull request. A person merges. | An error tracker, such as Sentry, a GitHub App that may push, a sandbox |
 | [`code-review-bot`](./agents/code-review-bot) | Reviews pull requests when they open or when a comment mentions it: inline P0-P2 findings and a summary. It never approves or merges. | A GitHub App on your repositories, a sandbox |
+| [`ci-triage`](./agents/ci-triage) | Explains failed CI checks: reads the failing job's log, names the cause and comments on the pull request. It never reruns or pushes. | A code host with CI, such as GitHub with GitHub Actions |
+| [`pr-digest`](./agents/pr-digest) | Writes a daily digest of open pull requests: failing, waiting for review, stale, ready. It only reads. | A code host, such as GitHub |
+| [`release-notes`](./agents/release-notes) | Writes release notes from the pull requests merged since the last release. A person publishes. | A code host, such as GitHub |
+| [`bug-triage`](./agents/bug-triage) | Files bug reports posted in a chat channel as issues, checks for duplicates and replies with the link. | A team chat, such as Slack, and an issue tracker, such as Linear |
+| [`meeting-prep`](./agents/meeting-prep) | Reads today's calendar, researches the people you meet and writes one brief per meeting. | A calendar, such as Google Calendar, and a web search tool, such as Tavily |
+| [`inbox-triage`](./agents/inbox-triage) | Labels unread email and drafts replies. A person sends. | A mailbox, such as Gmail |
+| [`web-monitor`](./agents/web-monitor) | Watches web pages such as competitors' pricing, explains each change and writes a weekly digest. | A web scraping tool that can watch pages, such as Firecrawl |
+| [`research-assistant`](./agents/research-assistant) | Answers a research question from the web with a link for every claim, checked in code. | A web search tool, such as Tavily |
 
 The providers named are the ones the code ships with. Any other works: connect it in Tilde, or
 add its MCP server, then change the connection's `.ref(...)` line in the agent's `src/index.ts`.
