@@ -57,11 +57,11 @@ tilde deploy
 A missing connection blocks the whole apply, so from the root every agent's connections must
 exist first. Delete the folders of the agents you do not want.
 
-Run one locally, as an agent that already exists (so deploy it once first):
+Talk to a deployed agent in the terminal (`tilde rex` alone lists your agents), or in its
+Tilde chat:
 
 ```sh
-cd agents/sales
-tilde dev --url https://api.trytilde.ai --name "Sales"
+tilde rex "Sales"
 ```
 
 Check your changes without contacting Tilde:
