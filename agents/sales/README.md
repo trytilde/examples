@@ -4,21 +4,32 @@ Qualifies an inbound lead and drafts the reply. It never sends email.
 
 Give it a lead in chat. It will:
 
-1. Look the person up in HubSpot.
+1. Look the person up in your CRM.
 2. Research the company on the web.
 3. Score the fit. The score is code, so the same lead always gets the same score.
 4. Draft a reply.
-5. Log the score and the draft on the HubSpot contact.
+5. Log the score and the draft on the CRM contact.
 
 ## Needs
 
 | | |
 |---|---|
-| HubSpot connection | named `hubspot` |
-| Tavily connection | named `tavily` |
+| A CRM, such as HubSpot | The code uses a HubSpot connection named `hubspot` |
+| A web search tool, such as Tavily | The code uses a Tavily connection named `tavily` |
 
-`tilde deploy --dry-run` links to any connection you are missing. If yours have other names,
-change the two `.ref(...)` lines in `src/index.ts`.
+Salesforce or any other CRM works, and so does any other search tool. Connect it in Tilde, or
+add its MCP server. Then change the connection's `.ref(...)` line in `src/index.ts`, and the
+tool names beside it to the ones your provider offers.
+
+`tilde deploy --dry-run` links to any connection you are missing.
+
+## Build it with your coding agent
+
+Paste this into Claude Code, Codex or Cursor:
+
+```text
+Read https://trytilde.ai/docs/new-agent-prompt.md and follow it to build and deploy a Tilde agent with me. Template: https://github.com/trytilde/examples/tree/main/agents/sales
+```
 
 ## Run
 

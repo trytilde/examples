@@ -6,13 +6,25 @@ is an agent written with `defineAgent`, and `tilde deploy` from the root deploys
 | Agent | What it does | What it needs |
 | --- | --- | --- |
 | [`hello-world-agent`](./agents/hello-world-agent) | The smallest agent: a model and a system prompt, in its own Tilde chat. | Nothing |
-| [`sales`](./agents/sales) | Qualifies an inbound lead: looks it up in HubSpot, researches the company, scores the fit in code, drafts the reply and logs it. A person sends. | HubSpot and Tavily connections |
-| [`customer-service`](./agents/customer-service) | Answers support questions from skills and a Tilde wiki, and hands over to a person when it is not sure. | Nothing (optional: a Tilde wiki, a Slack or WhatsApp channel) |
-| [`software-engineer`](./agents/software-engineer) | Fixes the bugs Sentry reports: reproduces and fixes the fault in a sandbox and opens a pull request. A person merges. | GitHub (a GitHub App that may push) and Sentry (an internal integration's token) connections, a sandbox |
-| [`code-review-bot`](./agents/code-review-bot) | Reviews pull requests when they open or when a comment mentions it: inline P0-P2 findings and a summary. It never approves or merges. | A GitHub connection (a GitHub App), a sandbox |
+| [`sales`](./agents/sales) | Qualifies an inbound lead: looks it up in your CRM, researches the company, scores the fit in code, drafts the reply and logs it. A person sends. | A CRM, such as HubSpot, and a web search tool, such as Tavily |
+| [`customer-service`](./agents/customer-service) | Answers support questions from a knowledge base of skills, and hands over to a person when it is not sure. | Nothing (optional: a channel such as Slack, email or embedded chat) |
+| [`software-engineer`](./agents/software-engineer) | Fixes the bugs your error tracker reports: reproduces and fixes the fault in a sandbox and opens a pull request. A person merges. | An error tracker, such as Sentry, a GitHub App that may push, a sandbox |
+| [`code-review-bot`](./agents/code-review-bot) | Reviews pull requests when they open or when a comment mentions it: inline P0-P2 findings and a summary. It never approves or merges. | A GitHub App on your repositories, a sandbox |
+
+The providers named are the ones the code ships with. Any other works: connect it in Tilde, or
+add its MCP server, then change the connection's `.ref(...)` line in the agent's `src/index.ts`.
 
 All of them run `anthropic/claude-sonnet-5.5` on Tilde Cloud's managed inference, and the sandbox
-is Tilde Cloud's own. Each agent's README lists the setup steps the code cannot do for you.
+is Tilde Cloud's own (Starter plan and up). Each agent's README lists the setup steps the code
+cannot do for you.
+
+## Build one with your coding agent
+
+Paste this into Claude Code, Codex or Cursor, with the folder of the agent you want:
+
+```text
+Read https://trytilde.ai/docs/new-agent-prompt.md and follow it to build and deploy a Tilde agent with me. Template: https://github.com/trytilde/examples/tree/main/agents/<folder>
+```
 
 ## Layout
 
