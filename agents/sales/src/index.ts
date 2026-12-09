@@ -2,7 +2,7 @@
  * A sales agent in one file: what Tilde's registry holds for it and how it runs. The folder is
  * the agent: `prompts/instructions.md` is its system prompt and `skills/` its skills.
  *
- * It qualifies an inbound lead: looks the person up in HubSpot, researches the company on the
+ * It qualifies an inbound lead: looks the person up in the CRM, researches the company on the
  * web, scores the fit with `scoreLead`, drafts a reply and logs the result on the contact.
  * It drafts and never sends: a person sends the reply.
  *

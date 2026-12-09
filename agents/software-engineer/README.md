@@ -1,8 +1,8 @@
 # Software engineer
 
-Fixes the bugs Sentry reports. It opens a pull request and never merges.
+Fixes the bugs your error tracker reports. It opens a pull request and never merges.
 
-When Sentry reports a new error, it will:
+The code ships set up for Sentry. When Sentry reports a new error, it will:
 
 1. Read the error in Sentry.
 2. Check that no open pull request already fixes it.
@@ -14,11 +14,22 @@ When Sentry reports a new error, it will:
 
 | | |
 |---|---|
-| GitHub connection | named `github`, a GitHub App installed on your repository |
-| Sentry connection | named `sentry`, made with an internal integration's token |
-| Sandbox | Tilde Cloud's, which every team has |
+| An error tracker, such as Sentry | The code uses a Sentry connection named `sentry`, made with an internal integration's token |
+| A GitHub App on your repository | The code uses a GitHub connection named `github`, of type `github_app` |
+| A sandbox | The code uses Tilde Cloud's sandbox with the `debian-full` image (Starter plan and up) |
+
+Any other error tracker works. Connect it in Tilde, or add its MCP server. Then change the
+`errors` reference in `src/index.ts`, the tool names beside it and the routine's signal.
 
 `tilde deploy --dry-run` links to any connection you are missing.
+
+## Build it with your coding agent
+
+Paste this into Claude Code, Codex or Cursor:
+
+```text
+Read https://trytilde.ai/docs/new-agent-prompt.md and follow it to build and deploy a Tilde agent with me. Template: https://github.com/trytilde/examples/tree/main/agents/software-engineer
+```
 
 ## Set up
 

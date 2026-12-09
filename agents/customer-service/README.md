@@ -3,17 +3,24 @@
 Answers support questions from your knowledge base. When the knowledge base has no answer, it
 hands the conversation to a person. It never guesses and never promises a refund.
 
-Its knowledge comes from two places:
-
-- `skills/`: how to answer, an example refund policy, when to hand over.
-- A Tilde wiki, if you link one to the agent: your help articles.
+Its knowledge base is the `skills/` folder: how to answer, an example refund policy, when to
+hand over. Add one skill per policy or help topic.
 
 ## Needs
 
-Nothing. Optional:
+Nothing. It answers in its own Tilde chat.
 
-- A wiki linked to the agent in Tilde.
-- A Slack or WhatsApp channel for customers: set `supportChannel` in `src/index.ts`.
+Optional: a place your customers already write, such as Slack, email or a chat embedded in your
+site. Connect the channel in Tilde, then set `supportChannel` in `src/index.ts`. The code ships
+with `supportChannel` set to `null`.
+
+## Build it with your coding agent
+
+Paste this into Claude Code, Codex or Cursor:
+
+```text
+Read https://trytilde.ai/docs/new-agent-prompt.md and follow it to build and deploy a Tilde agent with me. Template: https://github.com/trytilde/examples/tree/main/agents/customer-service
+```
 
 ## Run
 
@@ -33,5 +40,5 @@ It explains the policy, asks for the order number and hands over.
 ## Change
 
 - Your policies: `skills/refunds/SKILL.md`. Add one skill per policy.
-- Your help centre: create a wiki in Tilde and link it to the agent.
+- Your help articles: add one skill per topic in `skills/`.
 - When to hand over: `escalate` in `src/index.ts` and `skills/escalate/SKILL.md`

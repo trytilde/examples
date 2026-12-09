@@ -2,13 +2,9 @@
  * A customer service agent in one file: what Tilde's registry holds for it and how it runs. The
  * folder is the agent: `prompts/instructions.md` is its system prompt and `skills/` its skills.
  *
- * It answers support questions from its knowledge and hands the conversation to a person when it
- * is not sure. Its knowledge is two things:
- *
- * - `skills/`: the policies that ship with the code (refunds, how to answer, when to escalate).
- * - A Tilde wiki, when one is linked to the agent in Tilde: your help articles, which it searches
- *   and reads with the wiki tools it is then given. Nothing here declares the wiki; with none
- *   linked the agent answers from its skills alone.
+ * It answers support questions from its knowledge base and hands the conversation to a person
+ * when it is not sure. Its knowledge base is `skills/`: the policies and help topics that ship
+ * with the code (refunds, how to answer, when to escalate). Add one skill per policy or topic.
  *
  * It needs no connection to run: it answers in its own Tilde chat.
  */
@@ -18,7 +14,8 @@ import { z } from "zod";
 
 /**
  * Where customers also write to it, beside its own Tilde chat: a channel connection made in
- * Tilde, such as `slack.ref("support")` or `whatsapp.ref("support")` (both from `@trytilde/iac`).
+ * Tilde, such as `slack.ref("support")` or `agentmail.ref("support")` for email (both from
+ * `@trytilde/iac/connections`). A chat embedded in your site needs no connection here.
  * Null: Tilde's chat only.
  */
 const supportChannel: ConnectionRef | null = null;

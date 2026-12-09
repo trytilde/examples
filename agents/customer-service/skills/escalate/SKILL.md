@@ -28,7 +28,7 @@ yourself in the meantime.
 The person reading it has not read the conversation. In a few lines:
 
 1. What the customer needs, in one sentence.
-2. What you told them, and from which page or skill.
+2. What you told them, and from which skill.
 3. What you could not answer or are not allowed to do.
 4. What they gave you: order number, account email, dates.
 

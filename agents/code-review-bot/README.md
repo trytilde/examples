@@ -16,10 +16,20 @@ It does not run tests or linters.
 
 | | |
 |---|---|
-| GitHub connection | named `github`, a GitHub App installed on the repositories to review |
-| Sandbox | Tilde Cloud's, which every team has |
+| A GitHub App on the repositories to review | The code uses a GitHub connection named `github`, of type `github_app` |
+| A sandbox | The code uses Tilde Cloud's sandbox with the `debian-node` image (Starter plan and up) |
+
+If your connection has another name, change the `.ref(...)` line in `src/index.ts`.
 
 `tilde deploy --dry-run` links to any connection you are missing.
+
+## Build it with your coding agent
+
+Paste this into Claude Code, Codex or Cursor:
+
+```text
+Read https://trytilde.ai/docs/new-agent-prompt.md and follow it to build and deploy a Tilde agent with me. Template: https://github.com/trytilde/examples/tree/main/agents/code-review-bot
+```
 
 ## Set up
 
