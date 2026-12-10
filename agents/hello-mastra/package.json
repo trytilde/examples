@@ -1,0 +1,23 @@
+{
+  "name": "tilde-example-hello-mastra",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@ai-sdk/openai": "3.0.112",
+    "@mastra/core": "1.67.0",
+    "@opentelemetry/api": "1.9.1",
+    "@trytilde/agent": "0.0.17",
+    "@trytilde/iac": "0.0.17",
+    "@trytilde/sdk": "0.0.17",
+    "@trytilde/sdk-mastra-node": "0.0.17",
+    "ai": "6.0.280",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.3.0",
+    "esbuild": "0.25.12",
+    "typescript": "5.9.3"
+  }
+}

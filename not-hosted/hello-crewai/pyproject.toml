@@ -1,0 +1,16 @@
+[project]
+name = "tilde-example-hello-crewai"
+version = "0.1.0"
+description = "Hello CrewAI: a CrewAI agent wired to Tilde, showing each Tilde primitive once"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+  "trytilde-agent==0.0.17",
+  "trytilde==0.0.17",
+  "trytilde-crewai==0.0.17",
+  "crewai>=1.15,<2",
+  "opentelemetry-api",
+]
+
+[tool.uv]
+package = false

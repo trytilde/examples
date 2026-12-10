@@ -9,10 +9,14 @@
  * Connections are referenced, never created: `tilde deploy --dry-run` lists a missing one with a
  * link that creates it. Rename the reference below to your own connection's name.
  */
+import { SpanStatusCode, trace } from "@opentelemetry/api";
 import { defineAgent, serve, tool } from "@trytilde/agent";
 import { sandbox, type Routine } from "@trytilde/iac";
 import { connection, neon } from "@trytilde/iac/connections";
 import { z } from "zod";
+
+/** OpenTelemetry: Tilde exports the agent's traces and logs with no setup. This names its own spans. */
+const tracer = trace.getTracer("data-analyst");
 
 /** The database: Postgres on Neon, connected in Tilde as `neon/warehouse`. */
 const warehouse = neon.ref("warehouse");
@@ -30,16 +34,27 @@ const checkQuery = tool({
     "Check a SQL query before you run it. Call it for every query. Run the query only when it returns ok, and run exactly the SQL it returns.",
   summary: "Checked the query",
   input: z.object({ sql: z.string().min(1).describe("One SQL statement") }),
-  execute: ({ sql }) => {
-    const text = sql.trim().replace(/;+\s*$/, "");
-    const problems: string[] = [];
-    if (text.includes(";")) problems.push("More than one statement.");
-    if (!/^(select|with)\b/i.test(text)) problems.push("It must start with SELECT or WITH.");
-    if (WRITES.test(text)) problems.push("It holds a word that changes data or structure.");
-    if (problems.length > 0) return { ok: false, problems };
-    // A cap on rows, unless the query already sets one.
-    return { ok: true, sql: /\blimit\s+\d+/i.test(text) ? text : `${text}\nLIMIT 1000` };
-  },
+  execute: ({ sql }) =>
+    // A span per check, so a trace shows every refused query. The SQL itself stays out of it.
+    tracer.startActiveSpan("checkQuery", (span) => {
+      try {
+        const text = sql.trim().replace(/;+\s*$/, "");
+        const problems: string[] = [];
+        if (text.includes(";")) problems.push("More than one statement.");
+        if (!/^(select|with)\b/i.test(text)) problems.push("It must start with SELECT or WITH.");
+        if (WRITES.test(text)) problems.push("It holds a word that changes data or structure.");
+        span.setAttributes({ "query.ok": problems.length === 0, "query.problems": problems.length });
+        if (problems.length > 0) return { ok: false, problems };
+        // A cap on rows, unless the query already sets one.
+        return { ok: true, sql: /\blimit\s+\d+/i.test(text) ? text : `${text}\nLIMIT 1000` };
+      } catch (error) {
+        span.recordException(error as Error);
+        span.setStatus({ code: SpanStatusCode.ERROR });
+        throw error;
+      } finally {
+        span.end();
+      }
+    }),
 });
 
 /**

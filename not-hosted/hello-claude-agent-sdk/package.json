@@ -1,0 +1,23 @@
+{
+  "name": "tilde-example-hello-claude-agent-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.337",
+    "@anthropic-ai/sdk": "1.18.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@opentelemetry/api": "1.9.1",
+    "@trytilde/agent": "0.0.17",
+    "@trytilde/iac": "0.0.17",
+    "@trytilde/sdk": "0.0.17",
+    "@trytilde/sdk-claude-agent-node": "0.0.17",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.3.0",
+    "esbuild": "0.25.12",
+    "typescript": "5.9.3"
+  }
+}

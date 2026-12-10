@@ -1,0 +1,17 @@
+[project]
+name = "tilde-example-hello-agno"
+version = "0.1.0"
+description = "A small Agno agent hosted by Tilde that shows every Tilde primitive once"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+  "trytilde-agent==0.0.17",
+  "trytilde==0.0.17",
+  "trytilde-agno==0.0.17",
+  "agno>=3,<4",
+  "openai",
+  "opentelemetry-api",
+]
+
+[tool.uv]
+package = false

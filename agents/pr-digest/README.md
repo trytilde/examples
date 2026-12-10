@@ -49,6 +49,17 @@ Then try it:
 tilde agent test pr-digest "Write today's pull request digest for <owner>/<repo>."
 ```
 
+## See its telemetry
+
+Tilde exports the agent's logs and traces with no setup.
+
+```sh
+tilde traces search pr-digest --since 1h
+tilde logs search pr-digest --since 1h
+```
+
+A trace holds each model call and each tool call. This agent has no code of its own to add spans to.
+
 ## Change
 
 - The groups and what counts as stale: `prompts/instructions.md`

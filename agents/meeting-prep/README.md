@@ -43,6 +43,17 @@ Then try it:
 tilde agent test meeting-prep "Write today's meeting briefs."
 ```
 
+## See its telemetry
+
+Tilde exports the agent's logs and traces with no setup.
+
+```sh
+tilde traces search meeting-prep --since 1h
+tilde logs search meeting-prep --since 1h
+```
+
+A trace holds each model call and each tool call. This agent has no code of its own to add spans to.
+
 ## Change
 
 - When it runs: `cron` of `Morning brief` in `src/index.ts` (UTC). Routines are created disabled.

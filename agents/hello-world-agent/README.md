@@ -22,6 +22,17 @@ tilde deploy
 
 Open the agent's chat in Tilde and say hello.
 
+## See its telemetry
+
+Tilde exports the agent's logs and traces with no setup.
+
+```sh
+tilde traces search hello-world-agent --since 1h
+tilde logs search hello-world-agent --since 1h
+```
+
+A trace holds each model call and each tool call. This agent has no code of its own to add spans to.
+
 ## Change
 
 - What it says: `prompts/instructions.md`

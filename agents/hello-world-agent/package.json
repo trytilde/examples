@@ -5,7 +5,7 @@
   "license": "MIT",
   "type": "module",
   "dependencies": {
-    "@trytilde/agent": "0.0.7"
+    "@trytilde/agent": "0.0.17"
   },
   "devDependencies": {
     "@types/node": "24.3.0",

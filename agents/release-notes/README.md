@@ -49,6 +49,17 @@ Then try it:
 tilde agent test release-notes "Write the release notes for <owner>/<repo>: everything merged since the last release."
 ```
 
+## See its telemetry
+
+Tilde exports the agent's logs and traces with no setup.
+
+```sh
+tilde traces search release-notes --since 1h
+tilde logs search release-notes --since 1h
+```
+
+A trace holds each model call and each tool call. This agent has no code of its own to add spans to.
+
 ## Change
 
 - Your wording and groups: `skills/write-release-notes/SKILL.md`

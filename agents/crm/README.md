@@ -51,6 +51,17 @@ Then try it:
 tilde agent test crm "Run the daily sweep: log yesterday's emails and meetings, fill empty fields, and list the stale deals."
 ```
 
+## See its telemetry
+
+Tilde exports the agent's logs and traces with no setup.
+
+```sh
+tilde traces search crm --since 1h
+tilde logs search crm --since 1h
+```
+
+Each `dealHealth` call is a `dealHealth` span with `deal.stale` and `deal.quiet_days`.
+
 ## Change
 
 - The note's format: `skills/log-an-activity/SKILL.md`

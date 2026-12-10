@@ -51,6 +51,17 @@ Then try it:
 tilde agent test bug-triage "Triage this report: checkout fails on Safari 17 with a blank page after I press Pay. Chrome works."
 ```
 
+## See its telemetry
+
+Tilde exports the agent's logs and traces with no setup.
+
+```sh
+tilde traces search bug-triage --since 1h
+tilde logs search bug-triage --since 1h
+```
+
+A trace holds each model call and each tool call. This agent has no code of its own to add spans to.
+
 ## Change
 
 - What an issue holds and the severities: `prompts/instructions.md`
