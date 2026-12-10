@@ -1079,9 +1079,9 @@ dependencies = [
 requires-dist = [
     { name = "opentelemetry-api" },
     { name = "pydantic-ai-slim", extras = ["openai"], specifier = ">=2.80,<3" },
-    { name = "trytilde", specifier = "==0.0.19" },
-    { name = "trytilde-agent", specifier = "==0.0.19" },
-    { name = "trytilde-pydantic-ai", specifier = "==0.0.19" },
+    { name = "trytilde", specifier = "==0.0.20" },
+    { name = "trytilde-agent", specifier = "==0.0.20" },
+    { name = "trytilde-pydantic-ai", specifier = "==0.0.20" },
 ]
 
 [[package]]
@@ -1095,7 +1095,7 @@ wheels = [
 
 [[package]]
 name = "trytilde"
-version = "0.0.19"
+version = "0.0.20"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "connectrpc" },
@@ -1108,48 +1108,48 @@ dependencies = [
     { name = "pyqwest" },
     { name = "trytilde-cli" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/70/9a/02080c3207a31da8173d48d0fab0131ff560ab1d6c51d538732d4bdda065/trytilde-0.0.19.tar.gz", hash = "sha256:fc407ef7db85b87b41c0f1a17b100a9d882459fe1029719979fae000898ceea9", size = 273452, upload-time = "2026-12-10T18:05:45.664Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f9/ca/e87efcae1ce4416ea35b7ac8d3299b5d7e7f580266ebc4da033e2960feb7/trytilde-0.0.20.tar.gz", hash = "sha256:b2e12f292824003d117a534c837319e1ce05dcf2a1a9acff35e4001bbd27fc22", size = 273483, upload-time = "2026-12-10T20:42:48.619Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1d/93/bc280e01f83931e79718ab3e0cda0cdd9660764bd3a47192a0c13acd9156/trytilde-0.0.19-py3-none-any.whl", hash = "sha256:035c2e082c7b2e339d69868da6d524746a32fdb278f0f1db3685223b42eaf74d", size = 363774, upload-time = "2026-12-10T18:05:44.634Z" },
+    { url = "https://files.pythonhosted.org/packages/14/c0/092bfc7e225ddc839cefcbbb4f277d14412f189bd45b88cce16ae533ac79/trytilde-0.0.20-py3-none-any.whl", hash = "sha256:7d6d489534d7e1920796344291b89eee5e688ccb6226e8f55e66888a268dc6a7", size = 363777, upload-time = "2026-12-10T20:42:47.364Z" },
 ]
 
 [[package]]
 name = "trytilde-agent"
-version = "0.0.19"
+version = "0.0.20"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "trytilde" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/40/28/0de5f4f1edbe79577780dae7aa2a7344c7fb2dd9e6820aea05e173bf64a4/trytilde_agent-0.0.19.tar.gz", hash = "sha256:c8ff5e8463d1b709021c92d4f7c7e362fb631c22bdc7d58600ca8f532ca8a74f", size = 19586, upload-time = "2026-12-10T18:06:00.572Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c7/44/e1df95e77bcf3cc22d720babae11a352de9eedaf12ca1dd5eb5da4a87ad0/trytilde_agent-0.0.20.tar.gz", hash = "sha256:ab17374ca442d194a5de92bfc06053130e280acae14fd41ddc970062120e39f9", size = 19586, upload-time = "2026-12-10T20:43:18.474Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/79/96/f6224883387d617fdeec87e65319e874658d14c6b23821ae9f8e3d32b902/trytilde_agent-0.0.19-py3-none-any.whl", hash = "sha256:778d778ace8939abe832f141bf5dd1016d1b5bf756abf4d12cbcf0d5b0514365", size = 22926, upload-time = "2026-12-10T18:05:59.872Z" },
+    { url = "https://files.pythonhosted.org/packages/df/2b/920d002badcea6cdd689239840d4bbb545952156b08681e016245e2bc5c4/trytilde_agent-0.0.20-py3-none-any.whl", hash = "sha256:79828b35baf1998d2f9740705cf9b8fa378ad5267385777bfc4fe1df71dc1691", size = 22925, upload-time = "2026-12-10T20:43:17.586Z" },
 ]
 
 [[package]]
 name = "trytilde-cli"
-version = "0.0.19"
+version = "0.0.20"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/78/96/023dff9a6bf1dee9d69b885460a835329b69a4829a2224c6d957d5e2e448/trytilde_cli-0.0.19-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:590a01d0e80bf729b8f834b0760c6259bacb5810f66895d982fae72883e02fe9", size = 50305485, upload-time = "2026-12-10T18:06:04.589Z" },
-    { url = "https://files.pythonhosted.org/packages/96/3d/852a7cd48b964598f51dd4b26a274a4adeb7e3d5fdccf10d8ffd6de95e67/trytilde_cli-0.0.19-py3-none-macosx_11_0_arm64.whl", hash = "sha256:a8aa899328bcbf76aa2786814928a4e2a6257ca56d179eeb6e55644ba999d34e", size = 47268789, upload-time = "2026-12-10T18:06:07.144Z" },
-    { url = "https://files.pythonhosted.org/packages/fb/3e/abe1b8251dc47ce48d82bc3801ee416ddd426c0271548fe4977710c39301/trytilde_cli-0.0.19-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:bded6a5c53f5c873622fbce1af335ea2ac8121d64c3bdde564b0079cefdff2d2", size = 47007071, upload-time = "2026-12-10T18:06:09.855Z" },
-    { url = "https://files.pythonhosted.org/packages/56/3d/2b4f1b77ead094e8c756f23ee93c1a2da0cfc6e73bbf992931124bb14487/trytilde_cli-0.0.19-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:31e4a8c280696e485e5c84778d04e17cffd29320dbe53237dd3a339399ca7cf9", size = 52815748, upload-time = "2026-12-10T18:06:13.227Z" },
-    { url = "https://files.pythonhosted.org/packages/ed/6f/7afbe7da6c252ec8da49b7fed7d4da155af1f6043fb680eef3d59e9ec508/trytilde_cli-0.0.19-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:b667aef5fe3acf01745a0285fa997c40a2dcc6b18b80fdd8c29fb74cd6edd884", size = 47007049, upload-time = "2026-12-10T18:06:17.506Z" },
-    { url = "https://files.pythonhosted.org/packages/de/74/215a9c58e458f34378adfa4ea7b033a43a46d76890624acb8e2eebc2679d/trytilde_cli-0.0.19-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:77b1536cde0dd36590c9b32dc1ffc406397b58e42d57de02b9987af14ed8a854", size = 52815724, upload-time = "2026-12-10T18:06:20.004Z" },
-    { url = "https://files.pythonhosted.org/packages/2b/8c/c847facc38712e48e188f408a2b2533f3ef4d3b1009c4c6d90b5d6e60349/trytilde_cli-0.0.19-py3-none-win_amd64.whl", hash = "sha256:d618b7cdde54844633533bda2b45abb74008dfbb0911dee67a2788c041adc399", size = 51719367, upload-time = "2026-12-10T18:06:22.909Z" },
+    { url = "https://files.pythonhosted.org/packages/ef/45/fe6f100bb9f5d8669a0ea9fe7a5dfa7c95d6902f3154762864da56c23250/trytilde_cli-0.0.20-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:52ef194a8fc809741d7f1e73bd950c449ea3a204b49b67e5e6ad5a9a7cbbc16a", size = 50305325, upload-time = "2026-12-10T20:42:58.504Z" },
+    { url = "https://files.pythonhosted.org/packages/d5/64/a15155310bec09d2bd9c853d47652b182322d3f02d8624a8c87429217f15/trytilde_cli-0.0.20-py3-none-macosx_11_0_arm64.whl", hash = "sha256:9a909f69938fdd7f8de8e75ea9576e5d8e13fc57b4f836a3b1cbf9f660d06efb", size = 47268820, upload-time = "2026-12-10T20:43:01.397Z" },
+    { url = "https://files.pythonhosted.org/packages/5f/22/ca1c47ca6f82cfa356b5709909de1c3838673dacf28ec027959fe4165bb1/trytilde_cli-0.0.20-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:4a73012a264cc665cb1ef12c6025a645120951b8a991e45e9a407e245b241efb", size = 47002974, upload-time = "2026-12-10T20:43:04.552Z" },
+    { url = "https://files.pythonhosted.org/packages/91/c5/79a6e87a25de35f21df0f314b4d9eef64834f7e14709319cea0d1ce62764/trytilde_cli-0.0.20-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:fafc8fc16580b661bde233cd9bc0b9efc204eb75f05fcf13fc722457c9d3ae75", size = 52811652, upload-time = "2026-12-10T20:43:07.547Z" },
+    { url = "https://files.pythonhosted.org/packages/44/4b/56129a4f0d1005b4d4db9dde477357ba3dcf14b4c84fbac5bb17c92779e6/trytilde_cli-0.0.20-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:1d60cfdd2eccea702a0d57cba956f4b7d91d29290e0947a9da427f7172f779e7", size = 47002951, upload-time = "2026-12-10T20:43:10.044Z" },
+    { url = "https://files.pythonhosted.org/packages/c2/43/df7efba52e9ae3fb1e7fea4d00b5a175acb0e4376426059490c2f771238c/trytilde_cli-0.0.20-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:16db9aeac84d8d425eb66ae5732d9f70bc33e121b5d291a31a530bc5c2eaa7c6", size = 52811628, upload-time = "2026-12-10T20:43:13.213Z" },
+    { url = "https://files.pythonhosted.org/packages/a1/1c/9bdf332f4abf642acf8ad06b51dbb3d06eb2596ccea08f75edf39bd9da00/trytilde_cli-0.0.20-py3-none-win_amd64.whl", hash = "sha256:64ebd43fe5045a59e72dd9bd9bb3d50b5f0d85618fc16d510413b2cb6ae72759", size = 51719364, upload-time = "2026-12-10T20:43:16.812Z" },
 ]
 
 [[package]]
 name = "trytilde-pydantic-ai"
-version = "0.0.19"
+version = "0.0.20"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydantic-ai-slim" },
     { name = "trytilde" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/97/b6/6b9a4c000bfb127c9c9d319c4b2790237dd0a0866b5301418c5f26c29d1c/trytilde_pydantic_ai-0.0.19.tar.gz", hash = "sha256:463c3bf30906a3fb90be891a1c10d327a1617d7dc850b24fdcb0f909b4bf9504", size = 16339, upload-time = "2026-12-10T18:06:15.994Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/53/f0/15a08ccf144988885ec48c585f05a2eae0c8f0a048a05c6ec9366b7ede92/trytilde_pydantic_ai-0.0.20.tar.gz", hash = "sha256:ef469052d54aa3b226843aa4fba1c974e3f40b735a4d313fc4f8102f6208390b", size = 16338, upload-time = "2026-12-10T20:42:53.592Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/85/45/f121f9ab3b559cd723eccdfff55cc82c0607102b2ff5e6c402a7a9dc198a/trytilde_pydantic_ai-0.0.19-py3-none-any.whl", hash = "sha256:862e4759ad79662f821f3c6d6a93a4dede1c8fa6372f8970c3dbbc24426ca4e6", size = 19741, upload-time = "2026-12-10T18:06:15.08Z" },
+    { url = "https://files.pythonhosted.org/packages/b7/1a/74a758304b4c8667085205f5424c885de478a81bbb5ea99743577332a300/trytilde_pydantic_ai-0.0.20-py3-none-any.whl", hash = "sha256:b8961a919543d9e60111f35e6940f9bae2a4fbf5d25c6c92f24d9649899e8c9c", size = 19740, upload-time = "2026-12-10T20:42:52.829Z" },
 ]
 
 [[package]]

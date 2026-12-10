@@ -12,14 +12,14 @@
 import { SpanStatusCode, trace } from "@opentelemetry/api";
 import { defineAgent, serve, tool } from "@trytilde/agent";
 import { sandbox, type Routine } from "@trytilde/iac";
-import { connection, neon } from "@trytilde/iac/connections";
+import { connection, postgres } from "@trytilde/iac/connections";
 import { z } from "zod";
 
 /** OpenTelemetry: Tilde exports the agent's traces and logs with no setup. This names its own spans. */
 const tracer = trace.getTracer("data-analyst");
 
-/** The database: Postgres on Neon, connected in Tilde as `neon/warehouse`. */
-const warehouse = neon.ref("warehouse");
+/** The database: PostgreSQL, connected in Tilde as `postgres/warehouse`. */
+const warehouse = postgres.ref("warehouse");
 
 /** Statements that change data or structure. A query that holds one is refused. */
 const WRITES = /\b(insert|update|delete|merge|drop|alter|create|truncate|grant|revoke|copy|call|vacuum)\b/i;
@@ -91,9 +91,9 @@ export const agent = defineAgent({
   concurrency: "queue",
   tools: [
     checkQuery,
-    // Neon's tools come from its MCP server, so their names are checked by the deploy, not by
-    // TypeScript. Only tools that read and one that runs SQL: none that creates or deletes.
-    warehouse.untypedTools("list_projects", "get_database_tables", "describe_table_schema", "run_sql"),
+    // Built-in PostgreSQL tools. TypeScript checks the names: a typo does not compile.
+    // Reads only: `query` runs in a read-only transaction. No insert, update, delete or DDL tool.
+    warehouse.tools("list_tables", "describe_table", "query"),
   ],
   // Gives it the sandbox tools: exec, read_file, write_file and the rest.
   sandbox: workspace,

@@ -12,14 +12,14 @@ importers:
   .:
     devDependencies:
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/cli':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
       '@types/node':
         specifier: 24.3.0
         version: 24.3.0
@@ -30,11 +30,11 @@ importers:
   agents/bug-triage:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -49,11 +49,11 @@ importers:
   agents/call-analysis:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -68,11 +68,11 @@ importers:
   agents/ci-triage:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -87,11 +87,11 @@ importers:
   agents/code-review-bot:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -109,11 +109,11 @@ importers:
         specifier: 1.10.0
         version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -134,11 +134,11 @@ importers:
         specifier: 1.10.0
         version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -159,11 +159,11 @@ importers:
         specifier: 1.10.0
         version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -193,17 +193,17 @@ importers:
         specifier: 1.10.0
         version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
       '@trytilde/sdk':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/sdk-claude-agent-node':
-        specifier: 0.0.19
-        version: 0.0.19(@anthropic-ai/claude-agent-sdk@0.3.337(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(zod@4.6.7))(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@anthropic-ai/claude-agent-sdk@0.3.337(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(zod@4.6.7))(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@trytilde/cli@0.0.20)(zod@4.6.7)
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -230,17 +230,17 @@ importers:
         specifier: 1.10.0
         version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
       '@trytilde/sdk':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/sdk-langchain-node':
-        specifier: 0.0.19
-        version: 0.0.19(3a740f5588c2d32c59347faea429f2e6)
+        specifier: 0.0.20
+        version: 0.0.20(b1aee34ccf9c3545b48fab320170f7a9)
       langchain:
         specifier: 1.5.11
         version: 1.5.11(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
@@ -270,17 +270,17 @@ importers:
         specifier: 1.10.0
         version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
       '@trytilde/sdk':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/sdk-mastra-node':
-        specifier: 0.0.19
-        version: 0.0.19(@mastra/core@1.67.0(@bufbuild/protobuf@2.14.1)(@opentelemetry/api@1.10.0)(ai@6.0.280(zod@4.6.7))(express@5.3.0)(zod@4.6.7))(@trytilde/cli@0.0.19)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@mastra/core@1.67.0(@bufbuild/protobuf@2.14.1)(@opentelemetry/api@1.10.0)(ai@6.0.280(zod@4.6.7))(express@5.3.0)(zod@4.6.7))(@trytilde/cli@0.0.20)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)
       ai:
         specifier: 6.0.280
         version: 6.0.280(zod@4.6.7)
@@ -307,17 +307,17 @@ importers:
         specifier: 1.10.0
         version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
       '@trytilde/sdk':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/sdk-openai-agents-node':
-        specifier: 0.0.19
-        version: 0.0.19(@openai/agents@0.18.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@openai/agents@0.18.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(@trytilde/cli@0.0.20)(zod@4.6.7)
       openai:
         specifier: 7.17.0
         version: 7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7)
@@ -344,17 +344,17 @@ importers:
         specifier: 1.10.0
         version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
       '@trytilde/sdk':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/sdk-vercel-ai-node':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)
       ai:
         specifier: 6.0.280
         version: 6.0.280(zod@4.6.7)
@@ -375,8 +375,8 @@ importers:
   agents/hello-world-agent:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -391,11 +391,11 @@ importers:
   agents/inbox-triage:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -410,11 +410,11 @@ importers:
   agents/meeting-prep:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -429,11 +429,11 @@ importers:
   agents/pr-digest:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -448,11 +448,11 @@ importers:
   agents/release-notes:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -470,11 +470,11 @@ importers:
         specifier: 1.10.0
         version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -495,11 +495,11 @@ importers:
         specifier: 1.10.0
         version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -517,11 +517,11 @@ importers:
   agents/software-engineer:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -536,11 +536,11 @@ importers:
   agents/web-monitor:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.19
-        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+        specifier: 0.0.20
+        version: 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.19
-        version: 0.0.19
+        specifier: 0.0.20
+        version: 0.0.20
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -1126,81 +1126,81 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@trytilde/agent@0.0.19':
-    resolution: {integrity: sha512-YT7iAxCnhy9OX9lOgRXjfsRjCDQFgqhgbAM3x9+M1K9Vft02RjF7wpDO/fs8Kmr84v/XkXXKddOp+oWCHXPtKQ==}
+  '@trytilde/agent@0.0.20':
+    resolution: {integrity: sha512-t8IkT1MyS646iBX6tvdp31d/RGn4gOYR874+QuuthSxl8ja5HVbyFrdTIR2/l0CL/GN7na8OPw/Fz+rrdjr+ew==}
     hasBin: true
 
-  '@trytilde/cli-darwin-arm64@0.0.19':
-    resolution: {integrity: sha512-Uswkk+qzLQSHEepUHzPqhsTgSkIbPLwvjf2Dc7rh16nLDWJELp1ZSCAiO77mIYrImbOiZlVbbz5kMk4AA21jsg==}
+  '@trytilde/cli-darwin-arm64@0.0.20':
+    resolution: {integrity: sha512-YCvsWOX/FECXBrEpFZ6Iw1jszEhR9tX1PUtxvyvCiV4S5XMd/xhTRPvaFz1AgE9W4vSJMFOm4E0M6CR2z4tvDQ==}
     cpu: [arm64]
     os: [darwin]
 
-  '@trytilde/cli-darwin-x64@0.0.19':
-    resolution: {integrity: sha512-EEzXDTDwK5k3VY7QrMpxNdb3S+zowzGkmbdxqqS33NlMmGE3upP193WgpMr5ZnLQ1XlmmsYv1cr0vd4+Ab0aKw==}
+  '@trytilde/cli-darwin-x64@0.0.20':
+    resolution: {integrity: sha512-pxgur3kzLlHnA4raSM5pDIlxf2qxQOpt646mT21k1ft8F/gqykOwq1+7Aa34E8Z61TLUUpyUtxHiuQ83ttzd9g==}
     cpu: [x64]
     os: [darwin]
 
-  '@trytilde/cli-linux-arm64@0.0.19':
-    resolution: {integrity: sha512-xALIEfpqO3h/7w66ggzHNNLMNi+Uo8B5F1IgJMRIDIYDramh4ZGQG3MtqvjNd1it/LpU5spzSnX6E+q5t5F93g==}
+  '@trytilde/cli-linux-arm64@0.0.20':
+    resolution: {integrity: sha512-VTAemzoh49P/q0NdaA6R7UEW57IkBUsQy9YnUdvkSm+GG1cUa6OVEDXftkP3PhcekfFBojnyA0U8rqOr1jWCmA==}
     cpu: [arm64]
     os: [linux]
 
-  '@trytilde/cli-linux-x64@0.0.19':
-    resolution: {integrity: sha512-2z8kzC5yXBraNo9RxYd11XvR1NcNgo/9EER1QpgGJXyP7FuzRbvM7OJ2Po3S3CoOcteOyYdUwQ4HSCOR8vIcKw==}
+  '@trytilde/cli-linux-x64@0.0.20':
+    resolution: {integrity: sha512-FhTZsC5TXsQIXhiz5+AYUGyWNNBrmI1xe/oCB5ycoP3cOjrQLlr7HDmauV70/QckV5M/Wr/PUxcZdS0IJpqjFA==}
     cpu: [x64]
     os: [linux]
 
-  '@trytilde/cli-win32-x64@0.0.19':
-    resolution: {integrity: sha512-1v9GsfTc1Bk2cZiU6SJ/IEh96HKM+B+sqNkuDhFdBtrF7yxckfb/B8GGmuvk7ZWoSXROXZrIzo19If8BRLIEZg==}
+  '@trytilde/cli-win32-x64@0.0.20':
+    resolution: {integrity: sha512-sNDlUIlGZYwPGXUlqUdy5x6b7K6F4c4nRDTNZjqlY5r4DzNfFMt7ezuJL0sF7MyGe5lzUe7ZGyNfXrlpYG+w7w==}
     cpu: [x64]
     os: [win32]
 
-  '@trytilde/cli@0.0.19':
-    resolution: {integrity: sha512-JTuzbdcrxgfjRBktCrjs/Aud5XkJoR+obdKoZjV+VyqyvugYyRyj3GutLlmy0ZmRnxl82beTbQ1FGGJbOipGXg==}
+  '@trytilde/cli@0.0.20':
+    resolution: {integrity: sha512-87+4kfToSnkkP8tB3/V6Ojz4MsQRbLn7Uxi60qcQ5b7CMeR/CspOgklIyQLGGmEIb8s05PBA+eUEXXARp+/THw==}
     engines: {node: '>=20'}
     hasBin: true
 
-  '@trytilde/contracts@0.0.19':
-    resolution: {integrity: sha512-rLWuXXcmQrcG5FcmxQ2ZR3TPUKP524gTqQsGWFbo/lNDpPpB/s/ecr+drpikoRqWD0V+TBqCmqzmyRR2HEZVvQ==}
+  '@trytilde/contracts@0.0.20':
+    resolution: {integrity: sha512-zbXIYy9h8re/LexWM5D9xyE3+Flw4WZ1lGaUo/QjtypN/bU+U4MgFMrREUHHMsHs8DBimMtBT7jS79c3Vhfa2w==}
 
-  '@trytilde/iac@0.0.19':
-    resolution: {integrity: sha512-+RWhzE3OQwDaUYsK8cTp/s3OvJK4VPt4Nm4jrXAUldZ9otxWkbg/4q6nMVQIuREjMiCqzSBz/KAyyPfl981G6A==}
+  '@trytilde/iac@0.0.20':
+    resolution: {integrity: sha512-b3qQBqsbucsd8RXAPu8GUmIr455DrGeapZvMZuKsPNMQffQ7IQJkgpN2hzu3tDRY3VjOgl6d6syFck3pFNEkag==}
 
-  '@trytilde/sdk-claude-agent-node@0.0.19':
-    resolution: {integrity: sha512-gRr++tT/NAsT0W+iprFNEpuPLQTttvUa5zIUVkB6fropYuoJJKbNsEyYKqWTpjl+n8sPB09mMDk4QlHjsQ+kSA==}
+  '@trytilde/sdk-claude-agent-node@0.0.20':
+    resolution: {integrity: sha512-4LiZQI1ThmOrON4ePTMBpMdpg8WBC1swKC56WUxDmTs70+JO/Dm9gbviIV+pzw/BfljfKgYvu0cIvNClNoaZjg==}
     peerDependencies:
       '@anthropic-ai/claude-agent-sdk': ^0.3.337
       '@anthropic-ai/sdk': '>=0.93.0'
       '@modelcontextprotocol/sdk': ^1.29.0
       zod: ^4.0.0
 
-  '@trytilde/sdk-langchain-node@0.0.19':
-    resolution: {integrity: sha512-CVu19c+N9yiDCmAA4saXGVmM49w4bBG2GmCrsP6S0kmc8xTzYRtOhZuARZhUfYVQlvnq/fAMmo162HvbiL5FQg==}
+  '@trytilde/sdk-langchain-node@0.0.20':
+    resolution: {integrity: sha512-oUnAULWSKJXPuMq6/FtUASxdO4lwI31ZWKkFuS/V0omRklBJdjP2EHyeGtat4neBXCkEY71nlL69yshygU2rXQ==}
     peerDependencies:
       '@langchain/core': ^1.2.11
       langchain: ^1.5.11
 
-  '@trytilde/sdk-mastra-node@0.0.19':
-    resolution: {integrity: sha512-wB/hnvKPgU5W9IQGJJ/qruz5bmXQRvt4y66jQvLCJmeoeVspl/bKwsSoFa0LGfUPec7Q3svzliMELsatpjSiWQ==}
+  '@trytilde/sdk-mastra-node@0.0.20':
+    resolution: {integrity: sha512-Vssy/xviStxddC7eGWG56eur0uvl/JrcX4mfwTzlsAP35T3fsJg//OqcX2paVlKIJNA6+VvT/5txZyGY/VYE2Q==}
     peerDependencies:
       '@mastra/core': ^1.0.0
       ai: ^6.0.280
 
-  '@trytilde/sdk-openai-agents-node@0.0.19':
-    resolution: {integrity: sha512-k64tW+Kal2QxqlzpbVZWQH5U+cZvcWf4QDp5R5uj6MMnGnybsVKvMBeHdVcsI3xmBMP6uKUUjupOw6z4uA0pOA==}
+  '@trytilde/sdk-openai-agents-node@0.0.20':
+    resolution: {integrity: sha512-rQBDSMsJ6YsHUvysG6F7euKZfE5UFdjvR4aNSjbki8D1U7D5hfrCo9fB+NgIsj8yVttra5zAEtOJwZOM/Kt7lQ==}
     peerDependencies:
       '@openai/agents': ^0.18.0
 
-  '@trytilde/sdk-vercel-ai-node@0.0.19':
-    resolution: {integrity: sha512-arqS39zDfEu2Nv5bc2QuW+Z4MkW54upbW2lAZi4nnwQD/t2LQrFCh7ZGeML4iR+CF3ivHkY+xvCEGpPnDuleMQ==}
+  '@trytilde/sdk-vercel-ai-node@0.0.20':
+    resolution: {integrity: sha512-I/LLOt/1lnH+t+ON34ZUv08WOT6oDXI3KX+ljt7Hz3nQplt4tKfCdeRn1m24CPffD1kYUVEDSVDCXPonAMAQ2Q==}
     peerDependencies:
       ai: ^6.0.280
 
-  '@trytilde/sdk@0.0.19':
-    resolution: {integrity: sha512-n2diyJJsDV7cGuu1otIzeHp0YcHrDKeZ7o/HsCRObLrRoTWAWsD2hsgzyagIj0U3/hNwPzAe35OVMS1wxMvX0g==}
+  '@trytilde/sdk@0.0.20':
+    resolution: {integrity: sha512-q5RUDhqhX/10ymGobZoN2Ny7uu19MLFeZZ0LvG/Lw4rROfDC0EyMw/dLwPJQ7OmehHp6aimSFg1E1s7zZXYe0A==}
     hasBin: true
     peerDependencies:
-      '@trytilde/cli': 0.0.19
+      '@trytilde/cli': 0.0.20
       zod: ^4.6.1
 
   '@types/debug@4.1.13':
@@ -2696,94 +2696,94 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@trytilde/agent@0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)':
+  '@trytilde/agent@0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)':
     dependencies:
       '@ai-sdk/anthropic': 3.0.146(zod@4.6.7)
       '@ai-sdk/openai': 3.0.112(zod@4.6.7)
-      '@trytilde/iac': 0.0.19
-      '@trytilde/sdk': 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
-      '@trytilde/sdk-vercel-ai-node': 0.0.19(@trytilde/cli@0.0.19)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)
+      '@trytilde/iac': 0.0.20
+      '@trytilde/sdk': 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
+      '@trytilde/sdk-vercel-ai-node': 0.0.20(@trytilde/cli@0.0.20)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)
       ai: 6.0.280(zod@4.6.7)
       xlsx: https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz
     transitivePeerDependencies:
       - '@trytilde/cli'
       - zod
 
-  '@trytilde/cli-darwin-arm64@0.0.19':
+  '@trytilde/cli-darwin-arm64@0.0.20':
     optional: true
 
-  '@trytilde/cli-darwin-x64@0.0.19':
+  '@trytilde/cli-darwin-x64@0.0.20':
     optional: true
 
-  '@trytilde/cli-linux-arm64@0.0.19':
+  '@trytilde/cli-linux-arm64@0.0.20':
     optional: true
 
-  '@trytilde/cli-linux-x64@0.0.19':
+  '@trytilde/cli-linux-x64@0.0.20':
     optional: true
 
-  '@trytilde/cli-win32-x64@0.0.19':
+  '@trytilde/cli-win32-x64@0.0.20':
     optional: true
 
-  '@trytilde/cli@0.0.19':
+  '@trytilde/cli@0.0.20':
     optionalDependencies:
-      '@trytilde/cli-darwin-arm64': 0.0.19
-      '@trytilde/cli-darwin-x64': 0.0.19
-      '@trytilde/cli-linux-arm64': 0.0.19
-      '@trytilde/cli-linux-x64': 0.0.19
-      '@trytilde/cli-win32-x64': 0.0.19
+      '@trytilde/cli-darwin-arm64': 0.0.20
+      '@trytilde/cli-darwin-x64': 0.0.20
+      '@trytilde/cli-linux-arm64': 0.0.20
+      '@trytilde/cli-linux-x64': 0.0.20
+      '@trytilde/cli-win32-x64': 0.0.20
 
-  '@trytilde/contracts@0.0.19':
+  '@trytilde/contracts@0.0.20':
     dependencies:
       '@bufbuild/protobuf': 2.14.1
 
-  '@trytilde/iac@0.0.19': {}
+  '@trytilde/iac@0.0.20': {}
 
-  '@trytilde/sdk-claude-agent-node@0.0.19(@anthropic-ai/claude-agent-sdk@0.3.337(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(zod@4.6.7))(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@trytilde/cli@0.0.19)(zod@4.6.7)':
+  '@trytilde/sdk-claude-agent-node@0.0.20(@anthropic-ai/claude-agent-sdk@0.3.337(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(zod@4.6.7))(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@trytilde/cli@0.0.20)(zod@4.6.7)':
     dependencies:
       '@anthropic-ai/claude-agent-sdk': 0.3.337(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(zod@4.6.7)
       '@anthropic-ai/sdk': 1.18.0(zod@4.6.7)
       '@modelcontextprotocol/sdk': 1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7)
-      '@trytilde/sdk': 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+      '@trytilde/sdk': 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@trytilde/cli'
 
-  '@trytilde/sdk-langchain-node@0.0.19(3a740f5588c2d32c59347faea429f2e6)':
+  '@trytilde/sdk-langchain-node@0.0.20(b1aee34ccf9c3545b48fab320170f7a9)':
     dependencies:
       '@langchain/core': 1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
-      '@trytilde/sdk': 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+      '@trytilde/sdk': 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       langchain: 1.5.11(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
     transitivePeerDependencies:
       - '@trytilde/cli'
       - zod
 
-  '@trytilde/sdk-mastra-node@0.0.19(@mastra/core@1.67.0(@bufbuild/protobuf@2.14.1)(@opentelemetry/api@1.10.0)(ai@6.0.280(zod@4.6.7))(express@5.3.0)(zod@4.6.7))(@trytilde/cli@0.0.19)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)':
+  '@trytilde/sdk-mastra-node@0.0.20(@mastra/core@1.67.0(@bufbuild/protobuf@2.14.1)(@opentelemetry/api@1.10.0)(ai@6.0.280(zod@4.6.7))(express@5.3.0)(zod@4.6.7))(@trytilde/cli@0.0.20)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)':
     dependencies:
       '@mastra/core': 1.67.0(@bufbuild/protobuf@2.14.1)(@opentelemetry/api@1.10.0)(ai@6.0.280(zod@4.6.7))(express@5.3.0)(zod@4.6.7)
-      '@trytilde/sdk': 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
-      '@trytilde/sdk-vercel-ai-node': 0.0.19(@trytilde/cli@0.0.19)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)
+      '@trytilde/sdk': 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
+      '@trytilde/sdk-vercel-ai-node': 0.0.20(@trytilde/cli@0.0.20)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)
       ai: 6.0.280(zod@4.6.7)
     transitivePeerDependencies:
       - '@trytilde/cli'
       - zod
 
-  '@trytilde/sdk-openai-agents-node@0.0.19(@openai/agents@0.18.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(@trytilde/cli@0.0.19)(zod@4.6.7)':
+  '@trytilde/sdk-openai-agents-node@0.0.20(@openai/agents@0.18.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(@trytilde/cli@0.0.20)(zod@4.6.7)':
     dependencies:
       '@openai/agents': 0.18.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7)
-      '@trytilde/sdk': 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+      '@trytilde/sdk': 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
     transitivePeerDependencies:
       - '@trytilde/cli'
       - zod
 
-  '@trytilde/sdk-vercel-ai-node@0.0.19(@trytilde/cli@0.0.19)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)':
+  '@trytilde/sdk-vercel-ai-node@0.0.20(@trytilde/cli@0.0.20)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)':
     dependencies:
-      '@trytilde/sdk': 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+      '@trytilde/sdk': 0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)
       ai: 6.0.280(zod@4.6.7)
     transitivePeerDependencies:
       - '@trytilde/cli'
       - zod
 
-  '@trytilde/sdk@0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)':
+  '@trytilde/sdk@0.0.20(@trytilde/cli@0.0.20)(zod@4.6.7)':
     dependencies:
       '@bufbuild/protobuf': 2.14.1
       '@connectrpc/connect': 2.2.0(@bufbuild/protobuf@2.14.1)
@@ -2796,8 +2796,8 @@ snapshots:
       '@opentelemetry/resources': 3.1.2(@opentelemetry/api@1.10.0)
       '@opentelemetry/sdk-logs': 3.1.2(@opentelemetry/api@1.10.0)
       '@opentelemetry/sdk-trace': 3.1.2(@opentelemetry/api@1.10.0)
-      '@trytilde/cli': 0.0.19
-      '@trytilde/contracts': 0.0.19
+      '@trytilde/cli': 0.0.20
+      '@trytilde/contracts': 0.0.20
       zod: 4.6.7
 
   '@types/debug@4.1.13':

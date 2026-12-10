@@ -13,10 +13,10 @@ Ask it a question. It will:
 
 | | |
 |---|---|
-| A SQL database or data warehouse, such as Postgres, Snowflake or BigQuery | The code uses a Neon (Postgres) connection named `warehouse` |
+| A SQL database or data warehouse, such as Postgres, Snowflake or BigQuery | The code uses a PostgreSQL connection named `warehouse` |
 | A sandbox | The code uses Tilde Cloud's sandbox with the `debian-python` image (Starter plan and up) |
 
-Any other provider works. Connect it in Tilde, or add its MCP server. Then change the connection's `.ref(...)` line in `src/index.ts`, and the tool names beside it to the ones your provider offers. Snowflake and BigQuery are not in the catalog: add their MCP server.
+Any other provider works. Connect it in Tilde, or add its MCP server. Then change the connection's `.ref(...)` line in `src/index.ts`, and the tool names beside it to the ones your provider offers. Snowflake and BigQuery are in the catalog too: use `snowflake.ref(...)` or `bigquery.ref(...)`.
 
 `tilde deploy --dry-run` links to any connection you are missing.
 

@@ -6,8 +6,8 @@
   "type": "module",
   "dependencies": {
     "@opentelemetry/api": "1.10.0",
-    "@trytilde/agent": "0.0.19",
-    "@trytilde/iac": "0.0.19",
+    "@trytilde/agent": "0.0.20",
+    "@trytilde/iac": "0.0.20",
     "zod": "4.6.7"
   },
   "devDependencies": {
