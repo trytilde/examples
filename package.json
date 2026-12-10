@@ -6,12 +6,12 @@
   "type": "module",
   "packageManager": "pnpm@10.33.1",
   "engines": {
-    "node": ">=22"
+    "node": ">=22.15"
   },
   "devDependencies": {
-    "@trytilde/agent": "0.0.17",
-    "@trytilde/cli": "0.0.17",
-    "@trytilde/iac": "0.0.17",
+    "@trytilde/agent": "0.0.19",
+    "@trytilde/cli": "0.0.19",
+    "@trytilde/iac": "0.0.19",
     "@types/node": "24.3.0",
     "typescript": "5.9.3"
   }

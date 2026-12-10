@@ -1,8 +1,8 @@
 # Hello Claude Agent SDK
 
-**Tilde cannot host this agent today.** See [Where it runs](#where-it-runs). The code shows the wiring: read it and copy the part you need.
+A small agent built with the [Claude Agent SDK](https://docs.claude.com/en/api/agent-sdk/overview) and hosted by Tilde. It says hello, rolls dice, searches the web and runs code in a sandbox. It shows each Tilde primitive once, so copy the part you need.
 
-A small agent built with the [Claude Agent SDK](https://docs.claude.com/en/api/agent-sdk/overview) and wired to Tilde. It says hello, rolls dice, searches the web and runs code in a sandbox. It shows each Tilde primitive once.
+The Claude Agent SDK runs the Claude Code binary, which is too large for a zip, so `tilde deploy` publishes this agent as an archive. Its first run after a cold start is slower, because the files are downloaded and unpacked first.
 
 **Needs:** a Parallel Search connection, which needs no account. The Tilde sandbox is on the Starter plan and up.
 
@@ -22,10 +22,6 @@ A small agent built with the [Claude Agent SDK](https://docs.claude.com/en/api/a
 
 The Claude Agent SDK is Claude Code as a library. `tildeQuery` from `@trytilde/sdk-claude-agent-node` wraps its `query`: Claude Code's own tools (`Bash`, `Read`, `Write`, ...) stay off, and Tilde's tools reach Claude as `mcp__tilde__<name>` from an MCP server inside the agent's process. The SDK has no model client to build. The adapter sends Claude Code's model calls to the inference alias you name.
 
-## Where it runs
-
-The Claude Agent SDK starts the Claude Code binary as a subprocess. The binary is a platform package of about 400 MB. A deployment hosted by Tilde is one bundled module of at most 45 MiB without `node_modules`, so it cannot hold the binary, and a run there fails with "Native CLI binary ... not found". Until hosted deployments can carry it, run this agent where `node_modules` is installed: your own server or container.
-
 ## Set up
 
 Create the search connection once:
@@ -44,13 +40,13 @@ tilde deploy
 tilde chat "Hello Claude Agent SDK"
 ```
 
-Today the deploy succeeds and each run fails, because the hosted bundle has no Claude Code binary. See [Where it runs](#where-it-runs).
+`tilde deploy` installs the Claude Agent SDK for the hosted runtime with npm, so npm must be on your `PATH`.
 
 The routine is created disabled. Turn it on in Tilde, or add `enabled: true` to `morningHello` in `src/index.ts` and deploy again.
 
 ## Add a Tilde-hosted skill
 
-A skill group assigned to the agent in Tilde reaches it on its next invocation. The code does not change.
+Assign a skill group to the agent in Tilde. The agent has its skills on its next invocation, with no deploy. The code does not change.
 
 ```sh
 tilde skills catalog                                   # ready-made groups

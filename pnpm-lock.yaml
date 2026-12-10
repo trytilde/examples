@@ -12,14 +12,14 @@ importers:
   .:
     devDependencies:
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/cli':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
       '@types/node':
         specifier: 24.3.0
         version: 24.3.0
@@ -30,11 +30,11 @@ importers:
   agents/bug-triage:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -49,11 +49,11 @@ importers:
   agents/call-analysis:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -68,11 +68,11 @@ importers:
   agents/ci-triage:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -87,11 +87,11 @@ importers:
   agents/code-review-bot:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -106,14 +106,14 @@ importers:
   agents/crm:
     dependencies:
       '@opentelemetry/api':
-        specifier: 1.9.1
-        version: 1.9.1
+        specifier: 1.10.0
+        version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -131,14 +131,14 @@ importers:
   agents/customer-service:
     dependencies:
       '@opentelemetry/api':
-        specifier: 1.9.1
-        version: 1.9.1
+        specifier: 1.10.0
+        version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -156,14 +156,54 @@ importers:
   agents/data-analyst:
     dependencies:
       '@opentelemetry/api':
-        specifier: 1.9.1
-        version: 1.9.1
+        specifier: 1.10.0
+        version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+    devDependencies:
+      '@types/node':
+        specifier: 24.3.0
+        version: 24.3.0
+      esbuild:
+        specifier: 0.25.12
+        version: 0.25.12
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
+  agents/hello-claude-agent-sdk:
+    dependencies:
+      '@anthropic-ai/claude-agent-sdk':
+        specifier: 0.3.337
+        version: 0.3.337(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(zod@4.6.7)
+      '@anthropic-ai/sdk':
+        specifier: 1.18.0
+        version: 1.18.0(zod@4.6.7)
+      '@modelcontextprotocol/sdk':
+        specifier: 1.32.2
+        version: 1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7)
+      '@opentelemetry/api':
+        specifier: 1.10.0
+        version: 1.10.0
+      '@trytilde/agent':
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+      '@trytilde/iac':
+        specifier: 0.0.19
+        version: 0.0.19
+      '@trytilde/sdk':
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+      '@trytilde/sdk-claude-agent-node':
+        specifier: 0.0.19
+        version: 0.0.19(@anthropic-ai/claude-agent-sdk@0.3.337(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(zod@4.6.7))(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@trytilde/cli@0.0.19)(zod@4.6.7)
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -182,28 +222,28 @@ importers:
     dependencies:
       '@langchain/core':
         specifier: 1.2.11
-        version: 1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+        version: 1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
       '@langchain/openai':
         specifier: 1.5.13
-        version: 1.5.13(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(undici@6.29.2)(ws@8.23.2)
+        version: 1.5.13(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(undici@6.29.2)(ws@8.23.2)
       '@opentelemetry/api':
-        specifier: 1.9.1
-        version: 1.9.1
+        specifier: 1.10.0
+        version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
       '@trytilde/sdk':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/sdk-langchain-node':
-        specifier: 0.0.17
-        version: 0.0.17(a9ea1a8d69c31148c53790d4ed48f5cc)
+        specifier: 0.0.19
+        version: 0.0.19(3a740f5588c2d32c59347faea429f2e6)
       langchain:
         specifier: 1.5.11
-        version: 1.5.11(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+        version: 1.5.11(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -225,22 +265,22 @@ importers:
         version: 3.0.112(zod@4.6.7)
       '@mastra/core':
         specifier: 1.67.0
-        version: 1.67.0(@bufbuild/protobuf@2.14.1)(@opentelemetry/api@1.9.1)(ai@6.0.280(zod@4.6.7))(express@5.3.0)(zod@4.6.7)
+        version: 1.67.0(@bufbuild/protobuf@2.14.1)(@opentelemetry/api@1.10.0)(ai@6.0.280(zod@4.6.7))(express@5.3.0)(zod@4.6.7)
       '@opentelemetry/api':
-        specifier: 1.9.1
-        version: 1.9.1
+        specifier: 1.10.0
+        version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
       '@trytilde/sdk':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/sdk-mastra-node':
-        specifier: 0.0.17
-        version: 0.0.17(@mastra/core@1.67.0(@bufbuild/protobuf@2.14.1)(@opentelemetry/api@1.9.1)(ai@6.0.280(zod@4.6.7))(express@5.3.0)(zod@4.6.7))(@trytilde/cli@0.0.17)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@mastra/core@1.67.0(@bufbuild/protobuf@2.14.1)(@opentelemetry/api@1.10.0)(ai@6.0.280(zod@4.6.7))(express@5.3.0)(zod@4.6.7))(@trytilde/cli@0.0.19)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)
       ai:
         specifier: 6.0.280
         version: 6.0.280(zod@4.6.7)
@@ -264,20 +304,20 @@ importers:
         specifier: 0.18.0
         version: 0.18.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7)
       '@opentelemetry/api':
-        specifier: 1.9.1
-        version: 1.9.1
+        specifier: 1.10.0
+        version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
       '@trytilde/sdk':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/sdk-openai-agents-node':
-        specifier: 0.0.17
-        version: 0.0.17(@openai/agents@0.18.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@openai/agents@0.18.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(@trytilde/cli@0.0.19)(zod@4.6.7)
       openai:
         specifier: 7.17.0
         version: 7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7)
@@ -301,20 +341,20 @@ importers:
         specifier: 3.0.112
         version: 3.0.112(zod@4.6.7)
       '@opentelemetry/api':
-        specifier: 1.9.1
-        version: 1.9.1
+        specifier: 1.10.0
+        version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
       '@trytilde/sdk':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/sdk-vercel-ai-node':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)
       ai:
         specifier: 6.0.280
         version: 6.0.280(zod@4.6.7)
@@ -335,8 +375,8 @@ importers:
   agents/hello-world-agent:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -351,11 +391,11 @@ importers:
   agents/inbox-triage:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -370,11 +410,11 @@ importers:
   agents/meeting-prep:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -389,11 +429,11 @@ importers:
   agents/pr-digest:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -408,11 +448,11 @@ importers:
   agents/release-notes:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -427,14 +467,14 @@ importers:
   agents/research-assistant:
     dependencies:
       '@opentelemetry/api':
-        specifier: 1.9.1
-        version: 1.9.1
+        specifier: 1.10.0
+        version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -452,14 +492,14 @@ importers:
   agents/sales:
     dependencies:
       '@opentelemetry/api':
-        specifier: 1.9.1
-        version: 1.9.1
+        specifier: 1.10.0
+        version: 1.10.0
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -477,11 +517,11 @@ importers:
   agents/software-engineer:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
+        specifier: 0.0.19
+        version: 0.0.19
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -496,51 +536,11 @@ importers:
   agents/web-monitor:
     dependencies:
       '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+        specifier: 0.0.19
+        version: 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
-    devDependencies:
-      '@types/node':
-        specifier: 24.3.0
-        version: 24.3.0
-      esbuild:
-        specifier: 0.25.12
-        version: 0.25.12
-      typescript:
-        specifier: 5.9.3
-        version: 5.9.3
-
-  not-hosted/hello-claude-agent-sdk:
-    dependencies:
-      '@anthropic-ai/claude-agent-sdk':
-        specifier: 0.3.337
-        version: 0.3.337(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(zod@4.6.7)
-      '@anthropic-ai/sdk':
-        specifier: 1.18.0
-        version: 1.18.0(zod@4.6.7)
-      '@modelcontextprotocol/sdk':
-        specifier: 1.32.2
-        version: 1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7)
-      '@opentelemetry/api':
-        specifier: 1.9.1
-        version: 1.9.1
-      '@trytilde/agent':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
-      '@trytilde/iac':
-        specifier: 0.0.17
-        version: 0.0.17
-      '@trytilde/sdk':
-        specifier: 0.0.17
-        version: 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
-      '@trytilde/sdk-claude-agent-node':
-        specifier: 0.0.17
-        version: 0.0.17(@anthropic-ai/claude-agent-sdk@0.3.337(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(zod@4.6.7))(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@trytilde/cli@0.0.17)(zod@4.6.7)
-      zod:
-        specifier: 4.6.7
-        version: 4.6.7
+        specifier: 0.0.19
+        version: 0.0.19
     devDependencies:
       '@types/node':
         specifier: 24.3.0
@@ -1002,25 +1002,19 @@ packages:
     peerDependencies:
       zod: ^4.0.0
 
-  '@opentelemetry/api-logs@0.222.0':
-    resolution: {integrity: sha512-9mb1If+IF6u0ZVXkHQ6ogEae5HwA6ajIVUgpSDQyRASxft6BSXHvBvPooRle3yFN/fKnCdSOnuu0OC3PLcF6+g==}
+  '@opentelemetry/api@1.10.0':
+    resolution: {integrity: sha512-lMkyes8iHrG+mk6WH7X70MdCLI2RS0FwNBY1PyQ8UemaijE2m5mv5A0Niy3HtbYTFrgkUEQjFMXmSAk2hQDuPQ==}
     engines: {node: '>=8.0.0'}
 
   '@opentelemetry/api@1.9.1':
     resolution: {integrity: sha512-gLyJlPHPZYdAk1JENA9LeHejZe1Ti77/pTeFm/nMXmQH/HFZlcS/O2XJB+L8fkbrNSqhdtlvjBVjxwUYanNH5Q==}
     engines: {node: '>=8.0.0'}
 
-  '@opentelemetry/context-async-hooks@2.12.0':
-    resolution: {integrity: sha512-iK/1nD7mmZVkuYjVjkdFBiCvzntJdFny1S3CYbUYyOq7V5enL6XX+gJ7eh965L1LnS11VA8mQ7Ej/ck04SB0MQ==}
-    engines: {node: ^18.19.0 || >=20.6.0}
+  '@opentelemetry/context-async-hooks@3.1.2':
+    resolution: {integrity: sha512-2TDXgwntFgi+A3/7eu7IBhBuxtyFSKiId+piSBGv6+MYxx1qMMYRslf2iwl8CiT0hOHnzo8XU9WeDI4xOxkgeg==}
+    engines: {node: '>=22.15.0'}
     peerDependencies:
-      '@opentelemetry/api': '>=1.0.0 <1.10.0'
-
-  '@opentelemetry/core@2.11.0':
-    resolution: {integrity: sha512-7YP44XH0tV6+Mb54x2YGf84i7yi+31MBZlE8JwvozkxyTvXbSp10X7cI7YE49ChJ3shMJoBmCJF3+1QFBJctGA==}
-    engines: {node: ^18.19.0 || >=20.6.0}
-    peerDependencies:
-      '@opentelemetry/api': '>=1.0.0 <1.10.0'
+      '@opentelemetry/api': '>=1.0.0 <1.11.0'
 
   '@opentelemetry/core@2.12.0':
     resolution: {integrity: sha512-1HsSAuvT4/my0QrXWsyXFdWjKaPeCHsismKZgEEIb8NK13LP6DrMRlsUbvD/0F9mDWK3xDom9AMv3IscxgOnOQ==}
@@ -1028,41 +1022,35 @@ packages:
     peerDependencies:
       '@opentelemetry/api': '>=1.0.0 <1.10.0'
 
-  '@opentelemetry/core@2.12.1':
-    resolution: {integrity: sha512-3hr6Pj0/G0oVgIGb97IVcw9BjZ6eudonKjrmQxw7JquyU/XmVbJelkmyoU0sT/OvHGkv+r1tcrwv8MbSX7aKHw==}
-    engines: {node: ^18.19.0 || >=20.6.0}
+  '@opentelemetry/core@3.1.2':
+    resolution: {integrity: sha512-Vbur9GXZq8dev/3urTac9519yJjQohCOyWBl1F2wF8oLvBmHo13QYL5VmBJUaU2GVyoGzYwv/tupCv/34s79OQ==}
+    engines: {node: '>=22.15.0'}
     peerDependencies:
-      '@opentelemetry/api': '>=1.0.0 <1.10.0'
+      '@opentelemetry/api': '>=1.10.0 <1.11.0'
 
-  '@opentelemetry/exporter-logs-otlp-proto@0.222.0':
-    resolution: {integrity: sha512-LlCDJuaznfFPzjHoKXjN/r9T5pgCZpmVheZ/EmwMUhMvpxI7RXDmsdLXoYpl5suYQNkwyXAUZhVEXKe3lev8Hg==}
-    engines: {node: ^18.19.0 || >=20.6.0}
+  '@opentelemetry/exporter-logs-otlp-proto@0.302.0':
+    resolution: {integrity: sha512-gvdGBpr6rIa8JdWHcVihjDlmZ+sUYr1+yaMCo/9mHhTjYr7IonXg9uweytdna3BKDV59nvO6QEETmtK7LANCVg==}
+    engines: {node: '>=22.15.0'}
     peerDependencies:
-      '@opentelemetry/api': ^1.3.0
+      '@opentelemetry/api': ^1.10.0
 
-  '@opentelemetry/exporter-trace-otlp-proto@0.222.0':
-    resolution: {integrity: sha512-imLrLzNhnABJt3tUyT63h6MqfZrG3Gdv3TE7+OUQTvwD088RfCUx3rF01lcgfu2KXBFk13vwi0yKZLvFEalkIA==}
-    engines: {node: ^18.19.0 || >=20.6.0}
+  '@opentelemetry/exporter-trace-otlp-proto@0.302.0':
+    resolution: {integrity: sha512-/FYekXR/DNP1N+JN4xeZWND/fIbtlgRBwCgdYllmfgM4kBB9gJ94T7cLo//hYOEdh4r1cvFqRhthoIIGsPY0cQ==}
+    engines: {node: '>=22.15.0'}
     peerDependencies:
-      '@opentelemetry/api': ^1.3.0
+      '@opentelemetry/api': ^1.10.0
 
-  '@opentelemetry/otlp-exporter-base@0.222.0':
-    resolution: {integrity: sha512-YbywG3veEm2Fb6TbdxRkuquWob6eVWXuA8/Ba1tXz9jHfUqpdE3keilOHEtPboC4CvS1bjeeVfNkWGOOrLj+lw==}
-    engines: {node: ^18.19.0 || >=20.6.0}
+  '@opentelemetry/otlp-exporter-base@0.302.0':
+    resolution: {integrity: sha512-gZhzzeTkN5wc1yPclYCoRcPkqN9ro9ZBP/2GzfVSX3OR5LqmqurnfGCOPLiaPEPxQc3RkMlBQ8vhgDmhVT9SHA==}
+    engines: {node: '>=22.15.0'}
     peerDependencies:
-      '@opentelemetry/api': ^1.3.0
+      '@opentelemetry/api': ^1.10.0
 
-  '@opentelemetry/otlp-transformer@0.222.0':
-    resolution: {integrity: sha512-/F3BZ89+CJQnZkMh2tCrtcdB+XT2Dxhj4FFE+WPQ//413hmFL0/RfEX6vgOIWGhiSzrkHWTK3+6SiT7K5/g/jQ==}
-    engines: {node: ^18.19.0 || >=20.6.0}
+  '@opentelemetry/otlp-transformer@0.302.0':
+    resolution: {integrity: sha512-xla6PaPPlqqAGeHWv7c+J1Rk94fgaXynBTbDLnahzoVknyJO12wZ3Kd31+9qHkhefv+bZxjuwOwUFVFutfUPKw==}
+    engines: {node: '>=22.15.0'}
     peerDependencies:
-      '@opentelemetry/api': ^1.3.0
-
-  '@opentelemetry/resources@2.11.0':
-    resolution: {integrity: sha512-Ie7+8q8MDF4FAEQCKVMTx3ReUvxiIAgIiiW3c9JdmP8+HMcDy20puT+AHjexnExgnbvBxjQ9fjkFDWrikJ2jQA==}
-    engines: {node: ^18.19.0 || >=20.6.0}
-    peerDependencies:
-      '@opentelemetry/api': '>=1.3.0 <1.10.0'
+      '@opentelemetry/api': '>=1.10.0 <1.11.0'
 
   '@opentelemetry/resources@2.12.0':
     resolution: {integrity: sha512-+rSRoOdln6NhXTVcBdHSlZxJDNzwxadeweK2ltZO3tVtfp6aklABc06xclDk6ovRR+EiGgIcSbh/6NgjFhnb3A==}
@@ -1070,23 +1058,23 @@ packages:
     peerDependencies:
       '@opentelemetry/api': '>=1.3.0 <1.10.0'
 
-  '@opentelemetry/resources@2.12.1':
-    resolution: {integrity: sha512-IwrNcuLCvnJAnNLkXxx0Uw+rjBkVW6VGQrhd7PanNf0LavOzkTk9sDAjdqegM7p/VdxefNRrii6d+wBRJfz35g==}
-    engines: {node: ^18.19.0 || >=20.6.0}
+  '@opentelemetry/resources@3.1.2':
+    resolution: {integrity: sha512-/ac9vd4ociBgZmFSJp/p6E5FR3FAf2/q0wHpybVZnw7o6Xm4HVNh83HUxvq8LzDftqREtMO8bkyl3bou6Hayiw==}
+    engines: {node: '>=22.15.0'}
     peerDependencies:
-      '@opentelemetry/api': '>=1.3.0 <1.10.0'
+      '@opentelemetry/api': '>=1.10.0 <1.11.0'
 
-  '@opentelemetry/sdk-logs@0.222.0':
-    resolution: {integrity: sha512-+19YHODIjaUCArxleaJtuufFZVpz/xvvK+VllQqE+W8hHolxdoRwHfK/s667zezwh1hkx6FFF+oYzetYgqK+Bg==}
-    engines: {node: ^18.19.0 || >=20.6.0}
+  '@opentelemetry/sdk-logs@3.1.2':
+    resolution: {integrity: sha512-7v4vYf/zjc/FH42IhkDoc+cEkAGkkH+40TqOwPoA7zmWxYHFTXe4ForjdiI4jHT84SKoeIOhHLOh2HRVMhs2Ug==}
+    engines: {node: '>=22.15.0'}
     peerDependencies:
-      '@opentelemetry/api': '>=1.4.0 <1.10.0'
+      '@opentelemetry/api': '>=1.10.0 <1.11.0'
 
-  '@opentelemetry/sdk-metrics@2.11.0':
-    resolution: {integrity: sha512-7GXXcObyHyDUUSG+L+kJoquty01bzm7ivE7+SSgXXJcHuPzGviptxwARmI2c+bnnxjexGQbJnyNlN8HxBP/Y7A==}
-    engines: {node: ^18.19.0 || >=20.6.0}
+  '@opentelemetry/sdk-metrics@3.1.2':
+    resolution: {integrity: sha512-YtvERiB1MNAU3KXe0f5MEW1ShaVZz4avY8ugM0Tp2BQQ1H1MCMLy4cPmCig48mCsArrsxDxKkASZAw+vTHkGxQ==}
+    engines: {node: '>=22.15.0'}
     peerDependencies:
-      '@opentelemetry/api': '>=1.9.0 <1.10.0'
+      '@opentelemetry/api': '>=1.10.0 <1.11.0'
 
   '@opentelemetry/sdk-trace-base@2.12.0':
     resolution: {integrity: sha512-JOERgZCxRM06FEJ5kEWxlSRChah6MmXDx3KwCruqEv/iEyLkTokCSemf2y1w8oIHtfrr8EVTpzebq/31vn2Cpg==}
@@ -1095,24 +1083,17 @@ packages:
     peerDependencies:
       '@opentelemetry/api': '>=1.3.0 <1.10.0'
 
-  '@opentelemetry/sdk-trace-node@2.12.0':
-    resolution: {integrity: sha512-9DufH1IlmQMoKAfot5y/FhTP1RnmhLb5K6eKmJO/bvzPjYwPAazoiAUbTZFdPbqxOXN0FEbhZx/e6SB1Og4jmg==}
-    engines: {node: ^18.19.0 || >=20.6.0}
-    deprecated: Use @opentelemetry/sdk-trace package
-    peerDependencies:
-      '@opentelemetry/api': '>=1.0.0 <1.10.0'
-
-  '@opentelemetry/sdk-trace@2.11.0':
-    resolution: {integrity: sha512-fFnTqGm8/G73GQVnxYi7LXa1ZVYEUvgL6XI1LpvV0bPC7WQ/ZGgKxCSl8FnlZBKto9JHHEFTO6s6CUpvvtwFrA==}
-    engines: {node: ^18.19.0 || >=20.6.0}
-    peerDependencies:
-      '@opentelemetry/api': '>=1.3.0 <1.10.0'
-
   '@opentelemetry/sdk-trace@2.12.0':
     resolution: {integrity: sha512-ImVuRQ6faOsTi1Wna88s2avgrrf/iDgXPigIeynkUhjstMuoQUDOJXgkez2j1mlU4btjXcXBGa+q7qKFYR3GsA==}
     engines: {node: ^18.19.0 || >=20.6.0}
     peerDependencies:
       '@opentelemetry/api': '>=1.3.0 <1.10.0'
+
+  '@opentelemetry/sdk-trace@3.1.2':
+    resolution: {integrity: sha512-zRZ9ECT3aZnBlVW9cuvnHJzs1Vl6nMT3PeeJLzRapCrOJ/Y/MPkkSV0FYu/P3mXSmtf8MSWTxUiwLPppCiJscg==}
+    engines: {node: '>=22.15.0'}
+    peerDependencies:
+      '@opentelemetry/api': '>=1.10.0 <1.11.0'
 
   '@opentelemetry/semantic-conventions@1.45.0':
     resolution: {integrity: sha512-aOP45mbcOKbQVvFWfQmgoOPT8R2iwbbbgl83k4CujGV9BrJhFr3qG55MFpwFs4YLabpuW3HhzUY9eQxPlDqaZw==}
@@ -1145,81 +1126,81 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@trytilde/agent@0.0.17':
-    resolution: {integrity: sha512-A9vi9Hr2BlsBZj6vSJ1UDp9KAtw2TKHzjTyNHutvdkb2VN+j4Prz5JLJBGRaKV2F9ozd+HjYrR9Z0hXmsPQHVg==}
+  '@trytilde/agent@0.0.19':
+    resolution: {integrity: sha512-YT7iAxCnhy9OX9lOgRXjfsRjCDQFgqhgbAM3x9+M1K9Vft02RjF7wpDO/fs8Kmr84v/XkXXKddOp+oWCHXPtKQ==}
     hasBin: true
 
-  '@trytilde/cli-darwin-arm64@0.0.17':
-    resolution: {integrity: sha512-VpIXHK6O8R557E+tyd69O88ijpoBbQor/AVcnrdvVKD25PsEzG/h1Dv1Ds9CdtR1WcHZDdIcZMBXmegeEUiHVg==}
+  '@trytilde/cli-darwin-arm64@0.0.19':
+    resolution: {integrity: sha512-Uswkk+qzLQSHEepUHzPqhsTgSkIbPLwvjf2Dc7rh16nLDWJELp1ZSCAiO77mIYrImbOiZlVbbz5kMk4AA21jsg==}
     cpu: [arm64]
     os: [darwin]
 
-  '@trytilde/cli-darwin-x64@0.0.17':
-    resolution: {integrity: sha512-hh8s3Ya+vaGHcQskvMkniN2AFuZWQ4PpodqKPfE4jY7KDqT1y8jdGKCrAZxj4JlUmd9ToBUTqzN6FcOXDdgXfw==}
+  '@trytilde/cli-darwin-x64@0.0.19':
+    resolution: {integrity: sha512-EEzXDTDwK5k3VY7QrMpxNdb3S+zowzGkmbdxqqS33NlMmGE3upP193WgpMr5ZnLQ1XlmmsYv1cr0vd4+Ab0aKw==}
     cpu: [x64]
     os: [darwin]
 
-  '@trytilde/cli-linux-arm64@0.0.17':
-    resolution: {integrity: sha512-a3Fu4ZwAq1KmJ4AwMhexE37pH6rh8UXHZjGFJb3Fn9qqFNfaFSHeLnTzZCEm2HIz4X9cXjuXCKyGIIPnh2119w==}
+  '@trytilde/cli-linux-arm64@0.0.19':
+    resolution: {integrity: sha512-xALIEfpqO3h/7w66ggzHNNLMNi+Uo8B5F1IgJMRIDIYDramh4ZGQG3MtqvjNd1it/LpU5spzSnX6E+q5t5F93g==}
     cpu: [arm64]
     os: [linux]
 
-  '@trytilde/cli-linux-x64@0.0.17':
-    resolution: {integrity: sha512-wdnJVzLdM3mAJTUtOH/wx+qtcZVomFus/DhLq0ZKbTjRTI76Ednb5EUZKxah6toqQci/IqoeQNEDJRTPnp+zsw==}
+  '@trytilde/cli-linux-x64@0.0.19':
+    resolution: {integrity: sha512-2z8kzC5yXBraNo9RxYd11XvR1NcNgo/9EER1QpgGJXyP7FuzRbvM7OJ2Po3S3CoOcteOyYdUwQ4HSCOR8vIcKw==}
     cpu: [x64]
     os: [linux]
 
-  '@trytilde/cli-win32-x64@0.0.17':
-    resolution: {integrity: sha512-M570qzpvpkxWoHi76wb4BqIxkeg77euXn0pvAidA0GTW93AwSVCXW0YD9nRL7cvBP2B/UlpQIKe9rutL17NilQ==}
+  '@trytilde/cli-win32-x64@0.0.19':
+    resolution: {integrity: sha512-1v9GsfTc1Bk2cZiU6SJ/IEh96HKM+B+sqNkuDhFdBtrF7yxckfb/B8GGmuvk7ZWoSXROXZrIzo19If8BRLIEZg==}
     cpu: [x64]
     os: [win32]
 
-  '@trytilde/cli@0.0.17':
-    resolution: {integrity: sha512-ZAK0JInTAqxLX9m2q+seVBz5d9copHVXhFgSSQEFaaTGXFjWSyV9Inavhr89BYmBpgFTUmTbMjgGqSCPPNY46w==}
+  '@trytilde/cli@0.0.19':
+    resolution: {integrity: sha512-JTuzbdcrxgfjRBktCrjs/Aud5XkJoR+obdKoZjV+VyqyvugYyRyj3GutLlmy0ZmRnxl82beTbQ1FGGJbOipGXg==}
     engines: {node: '>=20'}
     hasBin: true
 
-  '@trytilde/contracts@0.0.17':
-    resolution: {integrity: sha512-meKk80XIB0Yfj3/ChNsaWIPYWDDY2Gd75FJ6lXMQSUKt5yWh/XZ89Uz+uffyMoAMjXdj9oKT3i9AXV1se5aw+g==}
+  '@trytilde/contracts@0.0.19':
+    resolution: {integrity: sha512-rLWuXXcmQrcG5FcmxQ2ZR3TPUKP524gTqQsGWFbo/lNDpPpB/s/ecr+drpikoRqWD0V+TBqCmqzmyRR2HEZVvQ==}
 
-  '@trytilde/iac@0.0.17':
-    resolution: {integrity: sha512-C+/NqkkAi2mSYFWui6PEDyJm+B2N2Uhj/FiDO6DkFuYOh9l/hNP4yp8tzLjz33ErtmxrcBoYv+2Unwrz5yF2pg==}
+  '@trytilde/iac@0.0.19':
+    resolution: {integrity: sha512-+RWhzE3OQwDaUYsK8cTp/s3OvJK4VPt4Nm4jrXAUldZ9otxWkbg/4q6nMVQIuREjMiCqzSBz/KAyyPfl981G6A==}
 
-  '@trytilde/sdk-claude-agent-node@0.0.17':
-    resolution: {integrity: sha512-rhwSme3Gfb0i5Aq8gTh6r0Wlmegx3iZAzs3xRwjeUkA06BSFdB0ycTYz0AO3LCcbCkNkyprZIf2CD9pyKIEBqg==}
+  '@trytilde/sdk-claude-agent-node@0.0.19':
+    resolution: {integrity: sha512-gRr++tT/NAsT0W+iprFNEpuPLQTttvUa5zIUVkB6fropYuoJJKbNsEyYKqWTpjl+n8sPB09mMDk4QlHjsQ+kSA==}
     peerDependencies:
       '@anthropic-ai/claude-agent-sdk': ^0.3.337
       '@anthropic-ai/sdk': '>=0.93.0'
       '@modelcontextprotocol/sdk': ^1.29.0
       zod: ^4.0.0
 
-  '@trytilde/sdk-langchain-node@0.0.17':
-    resolution: {integrity: sha512-9zbXqUYxjAtwiXl0sdGFDZap5P+FWF7CKKNqwG43WzbCzZ4gy24a35kCOF4URvimYM5l1vKgZ16r0qe8nwxBxg==}
+  '@trytilde/sdk-langchain-node@0.0.19':
+    resolution: {integrity: sha512-CVu19c+N9yiDCmAA4saXGVmM49w4bBG2GmCrsP6S0kmc8xTzYRtOhZuARZhUfYVQlvnq/fAMmo162HvbiL5FQg==}
     peerDependencies:
       '@langchain/core': ^1.2.11
       langchain: ^1.5.11
 
-  '@trytilde/sdk-mastra-node@0.0.17':
-    resolution: {integrity: sha512-IkSdq/gavLkqztpHRn0L6tZNl9W2UxyUKIVstc1h6hw7Asae4XnNIU6x0j/ILNaTgMVNKB9ZhLpmibZj/j+EYg==}
+  '@trytilde/sdk-mastra-node@0.0.19':
+    resolution: {integrity: sha512-wB/hnvKPgU5W9IQGJJ/qruz5bmXQRvt4y66jQvLCJmeoeVspl/bKwsSoFa0LGfUPec7Q3svzliMELsatpjSiWQ==}
     peerDependencies:
       '@mastra/core': ^1.0.0
       ai: ^6.0.280
 
-  '@trytilde/sdk-openai-agents-node@0.0.17':
-    resolution: {integrity: sha512-Gf8x1lBvi8G0KVU/vgLYSVXv9zFBKbd+JWJuvP4appc1TP8nDPbRsuC70t20Rn8hNxRrORY+gYMX6r7SIF6mlA==}
+  '@trytilde/sdk-openai-agents-node@0.0.19':
+    resolution: {integrity: sha512-k64tW+Kal2QxqlzpbVZWQH5U+cZvcWf4QDp5R5uj6MMnGnybsVKvMBeHdVcsI3xmBMP6uKUUjupOw6z4uA0pOA==}
     peerDependencies:
       '@openai/agents': ^0.18.0
 
-  '@trytilde/sdk-vercel-ai-node@0.0.17':
-    resolution: {integrity: sha512-Q6DfvNyhd6pIlX7DIhvKtrE2uYopBsPgWYQ827mIYQJOyQAaTFtmP1sAqEMOmtyMeZ3IaMCzJPP4W8kerIrcsg==}
+  '@trytilde/sdk-vercel-ai-node@0.0.19':
+    resolution: {integrity: sha512-arqS39zDfEu2Nv5bc2QuW+Z4MkW54upbW2lAZi4nnwQD/t2LQrFCh7ZGeML4iR+CF3ivHkY+xvCEGpPnDuleMQ==}
     peerDependencies:
       ai: ^6.0.280
 
-  '@trytilde/sdk@0.0.17':
-    resolution: {integrity: sha512-5ROY7hS1J1RogexpDSrf8LgFBI43MpNz5DI/7pLtG7C8Xbhghyqf9s74NqbKN1yOp9J8IS78GbcLgNx+VlWHsw==}
+  '@trytilde/sdk@0.0.19':
+    resolution: {integrity: sha512-n2diyJJsDV7cGuu1otIzeHp0YcHrDKeZ7o/HsCRObLrRoTWAWsD2hsgzyagIj0U3/hNwPzAe35OVMS1wxMvX0g==}
     hasBin: true
     peerDependencies:
-      '@trytilde/cli': 0.0.17
+      '@trytilde/cli': 0.0.19
       zod: ^4.6.1
 
   '@types/debug@4.1.13':
@@ -2260,7 +2241,7 @@ snapshots:
 
   '@anthropic-ai/sdk@1.18.0(zod@4.6.7)':
     dependencies:
-      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/api': 1.10.0
       json-schema-to-ts: 3.1.1
       standardwebhooks: 1.3.0
     optionalDependencies:
@@ -2367,12 +2348,12 @@ snapshots:
 
   '@isaacs/ttlcache@2.1.5': {}
 
-  '@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)':
+  '@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)':
     dependencies:
       '@cfworker/json-schema': 4.1.8
       '@standard-schema/spec': 1.1.0
       js-tiktoken: 1.0.21
-      langsmith: 0.14.6(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+      langsmith: 0.14.6(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
       mustache: 4.2.0
       p-queue: 6.6.2
       zod: 4.6.7
@@ -2384,23 +2365,23 @@ snapshots:
       - openai
       - ws
 
-  '@langchain/langgraph-checkpoint@1.2.3(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))':
+  '@langchain/langgraph-checkpoint@1.2.3(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))':
     dependencies:
-      '@langchain/core': 1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+      '@langchain/core': 1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
 
-  '@langchain/langgraph-sdk@1.17.1(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))':
+  '@langchain/langgraph-sdk@1.17.1(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))':
     dependencies:
-      '@langchain/core': 1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+      '@langchain/core': 1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
       '@langchain/protocol': 0.0.21
       '@types/json-schema': 7.0.15
       p-queue: 9.3.5
       p-retry: 7.1.1
 
-  '@langchain/langgraph@1.7.8(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(zod@4.6.7)':
+  '@langchain/langgraph@1.7.8(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(zod@4.6.7)':
     dependencies:
-      '@langchain/core': 1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
-      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))
-      '@langchain/langgraph-sdk': 1.17.1(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))
+      '@langchain/core': 1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))
+      '@langchain/langgraph-sdk': 1.17.1(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))
       '@langchain/protocol': 0.0.21
       '@standard-schema/spec': 1.1.0
       zod: 4.6.7
@@ -2408,9 +2389,9 @@ snapshots:
       - react
       - react-dom
 
-  '@langchain/openai@1.5.13(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(undici@6.29.2)(ws@8.23.2)':
+  '@langchain/openai@1.5.13(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(undici@6.29.2)(ws@8.23.2)':
     dependencies:
-      '@langchain/core': 1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+      '@langchain/core': 1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
       js-tiktoken: 1.0.21
       openai: 7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7)
       zod: 4.6.7
@@ -2429,7 +2410,7 @@ snapshots:
     dependencies:
       '@lukeed/csprng': 1.1.0
 
-  '@mastra/core@1.67.0(@bufbuild/protobuf@2.14.1)(@opentelemetry/api@1.9.1)(ai@6.0.280(zod@4.6.7))(express@5.3.0)(zod@4.6.7)':
+  '@mastra/core@1.67.0(@bufbuild/protobuf@2.14.1)(@opentelemetry/api@1.10.0)(ai@6.0.280(zod@4.6.7))(express@5.3.0)(zod@4.6.7)':
     dependencies:
       '@a2a-js/sdk-v0_3': '@a2a-js/sdk@0.3.14(@bufbuild/protobuf@2.14.1)(express@5.3.0)'
       '@a2a-js/sdk-v1': '@a2a-js/sdk@1.0.1(@bufbuild/protobuf@2.14.1)(express@5.3.0)'
@@ -2458,7 +2439,7 @@ snapshots:
       p-map: 7.1.2
       p-retry: 7.1.1
       picomatch: 4.0.7
-      posthog-node: 5.74.0(@opentelemetry/api@1.9.1)
+      posthog-node: 5.74.0(@opentelemetry/api@1.10.0)
       tokenx: 1.6.0
       ws: 8.23.2
       xxhash-wasm: 1.1.0
@@ -2592,120 +2573,102 @@ snapshots:
       - utf-8-validate
       - ws
 
-  '@opentelemetry/api-logs@0.222.0':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
+  '@opentelemetry/api@1.10.0': {}
 
   '@opentelemetry/api@1.9.1': {}
 
-  '@opentelemetry/context-async-hooks@2.12.0(@opentelemetry/api@1.9.1)':
+  '@opentelemetry/context-async-hooks@3.1.2(@opentelemetry/api@1.10.0)':
     dependencies:
-      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/api': 1.10.0
 
-  '@opentelemetry/core@2.11.0(@opentelemetry/api@1.9.1)':
+  '@opentelemetry/core@2.12.0(@opentelemetry/api@1.10.0)':
     dependencies:
-      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/semantic-conventions': 1.45.0
+    optional: true
+
+  '@opentelemetry/core@3.1.2(@opentelemetry/api@1.10.0)':
+    dependencies:
+      '@opentelemetry/api': 1.10.0
       '@opentelemetry/semantic-conventions': 1.45.0
 
-  '@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1)':
+  '@opentelemetry/exporter-logs-otlp-proto@0.302.0(@opentelemetry/api@1.10.0)':
     dependencies:
-      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/otlp-exporter-base': 0.302.0(@opentelemetry/api@1.10.0)
+      '@opentelemetry/otlp-transformer': 0.302.0(@opentelemetry/api@1.10.0)
+      '@opentelemetry/sdk-logs': 3.1.2(@opentelemetry/api@1.10.0)
+
+  '@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0)':
+    dependencies:
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/otlp-exporter-base': 0.302.0(@opentelemetry/api@1.10.0)
+      '@opentelemetry/otlp-transformer': 0.302.0(@opentelemetry/api@1.10.0)
+      '@opentelemetry/sdk-trace': 3.1.2(@opentelemetry/api@1.10.0)
+
+  '@opentelemetry/otlp-exporter-base@0.302.0(@opentelemetry/api@1.10.0)':
+    dependencies:
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/core': 3.1.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/otlp-transformer': 0.302.0(@opentelemetry/api@1.10.0)
+
+  '@opentelemetry/otlp-transformer@0.302.0(@opentelemetry/api@1.10.0)':
+    dependencies:
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/core': 3.1.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/resources': 3.1.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/sdk-logs': 3.1.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/sdk-metrics': 3.1.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/sdk-trace': 3.1.2(@opentelemetry/api@1.10.0)
+
+  '@opentelemetry/resources@2.12.0(@opentelemetry/api@1.10.0)':
+    dependencies:
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.10.0)
+      '@opentelemetry/semantic-conventions': 1.45.0
+    optional: true
+
+  '@opentelemetry/resources@3.1.2(@opentelemetry/api@1.10.0)':
+    dependencies:
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/core': 3.1.2(@opentelemetry/api@1.10.0)
       '@opentelemetry/semantic-conventions': 1.45.0
 
-  '@opentelemetry/core@2.12.1(@opentelemetry/api@1.9.1)':
+  '@opentelemetry/sdk-logs@3.1.2(@opentelemetry/api@1.10.0)':
     dependencies:
-      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/core': 3.1.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/resources': 3.1.2(@opentelemetry/api@1.10.0)
       '@opentelemetry/semantic-conventions': 1.45.0
 
-  '@opentelemetry/exporter-logs-otlp-proto@0.222.0(@opentelemetry/api@1.9.1)':
+  '@opentelemetry/sdk-metrics@3.1.2(@opentelemetry/api@1.10.0)':
     dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/otlp-exporter-base': 0.222.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/otlp-transformer': 0.222.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-logs': 0.222.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/core': 3.1.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/resources': 3.1.2(@opentelemetry/api@1.10.0)
 
-  '@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1)':
+  '@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0)':
     dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/otlp-exporter-base': 0.222.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/otlp-transformer': 0.222.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-trace': 2.11.0(@opentelemetry/api@1.9.1)
-
-  '@opentelemetry/otlp-exporter-base@0.222.0(@opentelemetry/api@1.9.1)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/otlp-transformer': 0.222.0(@opentelemetry/api@1.9.1)
-
-  '@opentelemetry/otlp-transformer@0.222.0(@opentelemetry/api@1.9.1)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/api-logs': 0.222.0
-      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/resources': 2.11.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-logs': 0.222.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-metrics': 2.11.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-trace': 2.11.0(@opentelemetry/api@1.9.1)
-
-  '@opentelemetry/resources@2.11.0(@opentelemetry/api@1.9.1)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.10.0)
+      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.10.0)
+      '@opentelemetry/sdk-trace': 2.12.0(@opentelemetry/api@1.10.0)
       '@opentelemetry/semantic-conventions': 1.45.0
+    optional: true
 
-  '@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1)':
+  '@opentelemetry/sdk-trace@2.12.0(@opentelemetry/api@1.10.0)':
     dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.10.0)
+      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.10.0)
       '@opentelemetry/semantic-conventions': 1.45.0
+    optional: true
 
-  '@opentelemetry/resources@2.12.1(@opentelemetry/api@1.9.1)':
+  '@opentelemetry/sdk-trace@3.1.2(@opentelemetry/api@1.10.0)':
     dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/core': 2.12.1(@opentelemetry/api@1.9.1)
-      '@opentelemetry/semantic-conventions': 1.45.0
-
-  '@opentelemetry/sdk-logs@0.222.0(@opentelemetry/api@1.9.1)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/api-logs': 0.222.0
-      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/resources': 2.11.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/semantic-conventions': 1.45.0
-
-  '@opentelemetry/sdk-metrics@2.11.0(@opentelemetry/api@1.9.1)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/resources': 2.11.0(@opentelemetry/api@1.9.1)
-
-  '@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-trace': 2.12.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/semantic-conventions': 1.45.0
-
-  '@opentelemetry/sdk-trace-node@2.12.0(@opentelemetry/api@1.9.1)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/context-async-hooks': 2.12.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-trace-base': 2.12.0(@opentelemetry/api@1.9.1)
-
-  '@opentelemetry/sdk-trace@2.11.0(@opentelemetry/api@1.9.1)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/core': 2.11.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/resources': 2.11.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/semantic-conventions': 1.45.0
-
-  '@opentelemetry/sdk-trace@2.12.0(@opentelemetry/api@1.9.1)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/core': 3.1.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/resources': 3.1.2(@opentelemetry/api@1.10.0)
       '@opentelemetry/semantic-conventions': 1.45.0
 
   '@opentelemetry/semantic-conventions@1.45.0': {}
@@ -2733,109 +2696,108 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@trytilde/agent@0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)':
+  '@trytilde/agent@0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)':
     dependencies:
       '@ai-sdk/anthropic': 3.0.146(zod@4.6.7)
       '@ai-sdk/openai': 3.0.112(zod@4.6.7)
-      '@trytilde/iac': 0.0.17
-      '@trytilde/sdk': 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
-      '@trytilde/sdk-vercel-ai-node': 0.0.17(@trytilde/cli@0.0.17)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)
+      '@trytilde/iac': 0.0.19
+      '@trytilde/sdk': 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+      '@trytilde/sdk-vercel-ai-node': 0.0.19(@trytilde/cli@0.0.19)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)
       ai: 6.0.280(zod@4.6.7)
       xlsx: https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz
     transitivePeerDependencies:
       - '@trytilde/cli'
       - zod
 
-  '@trytilde/cli-darwin-arm64@0.0.17':
+  '@trytilde/cli-darwin-arm64@0.0.19':
     optional: true
 
-  '@trytilde/cli-darwin-x64@0.0.17':
+  '@trytilde/cli-darwin-x64@0.0.19':
     optional: true
 
-  '@trytilde/cli-linux-arm64@0.0.17':
+  '@trytilde/cli-linux-arm64@0.0.19':
     optional: true
 
-  '@trytilde/cli-linux-x64@0.0.17':
+  '@trytilde/cli-linux-x64@0.0.19':
     optional: true
 
-  '@trytilde/cli-win32-x64@0.0.17':
+  '@trytilde/cli-win32-x64@0.0.19':
     optional: true
 
-  '@trytilde/cli@0.0.17':
+  '@trytilde/cli@0.0.19':
     optionalDependencies:
-      '@trytilde/cli-darwin-arm64': 0.0.17
-      '@trytilde/cli-darwin-x64': 0.0.17
-      '@trytilde/cli-linux-arm64': 0.0.17
-      '@trytilde/cli-linux-x64': 0.0.17
-      '@trytilde/cli-win32-x64': 0.0.17
+      '@trytilde/cli-darwin-arm64': 0.0.19
+      '@trytilde/cli-darwin-x64': 0.0.19
+      '@trytilde/cli-linux-arm64': 0.0.19
+      '@trytilde/cli-linux-x64': 0.0.19
+      '@trytilde/cli-win32-x64': 0.0.19
 
-  '@trytilde/contracts@0.0.17':
+  '@trytilde/contracts@0.0.19':
     dependencies:
       '@bufbuild/protobuf': 2.14.1
 
-  '@trytilde/iac@0.0.17': {}
+  '@trytilde/iac@0.0.19': {}
 
-  '@trytilde/sdk-claude-agent-node@0.0.17(@anthropic-ai/claude-agent-sdk@0.3.337(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(zod@4.6.7))(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@trytilde/cli@0.0.17)(zod@4.6.7)':
+  '@trytilde/sdk-claude-agent-node@0.0.19(@anthropic-ai/claude-agent-sdk@0.3.337(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(zod@4.6.7))(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@trytilde/cli@0.0.19)(zod@4.6.7)':
     dependencies:
       '@anthropic-ai/claude-agent-sdk': 0.3.337(@anthropic-ai/sdk@1.18.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(zod@4.6.7)
       '@anthropic-ai/sdk': 1.18.0(zod@4.6.7)
       '@modelcontextprotocol/sdk': 1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7)
-      '@trytilde/sdk': 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+      '@trytilde/sdk': 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@trytilde/cli'
 
-  '@trytilde/sdk-langchain-node@0.0.17(a9ea1a8d69c31148c53790d4ed48f5cc)':
+  '@trytilde/sdk-langchain-node@0.0.19(3a740f5588c2d32c59347faea429f2e6)':
     dependencies:
-      '@langchain/core': 1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
-      '@trytilde/sdk': 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
-      langchain: 1.5.11(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+      '@langchain/core': 1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+      '@trytilde/sdk': 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+      langchain: 1.5.11(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
     transitivePeerDependencies:
       - '@trytilde/cli'
       - zod
 
-  '@trytilde/sdk-mastra-node@0.0.17(@mastra/core@1.67.0(@bufbuild/protobuf@2.14.1)(@opentelemetry/api@1.9.1)(ai@6.0.280(zod@4.6.7))(express@5.3.0)(zod@4.6.7))(@trytilde/cli@0.0.17)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)':
+  '@trytilde/sdk-mastra-node@0.0.19(@mastra/core@1.67.0(@bufbuild/protobuf@2.14.1)(@opentelemetry/api@1.10.0)(ai@6.0.280(zod@4.6.7))(express@5.3.0)(zod@4.6.7))(@trytilde/cli@0.0.19)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)':
     dependencies:
-      '@mastra/core': 1.67.0(@bufbuild/protobuf@2.14.1)(@opentelemetry/api@1.9.1)(ai@6.0.280(zod@4.6.7))(express@5.3.0)(zod@4.6.7)
-      '@trytilde/sdk': 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
-      '@trytilde/sdk-vercel-ai-node': 0.0.17(@trytilde/cli@0.0.17)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.67.0(@bufbuild/protobuf@2.14.1)(@opentelemetry/api@1.10.0)(ai@6.0.280(zod@4.6.7))(express@5.3.0)(zod@4.6.7)
+      '@trytilde/sdk': 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
+      '@trytilde/sdk-vercel-ai-node': 0.0.19(@trytilde/cli@0.0.19)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)
       ai: 6.0.280(zod@4.6.7)
     transitivePeerDependencies:
       - '@trytilde/cli'
       - zod
 
-  '@trytilde/sdk-openai-agents-node@0.0.17(@openai/agents@0.18.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(@trytilde/cli@0.0.17)(zod@4.6.7)':
+  '@trytilde/sdk-openai-agents-node@0.0.19(@openai/agents@0.18.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(@trytilde/cli@0.0.19)(zod@4.6.7)':
     dependencies:
       '@openai/agents': 0.18.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7)
-      '@trytilde/sdk': 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+      '@trytilde/sdk': 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
     transitivePeerDependencies:
       - '@trytilde/cli'
       - zod
 
-  '@trytilde/sdk-vercel-ai-node@0.0.17(@trytilde/cli@0.0.17)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)':
+  '@trytilde/sdk-vercel-ai-node@0.0.19(@trytilde/cli@0.0.19)(ai@6.0.280(zod@4.6.7))(zod@4.6.7)':
     dependencies:
-      '@trytilde/sdk': 0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)
+      '@trytilde/sdk': 0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)
       ai: 6.0.280(zod@4.6.7)
     transitivePeerDependencies:
       - '@trytilde/cli'
       - zod
 
-  '@trytilde/sdk@0.0.17(@trytilde/cli@0.0.17)(zod@4.6.7)':
+  '@trytilde/sdk@0.0.19(@trytilde/cli@0.0.19)(zod@4.6.7)':
     dependencies:
       '@bufbuild/protobuf': 2.14.1
       '@connectrpc/connect': 2.2.0(@bufbuild/protobuf@2.14.1)
       '@connectrpc/connect-node': 2.2.0(@bufbuild/protobuf@2.14.1)(@connectrpc/connect@2.2.0(@bufbuild/protobuf@2.14.1))
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/api-logs': 0.222.0
-      '@opentelemetry/core': 2.12.1(@opentelemetry/api@1.9.1)
-      '@opentelemetry/exporter-logs-otlp-proto': 0.222.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/exporter-trace-otlp-proto': 0.222.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/resources': 2.12.1(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-logs': 0.222.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-trace-base': 2.12.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-trace-node': 2.12.0(@opentelemetry/api@1.9.1)
-      '@trytilde/cli': 0.0.17
-      '@trytilde/contracts': 0.0.17
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/context-async-hooks': 3.1.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/core': 3.1.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/exporter-logs-otlp-proto': 0.302.0(@opentelemetry/api@1.10.0)
+      '@opentelemetry/exporter-trace-otlp-proto': 0.302.0(@opentelemetry/api@1.10.0)
+      '@opentelemetry/resources': 3.1.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/sdk-logs': 3.1.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/sdk-trace': 3.1.2(@opentelemetry/api@1.10.0)
+      '@trytilde/cli': 0.0.19
+      '@trytilde/contracts': 0.0.19
       zod: 4.6.7
 
   '@types/debug@4.1.13':
@@ -2876,7 +2838,7 @@ snapshots:
       '@ai-sdk/gateway': 3.0.191(zod@4.6.7)
       '@ai-sdk/provider': 3.0.16
       '@ai-sdk/provider-utils': 4.0.51(zod@4.6.7)
-      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/api': 1.10.0
       zod: 4.6.7
 
   ajv-formats@3.0.1(ajv@8.20.0):
@@ -3247,12 +3209,12 @@ snapshots:
 
   kind-of@6.0.3: {}
 
-  langchain@1.5.11(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2):
+  langchain@1.5.11(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2):
     dependencies:
-      '@langchain/core': 1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
-      '@langchain/langgraph': 1.7.8(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(zod@4.6.7)
-      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))
-      langsmith: 0.14.6(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+      '@langchain/core': 1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+      '@langchain/langgraph': 1.7.8(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(zod@4.6.7)
+      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.2.11(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))
+      langsmith: 0.14.6(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@modelcontextprotocol/sdk'
@@ -3264,14 +3226,14 @@ snapshots:
       - react-dom
       - ws
 
-  langsmith@0.14.6(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.222.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2):
+  langsmith@0.14.6(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.302.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2):
     dependencies:
       p-queue: 6.6.2
     optionalDependencies:
       '@modelcontextprotocol/sdk': 1.32.2(@cfworker/json-schema@4.1.8)(zod@4.6.7)
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/exporter-trace-otlp-proto': 0.222.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-trace-base': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/exporter-trace-otlp-proto': 0.302.0(@opentelemetry/api@1.10.0)
+      '@opentelemetry/sdk-trace-base': 2.12.0(@opentelemetry/api@1.10.0)
       openai: 7.17.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7)
       ws: 8.23.2
 
@@ -3665,11 +3627,11 @@ snapshots:
 
   pkce-challenge@5.0.2: {}
 
-  posthog-node@5.74.0(@opentelemetry/api@1.9.1):
+  posthog-node@5.74.0(@opentelemetry/api@1.10.0):
     dependencies:
       '@posthog/core': 1.73.0
     optionalDependencies:
-      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/api': 1.10.0
 
   pretty-ms@9.3.1:
     dependencies:

@@ -12,7 +12,12 @@ from tools import TOOLS
 
 import tilde
 from tilde_agent import AgentRunContext
-from tilde_crewai import convert_to_crewai_messages, inference_interceptor, with_tilde_tools
+from tilde_crewai import (
+    convert_to_crewai_messages,
+    inference_interceptor,
+    with_tilde_skills,
+    with_tilde_tools,
+)
 
 MODEL = "openai/gpt-5-mini"
 MAX_ITERATIONS = 8
@@ -57,9 +62,9 @@ async def respond(ctx: AgentRunContext) -> None:
         # sandbox tools and `roll_dice`, as CrewAI tools.
         tools = await with_tilde_tools(ctx, TOOLS.tools, options=TOOLS.options)
 
-        # Tilde-hosted skill: skills assigned to the agent in Tilde are in this folder on the
-        # next invocation, with no redeploy.
-        hosted_skills = Path(await ctx.skills.directory())
+        # Tilde-hosted skill: the local skills plus the skills assigned to the agent in Tilde at
+        # the time of this invocation, with no redeploy.
+        skills = await with_tilde_skills(ctx, [LOCAL_SKILLS])
 
         agent = Agent(
             role="Hello CrewAI",
@@ -67,7 +72,7 @@ async def respond(ctx: AgentRunContext) -> None:
             backstory=f"{instructions}\n\n{today}",
             llm=llm,
             tools=tools,
-            skills=[LOCAL_SKILLS, hosted_skills],
+            skills=skills,
             max_iter=MAX_ITERATIONS,
         )
         await agent.kickoff_async(messages)

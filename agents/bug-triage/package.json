@@ -5,8 +5,8 @@
   "license": "MIT",
   "type": "module",
   "dependencies": {
-    "@trytilde/agent": "0.0.17",
-    "@trytilde/iac": "0.0.17"
+    "@trytilde/agent": "0.0.19",
+    "@trytilde/iac": "0.0.19"
   },
   "devDependencies": {
     "@types/node": "24.3.0",

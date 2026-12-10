@@ -7,11 +7,11 @@
   "dependencies": {
     "@langchain/core": "1.2.11",
     "@langchain/openai": "1.5.13",
-    "@opentelemetry/api": "1.9.1",
-    "@trytilde/agent": "0.0.17",
-    "@trytilde/iac": "0.0.17",
-    "@trytilde/sdk": "0.0.17",
-    "@trytilde/sdk-langchain-node": "0.0.17",
+    "@opentelemetry/api": "1.10.0",
+    "@trytilde/agent": "0.0.19",
+    "@trytilde/iac": "0.0.19",
+    "@trytilde/sdk": "0.0.19",
+    "@trytilde/sdk-langchain-node": "0.0.19",
     "langchain": "1.5.11",
     "zod": "4.6.7"
   },
