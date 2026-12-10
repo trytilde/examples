@@ -18,6 +18,9 @@ is an agent written with `defineAgent`, and `tilde deploy` from the root deploys
 | [`inbox-triage`](./agents/inbox-triage) | Labels unread email and drafts replies. A person sends. | A mailbox, such as Gmail |
 | [`web-monitor`](./agents/web-monitor) | Watches web pages such as competitors' pricing, explains each change and writes a weekly digest. | A web scraping tool that can watch pages, such as Firecrawl |
 | [`research-assistant`](./agents/research-assistant) | Answers a research question from the web with a link for every claim, checked in code. | A web search tool, such as Tavily |
+| [`data-analyst`](./agents/data-analyst) | Answers questions about your data with read-only SQL, checked in code, and shows the query. | A SQL database or warehouse, such as Postgres or Snowflake, and a sandbox |
+| [`crm`](./agents/crm) | Keeps the CRM clean: logs emails and meetings, fills empty fields and lists stale deals. It never deletes. | A CRM, such as HubSpot, a mailbox and a calendar |
+| [`call-analysis`](./agents/call-analysis) | Summarises each call from its transcript, logs it in the CRM and posts a short version in chat. | A call recorder, such as Gong or Granola, a CRM and a team chat |
 
 The providers named are the ones the code ships with. Any other works: connect it in Tilde, or
 add its MCP server, then change the connection's `.ref(...)` line in the agent's `src/index.ts`.

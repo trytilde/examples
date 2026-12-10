@@ -1,0 +1,85 @@
+/**
+ * A CRM agent in one file: what Tilde's registry holds for it and how it runs. The folder is the
+ * agent: `prompts/instructions.md` is its system prompt and `skills/` its skills.
+ *
+ * It keeps the CRM clean. Every weekday it logs yesterday's emails and meetings on the right
+ * contacts, fills fields that are empty, and lists the deals that went quiet. It also answers
+ * pipeline questions in chat. It never deletes a record and never overwrites a filled field.
+ *
+ * Connections are referenced, never created: `tilde deploy --dry-run` lists a missing one with a
+ * link that creates it. Rename the references below to your own connections' names.
+ */
+import { defineAgent, serve, tool } from "@trytilde/agent";
+import type { Routine } from "@trytilde/iac";
+import { googleCalendar, googleMail, hubspot } from "@trytilde/iac/connections";
+import { z } from "zod";
+
+/** The CRM: HubSpot's hosted MCP server, connected in Tilde as `hubspot/hubspot`. */
+const crm = hubspot.ref("hubspot");
+/** Where the conversations are: one person's mailbox and calendar. */
+const mail = googleMail.ref("inbox");
+const calendar = googleCalendar.ref("calendar");
+
+/** When a deal counts as stale: days without activity, by how far along it is. Change these. */
+const staleAfterDays = { early: 14, late: 7 };
+
+/**
+ * Stale is arithmetic, so it is code and not the model's guess: the same deal always gets the
+ * same answer.
+ */
+const dealHealth = tool({
+  name: "dealHealth",
+  description:
+    "Say whether an open deal is stale. Call it once per open deal with the dates you read from the CRM; pass null for a date the CRM does not have.",
+  summary: "Checked a deal",
+  input: z.object({
+    today: z.string().describe("Today's date, YYYY-MM-DD"),
+    lastActivity: z.string().nullable().describe("Date of the last email, meeting, call or note, YYYY-MM-DD"),
+    closeDate: z.string().nullable().describe("The deal's expected close date, YYYY-MM-DD"),
+    lateStage: z.boolean().describe("True when a proposal or contract is out"),
+    hasNextStep: z.boolean().describe("True when the deal has a next step or an open task"),
+  }),
+  execute: ({ today, lastActivity, closeDate, lateStage, hasNextStep }) => {
+    const days = (from: string) => Math.floor((Date.parse(today) - Date.parse(from)) / 86_400_000);
+    const quietDays = lastActivity ? days(lastActivity) : null;
+    const limit = lateStage ? staleAfterDays.late : staleAfterDays.early;
+    const reasons: string[] = [];
+    if (quietDays === null) reasons.push("no activity is logged");
+    else if (quietDays > limit) reasons.push(`no activity for ${quietDays} days (limit ${limit})`);
+    if (closeDate && days(closeDate) > 0) reasons.push(`close date passed ${days(closeDate)} days ago`);
+    if (!hasNextStep) reasons.push("no next step");
+    return { stale: reasons.length > 0, quietDays, reasons };
+  },
+});
+
+/**
+ * Cron is UTC: weekdays at 06:00.
+ *
+ * Created disabled: turn it on in Tilde, or add `enabled: true` here to have the deploy turn it on.
+ */
+const dailySweep: Routine = {
+  name: "Daily hygiene sweep",
+  cron: "0 6 * * 1-5",
+  threadTitle: "CRM hygiene",
+  prompt: "Run the daily sweep: log yesterday's emails and meetings, fill empty fields, and list the stale deals.",
+};
+
+export const agent = defineAgent({
+  key: "crm",
+  name: "CRM",
+  description: "Keeps the CRM clean: logs emails and meetings, fills empty fields, flags stale deals.",
+  model: "anthropic/claude-sonnet-5.5",
+  maxSteps: 60,
+  capabilities: { threadRead: true, toolsInvoke: "all" },
+  concurrency: "queue",
+  tools: [
+    dealHealth,
+    // HubSpot's tools come from its MCP server, so their names are checked by the deploy, not by TypeScript.
+    crm.untypedTools("search_crm_objects", "get_crm_objects", "get_properties", "search_owners", "manage_crm_objects"),
+    // Reads only: no tool that sends, drafts, labels or changes an event.
+    mail.tools("google_mail_fetch_emails", "google_mail_get_thread"),
+    calendar.tools("google_calendar_get_current_datetime", "google_calendar_list_events"),
+  ],
+  routines: [dailySweep],
+});
+export const handler = serve(agent);
