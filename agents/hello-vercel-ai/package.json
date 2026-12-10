@@ -7,10 +7,10 @@
   "dependencies": {
     "@ai-sdk/openai": "3.0.112",
     "@opentelemetry/api": "1.10.0",
-    "@trytilde/agent": "0.0.19",
-    "@trytilde/iac": "0.0.19",
-    "@trytilde/sdk": "0.0.19",
-    "@trytilde/sdk-vercel-ai-node": "0.0.19",
+    "@trytilde/agent": "0.0.20",
+    "@trytilde/iac": "0.0.20",
+    "@trytilde/sdk": "0.0.20",
+    "@trytilde/sdk-vercel-ai-node": "0.0.20",
     "ai": "6.0.280",
     "zod": "4.6.7"
   },

@@ -4,9 +4,9 @@ version = "0.1.0"
 description = "Hello Pydantic AI: a Pydantic AI agent hosted by Tilde, showing each Tilde primitive once"
 requires-python = ">=3.11"
 dependencies = [
-  "trytilde-agent==0.0.19",
-  "trytilde==0.0.19",
-  "trytilde-pydantic-ai==0.0.19",
+  "trytilde-agent==0.0.20",
+  "trytilde==0.0.20",
+  "trytilde-pydantic-ai==0.0.20",
   "pydantic-ai-slim[openai]>=2.80,<3",
   "opentelemetry-api",
 ]

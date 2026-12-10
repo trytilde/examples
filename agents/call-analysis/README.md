@@ -13,8 +13,8 @@ Every hour on weekdays, or when you ask, it will:
 
 | | |
 |---|---|
-| A call recorder, such as Gong, Granola or Zoom | The code uses a Granola connection named `calls` |
-| A CRM, such as HubSpot or Salesforce | The code uses a HubSpot connection named `hubspot` |
+| A call recorder, such as Gong, Granola or Zoom | The code uses a Granola connection named `calls`, of type `api_key` |
+| A CRM, such as HubSpot or Salesforce | The code uses a HubSpot connection named `hubspot`, of type `private_app` |
 | A team chat, such as Slack | The code uses a Slack connection named `calls`, of type `slack_app` |
 
 Any other provider works. Connect it in Tilde, or add its MCP server. Then change the connection's `.ref(...)` line in `src/index.ts`, and the tool names beside it to the ones your provider offers. Gong is not in the catalog: add its MCP server.

@@ -108,9 +108,8 @@ export const agent = defineAgent({
   concurrency: "queue",
   tools: [
     scoreLead,
-    // Built-in HubSpot tools. `@trytilde/iac` types them from 0.0.16 (`crm.tools(...)`); this repo
-    // pins an older version, so the deploy checks the names.
-    crm.untypedTools("search_records", "get_record", "create_record", "update_record", "add_note", "list_owners"),
+    // Built-in HubSpot tools. TypeScript checks the names: a typo does not compile.
+    crm.tools("search_records", "get_record", "create_record", "update_record", "add_note", "list_owners"),
     web.tools("search", "extract"),
   ],
   routines: [qualifyNewContact, followUp],

@@ -13,10 +13,10 @@ import { defineAgent, serve } from "@trytilde/agent";
 import type { Routine } from "@trytilde/iac";
 import { granola, hubspot, slack } from "@trytilde/iac/connections";
 
-/** The call recorder: Granola's hosted MCP server, connected in Tilde as `granola/calls`. */
-const recorder = granola.ref("calls");
-/** The CRM: HubSpot's hosted MCP server, connected in Tilde as `hubspot/hubspot`. */
-const crm = hubspot.ref("hubspot");
+/** The call recorder: Granola's built-in tools, connected in Tilde as `granola/calls` (type `api_key`). */
+const recorder = granola.ref("calls", { type: "api_key" });
+/** The CRM: HubSpot's built-in tools, connected in Tilde as `hubspot/hubspot` (type `private_app`). */
+const crm = hubspot.ref("hubspot", { type: "private_app" });
 /** The team chat, connected in Tilde as `slack/calls`. */
 const chat = slack.ref("calls", { type: "slack_app" });
 
@@ -24,7 +24,7 @@ const chat = slack.ref("calls", { type: "slack_app" });
 const summaryChannel = "C0123456789";
 
 /**
- * The recorder sends no signal, so the agent polls. Cron is UTC: on the hour, 08:00 to 18:00,
+ * The agent polls, so it works on every Granola plan. Cron is UTC: on the hour, 08:00 to 18:00,
  * on weekdays.
  *
  * Created disabled: turn it on in Tilde, or add `enabled: true` here to have the deploy turn it on.
@@ -45,9 +45,11 @@ export const agent = defineAgent({
   capabilities: { threadRead: true, toolsInvoke: "all" },
   concurrency: "queue",
   tools: [
-    // These tools come from MCP servers, so their names are checked by the deploy, not by TypeScript.
-    recorder.untypedTools("list_meetings", "get_meetings", "get_meeting_transcript"),
-    crm.untypedTools("search_crm_objects", "get_crm_objects", "manage_crm_objects"),
+    // Built-in tools. TypeScript checks the names: a typo does not compile.
+    // Reads only: notes and transcripts.
+    recorder.tools("list_notes", "get_note", "get_transcript"),
+    // Finds the contact and adds one note. No tool that creates, changes or deletes a record.
+    crm.tools("search_records", "get_record", "add_note"),
     chat.tools("slack_post_message"),
   ],
   routines: [newCalls],

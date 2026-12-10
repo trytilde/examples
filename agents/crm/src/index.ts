@@ -101,9 +101,8 @@ export const agent = defineAgent({
   concurrency: "queue",
   tools: [
     dealHealth,
-    // Built-in HubSpot tools, with no delete. `@trytilde/iac` types them from 0.0.16
-    // (`crm.tools(...)`); this repo pins an older version, so the deploy checks the names.
-    crm.untypedTools(
+    // Built-in HubSpot tools, with no delete. TypeScript checks the names: a typo does not compile.
+    crm.tools(
       "search_records",
       "get_record",
       "batch_read_records",
