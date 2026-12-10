@@ -51,6 +51,17 @@ Then try it:
 tilde agent test call-analysis "Analyse my most recent call that has a transcript. Do not post it in chat."
 ```
 
+## See its telemetry
+
+Tilde exports the agent's logs and traces with no setup.
+
+```sh
+tilde traces search call-analysis --since 1h
+tilde logs search call-analysis --since 1h
+```
+
+A trace holds each model call and each tool call. This agent has no code of its own to add spans to.
+
 ## Change
 
 - What the analysis holds: `skills/analyse-a-call/SKILL.md`

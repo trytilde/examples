@@ -48,6 +48,17 @@ Then try it:
 tilde agent test inbox-triage "Triage the unread mail that has no triage label yet."
 ```
 
+## See its telemetry
+
+Tilde exports the agent's logs and traces with no setup.
+
+```sh
+tilde traces search inbox-triage --since 1h
+tilde logs search inbox-triage --since 1h
+```
+
+A trace holds each model call and each tool call. This agent has no code of its own to add spans to.
+
 ## Change
 
 - The labels and when to draft: `prompts/instructions.md`

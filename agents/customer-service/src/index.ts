@@ -8,9 +8,13 @@
  *
  * It needs no connection to run: it answers in its own Tilde chat.
  */
+import { SpanStatusCode, trace } from "@opentelemetry/api";
 import { defineAgent, serve, tool } from "@trytilde/agent";
 import { type ConnectionRef } from "@trytilde/iac";
 import { z } from "zod";
+
+/** OpenTelemetry: Tilde exports the agent's traces and logs with no setup. This names its own spans. */
+const tracer = trace.getTracer("customer-service");
 
 /**
  * Where customers also write to it, beside its own Tilde chat: a channel connection made in
@@ -35,11 +39,22 @@ const escalate = tool({
     summary: z.string().min(10).max(600).describe("What the customer needs, what you already told them and what you could not answer. No passwords or card numbers."),
     urgent: z.boolean().describe("True when the customer cannot use the product at all, was charged wrongly, or it is a safety or legal matter"),
   }),
-  execute: async ({ reason, summary, urgent }, ctx) => {
-    const task = await ctx.tasks.create({ title: `${urgent ? "Urgent: " : ""}Needs a person (${reason.replaceAll("_", " ")})` });
-    await ctx.tasks.update({ id: task.id, status: "blocked", blockedReason: summary });
-    return { escalated: true, task: task.id, tellTheCustomer: urgent ? "A person from the team will pick this up as a priority." : "A person from the team will follow up here." };
-  },
+  execute: ({ reason, summary, urgent }, ctx) =>
+    // A span per handover, with why. The summary stays out of it: it is the customer's words.
+    tracer.startActiveSpan("escalate", async (span) => {
+      span.setAttributes({ "escalation.reason": reason, "escalation.urgent": urgent });
+      try {
+        const task = await ctx.tasks.create({ title: `${urgent ? "Urgent: " : ""}Needs a person (${reason.replaceAll("_", " ")})` });
+        await ctx.tasks.update({ id: task.id, status: "blocked", blockedReason: summary });
+        return { escalated: true, task: task.id, tellTheCustomer: urgent ? "A person from the team will pick this up as a priority." : "A person from the team will follow up here." };
+      } catch (error) {
+        span.recordException(error as Error);
+        span.setStatus({ code: SpanStatusCode.ERROR });
+        throw error;
+      } finally {
+        span.end();
+      }
+    }),
 });
 
 export const agent = defineAgent({

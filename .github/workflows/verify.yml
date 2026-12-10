@@ -20,9 +20,17 @@ jobs:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - uses: astral-sh/setup-uv@v6
+      # The root build reads every agent in agents/, so each Python one needs its environment.
+      - name: Install the Python agents' dependencies
+        run: |
+          for project in agents/*/pyproject.toml; do
+            (cd "$(dirname "$project")" && uv sync)
+          done
       - run: pnpm audit --prod --audit-level high
       - name: Type-check
         run: pnpm exec tsc --noEmit && pnpm -r exec tsc --noEmit
-      # What `tilde deploy` would publish for each agent, contacting no server.
+      # What `tilde deploy` would publish for each agent in agents/, TypeScript and Python,
+      # contacting no server. The agents in not-hosted/ are type-checked above and not built.
       - name: Build every agent
         run: pnpm exec tilde build

@@ -9,10 +9,14 @@
  * Connections are referenced, never created: `tilde deploy --dry-run` lists a missing one with a
  * link that creates it. Rename the references below to your own connections' names.
  */
+import { SpanStatusCode, trace } from "@opentelemetry/api";
 import { defineAgent, serve, tool } from "@trytilde/agent";
 import type { Routine } from "@trytilde/iac";
 import { googleCalendar, googleMail, hubspot } from "@trytilde/iac/connections";
 import { z } from "zod";
+
+/** OpenTelemetry: Tilde exports the agent's traces and logs with no setup. This names its own spans. */
+const tracer = trace.getTracer("crm");
 
 /** The CRM: HubSpot's hosted MCP server, connected in Tilde as `hubspot/hubspot`. */
 const crm = hubspot.ref("hubspot");
@@ -39,17 +43,28 @@ const dealHealth = tool({
     lateStage: z.boolean().describe("True when a proposal or contract is out"),
     hasNextStep: z.boolean().describe("True when the deal has a next step or an open task"),
   }),
-  execute: ({ today, lastActivity, closeDate, lateStage, hasNextStep }) => {
-    const days = (from: string) => Math.floor((Date.parse(today) - Date.parse(from)) / 86_400_000);
-    const quietDays = lastActivity ? days(lastActivity) : null;
-    const limit = lateStage ? staleAfterDays.late : staleAfterDays.early;
-    const reasons: string[] = [];
-    if (quietDays === null) reasons.push("no activity is logged");
-    else if (quietDays > limit) reasons.push(`no activity for ${quietDays} days (limit ${limit})`);
-    if (closeDate && days(closeDate) > 0) reasons.push(`close date passed ${days(closeDate)} days ago`);
-    if (!hasNextStep) reasons.push("no next step");
-    return { stale: reasons.length > 0, quietDays, reasons };
-  },
+  execute: ({ today, lastActivity, closeDate, lateStage, hasNextStep }) =>
+    // A span per deal, so a trace shows which ones came out stale. -1: no activity is logged.
+    tracer.startActiveSpan("dealHealth", (span) => {
+      try {
+        const days = (from: string) => Math.floor((Date.parse(today) - Date.parse(from)) / 86_400_000);
+        const quietDays = lastActivity ? days(lastActivity) : null;
+        const limit = lateStage ? staleAfterDays.late : staleAfterDays.early;
+        const reasons: string[] = [];
+        if (quietDays === null) reasons.push("no activity is logged");
+        else if (quietDays > limit) reasons.push(`no activity for ${quietDays} days (limit ${limit})`);
+        if (closeDate && days(closeDate) > 0) reasons.push(`close date passed ${days(closeDate)} days ago`);
+        if (!hasNextStep) reasons.push("no next step");
+        span.setAttributes({ "deal.stale": reasons.length > 0, "deal.quiet_days": quietDays ?? -1 });
+        return { stale: reasons.length > 0, quietDays, reasons };
+      } catch (error) {
+        span.recordException(error as Error);
+        span.setStatus({ code: SpanStatusCode.ERROR });
+        throw error;
+      } finally {
+        span.end();
+      }
+    }),
 });
 
 /**

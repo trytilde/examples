@@ -37,6 +37,17 @@ Then try it in the agent's chat:
 
 It explains the policy, asks for the order number and hands over.
 
+## See its telemetry
+
+Tilde exports the agent's logs and traces with no setup.
+
+```sh
+tilde traces search customer-service --since 1h
+tilde logs search customer-service --since 1h
+```
+
+Each `escalate` call is an `escalate` span with `escalation.reason` and `escalation.urgent`.
+
 ## Change
 
 - Your policies: `skills/refunds/SKILL.md`. Add one skill per policy.
