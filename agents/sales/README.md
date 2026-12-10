@@ -2,7 +2,7 @@
 
 Qualifies an inbound lead and drafts the reply. It never sends email.
 
-Give it a lead in chat. It will:
+Give it a lead in chat, or let it pick up each new HubSpot contact. It will:
 
 1. Look the person up in your CRM.
 2. Research the company on the web.
@@ -14,7 +14,7 @@ Give it a lead in chat. It will:
 
 | | |
 |---|---|
-| A CRM, such as HubSpot | The code uses a HubSpot connection named `hubspot` |
+| A CRM, such as HubSpot | The code uses a HubSpot connection named `hubspot`, type `private_app` |
 | A web search tool, such as Tavily | The code uses a Tavily connection named `tavily` |
 
 Salesforce or any other CRM works, and so does any other search tool. Connect it in Tilde, or
@@ -49,4 +49,5 @@ Then try it in the agent's chat:
 
 - Your ideal customer: `fit` and `scoreLead` in `src/index.ts`
 - Your voice: `skills/write-the-reply/SKILL.md`
+- New contacts: add the HubSpot webhook (the connection's setup page shows the steps), then turn on the `Qualify new contact` routine
 - Daily follow-ups: turn on the `Follow up` routine in the agent's Routines tab

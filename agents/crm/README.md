@@ -2,7 +2,7 @@
 
 Keeps your CRM clean. It logs emails and meetings, fills empty fields and lists stale deals. It never deletes a record or overwrites a filled field.
 
-Every weekday morning, or when you ask, it will:
+Every weekday morning, for each new HubSpot contact, or when you ask, it will:
 
 1. Read yesterday's emails and meetings.
 2. Add one note per thread or meeting on the right contact.
@@ -13,7 +13,7 @@ Every weekday morning, or when you ask, it will:
 
 | | |
 |---|---|
-| A CRM, such as HubSpot or Salesforce | The code uses a HubSpot connection named `hubspot` |
+| A CRM, such as HubSpot or Salesforce | The code uses a HubSpot connection named `hubspot`, type `private_app` |
 | A mailbox, such as Gmail | The code uses a Google Mail connection named `inbox` |
 | A calendar, such as Google Calendar | The code uses a Google Calendar connection named `calendar` |
 
@@ -34,7 +34,8 @@ Read https://trytilde.ai/docs/new-agent-prompt.md and follow it to build and dep
 Do these once.
 
 1. **Set what stale means.** Change `staleAfterDays` in `src/index.ts`.
-2. **Turn the routine on** once a test sweep logs what you expect: `tilde agent routines crm`, then `tilde agent update-routine <routine-id> --enabled true`.
+2. **Add the HubSpot webhook** for the `New contact` routine: the connection's setup page shows the steps and the webhook URL. Without it, the sweep still runs.
+3. **Turn the routines on** once a test sweep logs what you expect: `tilde agent routines crm`, then `tilde agent update-routine <routine-id> --enabled true`.
 
 ## Run
 
@@ -55,4 +56,4 @@ tilde agent test crm "Run the daily sweep: log yesterday's emails and meetings, 
 
 - The note's format: `skills/log-an-activity/SKILL.md`
 - What stale means: `staleAfterDays` and `dealHealth` in `src/index.ts`
-- When it runs: `cron` of `Daily hygiene sweep` in `src/index.ts` (UTC)
+- When it runs: `cron` of `Daily hygiene sweep` in `src/index.ts` (UTC), and the `hubspot.contact.created` signal of `New contact`
