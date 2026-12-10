@@ -18,7 +18,10 @@ import { z } from "zod";
 /** OpenTelemetry: Tilde exports the agent's traces and logs with no setup. This names its own spans. */
 const tracer = trace.getTracer("crm");
 
-/** The CRM: HubSpot's hosted MCP server, connected in Tilde as `hubspot/hubspot`. */
+/**
+ * The CRM: HubSpot's built-in tools, connected in Tilde as `hubspot/hubspot` (type `private_app`).
+ * With the app's webhook set up, the connection also sends `hubspot.contact.created`.
+ */
 const crm = hubspot.ref("hubspot");
 /** Where the conversations are: one person's mailbox and calendar. */
 const mail = googleMail.ref("inbox");
@@ -79,6 +82,15 @@ const dailySweep: Routine = {
   prompt: "Run the daily sweep: log yesterday's emails and meetings, fill empty fields, and list the stale deals.",
 };
 
+/** A new contact gets its emails and meetings logged and its empty fields filled right away. */
+const newContact: Routine = {
+  name: "New contact",
+  signal: { connection: crm, type: "hubspot.contact.created" },
+  threadTitle: "New contact {{ object_id }}",
+  prompt:
+    "A contact was created in HubSpot: ID {{ object_id }}. Read it with `get_record`, find its emails and meetings of the last 30 days, log each one that has no note yet, and fill its empty fields. Change nothing else.",
+};
+
 export const agent = defineAgent({
   key: "crm",
   name: "CRM",
@@ -89,12 +101,23 @@ export const agent = defineAgent({
   concurrency: "queue",
   tools: [
     dealHealth,
-    // HubSpot's tools come from its MCP server, so their names are checked by the deploy, not by TypeScript.
-    crm.untypedTools("search_crm_objects", "get_crm_objects", "get_properties", "search_owners", "manage_crm_objects"),
+    // Built-in HubSpot tools, with no delete. `@trytilde/iac` types them from 0.0.16
+    // (`crm.tools(...)`); this repo pins an older version, so the deploy checks the names.
+    crm.untypedTools(
+      "search_records",
+      "get_record",
+      "batch_read_records",
+      "list_associations",
+      "list_properties",
+      "list_owners",
+      "update_record",
+      "add_note",
+      "associate_records",
+    ),
     // Reads only: no tool that sends, drafts, labels or changes an event.
     mail.tools("google_mail_fetch_emails", "google_mail_get_thread"),
     calendar.tools("google_calendar_get_current_datetime", "google_calendar_list_events"),
   ],
-  routines: [dailySweep],
+  routines: [dailySweep, newContact],
 });
 export const handler = serve(agent);

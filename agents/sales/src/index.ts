@@ -18,7 +18,10 @@ import { z } from "zod";
 /** OpenTelemetry: Tilde exports the agent's traces and logs with no setup. This names its own spans. */
 const tracer = trace.getTracer("sales");
 
-/** The CRM: HubSpot's hosted MCP server, connected in Tilde as `hubspot/hubspot`. */
+/**
+ * The CRM: HubSpot's built-in tools, connected in Tilde as `hubspot/hubspot` (type `private_app`).
+ * With the app's webhook set up, the connection also sends `hubspot.contact.created`.
+ */
 const crm = hubspot.ref("hubspot");
 /** Web research, connected in Tilde as `tavily/tavily`. */
 const web = tavily.ref("tavily");
@@ -76,9 +79,17 @@ const scoreLead = tool({
 });
 
 /**
- * Created disabled: turn it on in Tilde (the agent's Routines tab) once the agent's replies read
- * the way you want. Add `enabled: true` here to have the deploy turn it on.
+ * Both routines are created disabled: turn them on in Tilde (the agent's Routines tab) once the
+ * agent's replies read the way you want. Add `enabled: true` here to have the deploy turn one on.
  */
+const qualifyNewContact: Routine = {
+  name: "Qualify new contact",
+  signal: { connection: crm, type: "hubspot.contact.created" },
+  threadTitle: "New contact {{ object_id }}",
+  prompt:
+    "A contact was created in HubSpot: ID {{ object_id }}. Read it with `get_record`. If it already has your qualification note, stop. Otherwise qualify it as a new lead and log the result on it. Send nothing.",
+};
+
 const followUp: Routine = {
   name: "Follow up",
   cron: "0 8 * * 1-5",
@@ -97,10 +108,11 @@ export const agent = defineAgent({
   concurrency: "queue",
   tools: [
     scoreLead,
-    // HubSpot's tools come from its MCP server, so their names are checked by the deploy, not by TypeScript.
-    crm.untypedTools("search_crm_objects", "get_crm_objects", "manage_crm_objects", "search_owners"),
+    // Built-in HubSpot tools. `@trytilde/iac` types them from 0.0.16 (`crm.tools(...)`); this repo
+    // pins an older version, so the deploy checks the names.
+    crm.untypedTools("search_records", "get_record", "create_record", "update_record", "add_note", "list_owners"),
     web.tools("search", "extract"),
   ],
-  routines: [followUp],
+  routines: [qualifyNewContact, followUp],
 });
 export const handler = serve(agent);
