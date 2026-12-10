@@ -31,6 +31,6 @@ jobs:
       - name: Type-check
         run: pnpm exec tsc --noEmit && pnpm -r exec tsc --noEmit
       # What `tilde deploy` would publish for each agent in agents/, TypeScript and Python,
-      # contacting no server. The agents in not-hosted/ are type-checked above and not built.
+      # contacting no server. The Claude Agent SDK and CrewAI agents are built as archives.
       - name: Build every agent
         run: pnpm exec tilde build

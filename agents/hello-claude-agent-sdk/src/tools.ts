@@ -4,7 +4,6 @@
 import { tool } from "@anthropic-ai/claude-agent-sdk";
 import { trace } from "@opentelemetry/api";
 import { defineTools } from "@trytilde/sdk";
-import type { ClaudeAgentTool } from "@trytilde/sdk-claude-agent-node";
 import { z } from "zod";
 
 const rollDice = tool(
@@ -27,7 +26,6 @@ const rollDice = tool(
 
 // Bundled tool: `defineTools` publishes it to Tilde, so each call is recorded. The adapter
 // serves it to Claude from the in-process `tilde` MCP server, as `mcp__tilde__roll_dice`.
-// The cast: the adapter's tool type does not yet accept a tool with typed arguments.
-export const bundled = defineTools([rollDice as ClaudeAgentTool], {
+export const bundled = defineTools([rollDice], {
   roll_dice: { summary: "Rolled dice" },
 });

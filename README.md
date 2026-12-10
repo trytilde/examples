@@ -38,11 +38,12 @@ needs no account.
 | [`hello-openai-agents`](./agents/hello-openai-agents) | OpenAI Agents SDK | TypeScript | Yes |
 | [`hello-pydantic-ai`](./agents/hello-pydantic-ai) | Pydantic AI | Python | Yes |
 | [`hello-agno`](./agents/hello-agno) | Agno | Python | Yes |
-| [`hello-crewai`](./not-hosted/hello-crewai) | CrewAI | Python | No: its bundle is about 220 MiB and the limit is 45 MiB |
-| [`hello-claude-agent-sdk`](./not-hosted/hello-claude-agent-sdk) | Claude Agent SDK | TypeScript | No: it needs the Claude Code binary, about 400 MB |
+| [`hello-crewai`](./agents/hello-crewai) | CrewAI | Python | Yes, from an archive |
+| [`hello-claude-agent-sdk`](./agents/hello-claude-agent-sdk) | Claude Agent SDK | TypeScript | Yes, from an archive |
 
-The last two are in `not-hosted/`, so `tilde deploy` and `tilde build` from the root leave them
-out. Read them for the wiring.
+The last two are too large for a zip (45 MiB), so `tilde deploy` publishes each as an archive of
+up to 1 GiB. Their first run after a cold start is slower, because the files are downloaded and
+unpacked first.
 
 The providers named are the ones the code ships with. Any other works: connect it in Tilde, or
 add its MCP server, then change the connection's `.ref(...)` line in the agent's `src/index.ts`.
@@ -77,12 +78,11 @@ agents/<key>/          one Python agent
   agent.py, tools.py   how it runs, and its own tools
   prompts/, skills/    as above
   pyproject.toml       its dependencies; depending on trytilde-agent makes the folder an agent
-not-hosted/<key>/      agents Tilde cannot host today; the root deploy leaves them out
 ```
 
 ## Use it
 
-You need Node.js 22 or newer and pnpm 10. The Python agents also need
+You need Node.js 22.15 or newer and pnpm 10. The Python agents also need
 [uv](https://docs.astral.sh/uv/).
 
 ```sh
