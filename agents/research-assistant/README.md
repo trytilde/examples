@@ -42,6 +42,17 @@ Then try it:
 tilde agent test research-assistant "What changed in the EU AI Act obligations for general-purpose models this year? Give dates."
 ```
 
+## See its telemetry
+
+Tilde exports the agent's logs and traces with no setup.
+
+```sh
+tilde traces search research-assistant --since 1h
+tilde logs search research-assistant --since 1h
+```
+
+Each `sourceCheck` call is a `sourceCheck` span with `sources.claims`, `sources.unsourced` and `sources.distinct_sites`.
+
 ## Change
 
 - The report's format and the sites you trust: `skills/report-format/SKILL.md`

@@ -1,5 +1,8 @@
-# One workspace, one lockfile: every agent is a package in agents/.
+# One workspace, one lockfile: every TypeScript agent is a package in agents/.
 packages:
   - agents/*
 onlyBuiltDependencies:
   - esbuild
+# Mastra's MCP server SDK below 2.3.0 has high-severity advisories.
+overrides:
+  "@modelcontextprotocol/server": ">=2.3.0 <3"

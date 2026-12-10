@@ -1,8 +1,12 @@
+import { SpanStatusCode, trace } from "@opentelemetry/api";
 import { defineAgent, serve, tool } from "@trytilde/agent";
 import { tavily } from "@trytilde/iac/connections";
 import { z } from "zod";
 
 const web = tavily.ref("tavily");
+
+/** OpenTelemetry: Tilde exports the agent's traces and logs with no setup. This names its own spans. */
+const tracer = trace.getTracer("research-assistant");
 
 const sourceCheck = tool({
   name: "sourceCheck",
@@ -11,16 +15,27 @@ const sourceCheck = tool({
   input: z.object({
     claims: z.array(z.object({ claim: z.string(), url: z.string().nullable() })).min(1),
   }),
-  execute: ({ claims }) => {
-    const unsourced = claims.filter((item) => !item.url).map((item) => item.claim);
-    const hosts = new Set(claims.flatMap((item) => (item.url ? [new URL(item.url).hostname] : [])));
-    return {
-      ok: unsourced.length === 0 && hosts.size >= 2,
-      unsourced,
-      distinctSites: hosts.size,
-      advice: hosts.size < 2 ? "Find a second, independent site." : undefined,
-    };
-  },
+  execute: ({ claims }) =>
+    // A span per check. A URL that does not parse throws, and the span records it.
+    tracer.startActiveSpan("sourceCheck", (span) => {
+      try {
+        const unsourced = claims.filter((item) => !item.url).map((item) => item.claim);
+        const hosts = new Set(claims.flatMap((item) => (item.url ? [new URL(item.url).hostname] : [])));
+        span.setAttributes({ "sources.claims": claims.length, "sources.unsourced": unsourced.length, "sources.distinct_sites": hosts.size });
+        return {
+          ok: unsourced.length === 0 && hosts.size >= 2,
+          unsourced,
+          distinctSites: hosts.size,
+          advice: hosts.size < 2 ? "Find a second, independent site." : undefined,
+        };
+      } catch (error) {
+        span.recordException(error as Error);
+        span.setStatus({ code: SpanStatusCode.ERROR });
+        throw error;
+      } finally {
+        span.end();
+      }
+    }),
 });
 
 export const agent = defineAgent({

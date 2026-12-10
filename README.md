@@ -1,7 +1,8 @@
 # Tilde examples
 
 Example agents for [Tilde](https://trytilde.ai), as one Tilde project: every folder in `agents/`
-is an agent written with `defineAgent`, and `tilde deploy` from the root deploys them all.
+is an agent written with `defineAgent` (TypeScript) or `define_agent` (Python), and `tilde deploy`
+from the root deploys them all.
 
 | Agent | What it does | What it needs |
 | --- | --- | --- |
@@ -22,11 +23,35 @@ is an agent written with `defineAgent`, and `tilde deploy` from the root deploys
 | [`crm`](./agents/crm) | Keeps the CRM clean: logs emails and meetings, fills empty fields and lists stale deals. It never deletes. | A CRM, such as HubSpot, a mailbox and a calendar |
 | [`call-analysis`](./agents/call-analysis) | Summarises each call from its transcript, logs it in the CRM and posts a short version in chat. | A call recorder, such as Gong or Granola, a CRM and a team chat |
 
+## Framework hello worlds
+
+One small agent per framework. Each shows every Tilde primitive once: a bundled tool, a
+Tilde-hosted tool, Tilde prompts, a local skill, a Tilde-hosted skill, Tilde inference, a Tilde
+sandbox, a scheduled routine and OpenTelemetry. Each needs a Parallel Search connection, which
+needs no account.
+
+| Agent | Framework | Language | Tilde hosts it |
+| --- | --- | --- | --- |
+| [`hello-vercel-ai`](./agents/hello-vercel-ai) | Vercel AI SDK | TypeScript | Yes |
+| [`hello-mastra`](./agents/hello-mastra) | Mastra | TypeScript | Yes |
+| [`hello-langchain`](./agents/hello-langchain) | LangChain | TypeScript | Yes |
+| [`hello-openai-agents`](./agents/hello-openai-agents) | OpenAI Agents SDK | TypeScript | Yes |
+| [`hello-pydantic-ai`](./agents/hello-pydantic-ai) | Pydantic AI | Python | Yes |
+| [`hello-agno`](./agents/hello-agno) | Agno | Python | Yes |
+| [`hello-crewai`](./agents/hello-crewai) | CrewAI | Python | Yes, from an archive |
+| [`hello-claude-agent-sdk`](./agents/hello-claude-agent-sdk) | Claude Agent SDK | TypeScript | Yes, from an archive |
+
+The last two are too large for a zip (45 MiB), so `tilde deploy` publishes each as an archive of
+up to 1 GiB. Their first run after a cold start is slower, because the files are downloaded and
+unpacked first.
+
 The providers named are the ones the code ships with. Any other works: connect it in Tilde, or
 add its MCP server, then change the connection's `.ref(...)` line in the agent's `src/index.ts`.
 
-All of them run `anthropic/claude-sonnet-5.5` on Tilde Cloud's managed inference, and the sandbox
-is Tilde Cloud's own (Starter plan and up). Each agent's README lists the setup steps the code
+The agents in the first table run `anthropic/claude-sonnet-5.5` on Tilde Cloud's managed
+inference; each hello world names its model in its code. The sandbox is Tilde Cloud's own (Starter
+plan and up). Every agent exports logs and traces to Tilde with no setup, and the ones with code
+of their own add spans: see "See its telemetry" in each README. Each agent's README lists the setup steps the code
 cannot do for you.
 
 ## Build one with your coding agent
@@ -42,17 +67,23 @@ Read https://trytilde.ai/docs/new-agent-prompt.md and follow it to build and dep
 ```
 tilde.config.ts        the project: names the team its agents belong to (optional)
 package.json           the workspace's tools: the Tilde CLI and TypeScript
-pnpm-workspace.yaml    one workspace and one lockfile; every agents/* folder is a package
-agents/<key>/          one agent
+pnpm-workspace.yaml    one workspace and one lockfile; every TypeScript agent is a package
+agents/<key>/          one TypeScript agent
   src/index.ts         the agent: its model, tools, sandbox, routines and channels
   prompts/             instructions.md is its system prompt
   skills/              its skills
   package.json         its dependencies; depending on @trytilde/agent makes the folder an agent
+agents/<key>/          one Python agent
+  main.py              the agent, ending in `handler = serve(agent)`
+  agent.py, tools.py   how it runs, and its own tools
+  prompts/, skills/    as above
+  pyproject.toml       its dependencies; depending on trytilde-agent makes the folder an agent
 ```
 
 ## Use it
 
-You need Node.js 22 or newer and pnpm 10.
+You need Node.js 22.15 or newer and pnpm 10. The Python agents also need
+[uv](https://docs.astral.sh/uv/).
 
 ```sh
 npm install -g @trytilde/cli      # the tilde command
@@ -60,6 +91,7 @@ tilde login                       # approve this machine in the browser
 
 git clone https://github.com/trytilde/examples.git && cd examples
 pnpm install
+(cd agents/hello-pydantic-ai && uv sync)   # once for each Python agent you deploy
 ```
 
 Deploy one agent from its folder:
@@ -78,13 +110,14 @@ tilde deploy
 ```
 
 A missing connection blocks the whole apply, so from the root every agent's connections must
-exist first. Delete the folders of the agents you do not want.
+exist first. Delete the folders of the agents you do not want. The root apply reads the Python
+agents too, so run `uv sync` in each one first, or delete its folder.
 
-Talk to a deployed agent in the terminal (`tilde rex` alone lists your agents), or in its
+Talk to a deployed agent in the terminal (`tilde chat` alone lists your agents), or in its
 Tilde chat:
 
 ```sh
-tilde rex "Sales"
+tilde chat "Sales"
 ```
 
 Check your changes without contacting Tilde:

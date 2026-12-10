@@ -58,6 +58,17 @@ Try it in the agent's chat:
 
 Or comment on a pull request: `@your-app-name review this PR`.
 
+## See its telemetry
+
+Tilde exports the agent's logs and traces with no setup.
+
+```sh
+tilde traces search code-review-bot --since 1h
+tilde logs search code-review-bot --since 1h
+```
+
+A trace holds each model call and each tool call. This agent has no code of its own to add spans to.
+
 ## Change
 
 - What counts as a finding: `prompts/instructions.md`

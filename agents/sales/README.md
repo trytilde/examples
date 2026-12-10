@@ -45,6 +45,17 @@ Then try it in the agent's chat:
 > New lead: Dana Reyes, VP Operations at a 300-person logistics company, wrote "we're replacing
 > our current tool, can we see a demo next week?" dana@example.com
 
+## See its telemetry
+
+Tilde exports the agent's logs and traces with no setup.
+
+```sh
+tilde traces search sales --since 1h
+tilde logs search sales --since 1h
+```
+
+Each `scoreLead` call is a `scoreLead` span with `lead.score` and `lead.tier`.
+
 ## Change
 
 - Your ideal customer: `fit` and `scoreLead` in `src/index.ts`

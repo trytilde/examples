@@ -51,6 +51,17 @@ Then try it:
 tilde agent test data-analyst "How many users signed up last week, by day?"
 ```
 
+## See its telemetry
+
+Tilde exports the agent's logs and traces with no setup.
+
+```sh
+tilde traces search data-analyst --since 1h
+tilde logs search data-analyst --since 1h
+```
+
+Each `checkQuery` call is a `checkQuery` span with `query.ok` and `query.problems`.
+
 ## Change
 
 - Your metric definitions and the weekly digest: `skills/metrics/SKILL.md`

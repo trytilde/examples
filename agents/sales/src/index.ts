@@ -9,10 +9,14 @@
  * Connections are referenced, never created: `tilde deploy --dry-run` lists a missing one with a
  * link that creates it. Rename the references below to your own connections' names.
  */
+import { SpanStatusCode, trace } from "@opentelemetry/api";
 import { defineAgent, serve, tool } from "@trytilde/agent";
 import type { Routine } from "@trytilde/iac";
 import { hubspot, tavily } from "@trytilde/iac/connections";
 import { z } from "zod";
+
+/** OpenTelemetry: Tilde exports the agent's traces and logs with no setup. This names its own spans. */
+const tracer = trace.getTracer("sales");
 
 /**
  * The CRM: HubSpot's built-in tools, connected in Tilde as `hubspot/hubspot` (type `private_app`).
@@ -45,26 +49,33 @@ const scoreLead = tool({
     askedForDemo: z.boolean().describe("Whether their message asks for a demo, pricing or a call"),
     usesCompetitor: z.boolean().describe("Whether they say they use, or are leaving, a competing product"),
   }),
-  execute: ({ employees, industry, title, askedForDemo, usesCompetitor }) => {
-    const reasons: string[] = [];
-    let score = 0;
-    const add = (points: number, reason: string) => {
-      score += points;
-      reasons.push(`+${points} ${reason}`);
-    };
-    if (employees !== null && employees >= fit.employees.min && employees <= fit.employees.max) add(30, `${employees} employees is in range`);
-    if (industry && fit.industries.some((name) => industry.toLowerCase().includes(name))) add(20, `${industry} is a target industry`);
-    if (title && fit.seniorTitles.some((word) => title.toLowerCase().includes(word))) add(20, `${title} can decide`);
-    if (askedForDemo) add(20, "asked for a demo, pricing or a call");
-    if (usesCompetitor) add(10, "uses a competing product");
-    const unknown = [employees === null && "headcount", !industry && "industry", !title && "title"].filter(Boolean);
-    return {
-      score,
-      tier: score >= 70 ? "hot" : score >= 40 ? "warm" : "cold",
-      reasons,
-      unknown,
-    };
-  },
+  execute: ({ employees, industry, title, askedForDemo, usesCompetitor }) =>
+    // A span per score, so a trace shows what each lead got.
+    tracer.startActiveSpan("scoreLead", (span) => {
+      try {
+        const reasons: string[] = [];
+        let score = 0;
+        const add = (points: number, reason: string) => {
+          score += points;
+          reasons.push(`+${points} ${reason}`);
+        };
+        if (employees !== null && employees >= fit.employees.min && employees <= fit.employees.max) add(30, `${employees} employees is in range`);
+        if (industry && fit.industries.some((name) => industry.toLowerCase().includes(name))) add(20, `${industry} is a target industry`);
+        if (title && fit.seniorTitles.some((word) => title.toLowerCase().includes(word))) add(20, `${title} can decide`);
+        if (askedForDemo) add(20, "asked for a demo, pricing or a call");
+        if (usesCompetitor) add(10, "uses a competing product");
+        const unknown = [employees === null && "headcount", !industry && "industry", !title && "title"].filter(Boolean);
+        const tier = score >= 70 ? "hot" : score >= 40 ? "warm" : "cold";
+        span.setAttributes({ "lead.score": score, "lead.tier": tier });
+        return { score, tier, reasons, unknown };
+      } catch (error) {
+        span.recordException(error as Error);
+        span.setStatus({ code: SpanStatusCode.ERROR });
+        throw error;
+      } finally {
+        span.end();
+      }
+    }),
 });
 
 /**
