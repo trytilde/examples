@@ -32,6 +32,8 @@ export const agent = defineAgent({
   name: "Inbox Triage",
   description: "Labels unread email and drafts replies. A person sends.",
   model: "anthropic/claude-sonnet-5.5",
+  // Its own Tilde chat, open to the team. Without this the chat is private and nobody can test it.
+  channels: [{ access: "public" }],
   maxSteps: 40,
   capabilities: { threadRead: true, toolsInvoke: "all" },
   concurrency: "queue",

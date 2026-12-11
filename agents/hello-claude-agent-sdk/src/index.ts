@@ -41,6 +41,8 @@ export const agent = defineAgent({
   description: "A Claude Agent SDK agent that greets, rolls dice, searches the web and runs code.",
   // Tilde inference: a model ID and no `inference` connection is Tilde's managed inference.
   model: MODEL,
+  // Its own Tilde chat, open to the team. Without this the chat is private and nobody can test it.
+  channels: [{ access: "public" }],
   // A custom `run` gets no default capabilities, so they are named.
   capabilities: { threadRead: true, toolsInvoke: "all" },
   concurrency: "queue",
