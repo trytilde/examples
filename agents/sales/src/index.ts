@@ -103,6 +103,8 @@ export const agent = defineAgent({
   name: "Sales",
   description: "Qualifies inbound leads, drafts the reply and logs both in the CRM.",
   model: "anthropic/claude-sonnet-5.5",
+  // Its own Tilde chat, open to the team. Without this the chat is private and nobody can test it.
+  channels: [{ access: "public" }],
   maxSteps: 30,
   capabilities: { threadRead: true, toolsInvoke: "all" },
   concurrency: "queue",

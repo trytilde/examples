@@ -9,5 +9,7 @@ export const agent = defineAgent({
   name: "Hello World",
   description: "The smallest agent: answers in its own Tilde chat.",
   model: "anthropic/claude-sonnet-5.5",
+  // Its own Tilde chat, open to the team. Without this the chat is private and nobody can test it.
+  channels: [{ access: "public" }],
 });
 export const handler = serve(agent);

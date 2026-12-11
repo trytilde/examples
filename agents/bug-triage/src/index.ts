@@ -27,6 +27,8 @@ export const agent = defineAgent({
   name: "Bug Triage",
   description: "Files bug reports from Slack as issues and replies with the link.",
   model: "anthropic/claude-sonnet-5.5",
+  // Its own Tilde chat, open to the team. Without this the chat is private and nobody can test it.
+  channels: [{ access: "public" }],
   maxSteps: 25,
   capabilities: { threadRead: true, toolsInvoke: "all" },
   concurrency: "queue",

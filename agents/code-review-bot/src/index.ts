@@ -79,6 +79,8 @@ export const agent = defineAgent({
   name: "Code Review",
   description: "Reviews pull requests: inline P0-P2 findings and a summary. It never approves or merges.",
   model: "anthropic/claude-sonnet-5.5",
+  // Its own Tilde chat, open to the team. Without this the chat is private and nobody can test it.
+  channels: [{ access: "public" }],
   maxSteps: 60,
   capabilities: { threadRead: true, toolsInvoke: "all" },
   concurrency: "queue",

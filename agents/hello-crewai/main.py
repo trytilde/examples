@@ -42,6 +42,8 @@ agent = define_agent(
     description="Says hello, rolls dice, searches the web and runs code, on CrewAI.",
     # Tilde inference: a model ID and no `inference` connection is Tilde's managed inference.
     model=MODEL,
+    # Its own Tilde chat, open to the team. Without this the chat is private and nobody can test it.
+    channels=[{"access": "public"}],
     capabilities={"thread_read": True, "tools_invoke": "all"},
     concurrency="queue",
     # Tilde-hosted tools: every tool of the Parallel Search connection. Tilde runs them, so the

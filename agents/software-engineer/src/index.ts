@@ -73,6 +73,8 @@ export const agent = defineAgent({
   name: "Software Engineer",
   description: "Fixes bugs Sentry reports: finds the cause, fixes it in a sandbox, opens a pull request.",
   model: "anthropic/claude-sonnet-5.5",
+  // Its own Tilde chat, open to the team. Without this the chat is private and nobody can test it.
+  channels: [{ access: "public" }],
   maxSteps: 150,
   capabilities: { threadRead: true, toolsInvoke: "all" },
   concurrency: "queue",

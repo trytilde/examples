@@ -14,6 +14,8 @@ agent = define_agent(
     description="Says hello, rolls dice, searches the web and runs code. Built with Agno.",
     # Tilde inference: a model ID on Tilde's managed inference, the same one `agent.py` calls.
     model=MODEL,
+    # Its own Tilde chat, open to the team. Without this the chat is private and nobody can test it.
+    channels=[{"access": "public"}],
     capabilities={"thread_read": True, "tools_invoke": "all"},
     concurrency="queue",
     # Tilde-hosted tool: every tool of the Parallel Search connection. Tilde runs them; the

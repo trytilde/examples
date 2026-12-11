@@ -36,6 +36,8 @@ export const agent = defineAgent({
   name: "Release Notes",
   description: "Writes release notes from the pull requests merged since the last release.",
   model: "anthropic/claude-sonnet-5.5",
+  // Its own Tilde chat, open to the team. Without this the chat is private and nobody can test it.
+  channels: [{ access: "public" }],
   maxSteps: 50,
   capabilities: { threadRead: true, toolsInvoke: "all" },
   concurrency: "queue",

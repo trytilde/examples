@@ -43,6 +43,8 @@ export const agent = defineAgent({
   name: "Research Assistant",
   description: "Answers research questions from the web, with a source for every claim.",
   model: "anthropic/claude-sonnet-5.5",
+  // Its own Tilde chat, open to the team. Without this the chat is private and nobody can test it.
+  channels: [{ access: "public" }],
   maxSteps: 40,
   capabilities: { threadRead: true, toolsInvoke: "all" },
   // A follow-up question waits for the report in progress.

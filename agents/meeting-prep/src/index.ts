@@ -18,6 +18,8 @@ export const agent = defineAgent({
   name: "Meeting Prep",
   description: "Researches the people you meet today and writes one brief per meeting.",
   model: "anthropic/claude-sonnet-5.5",
+  // Its own Tilde chat, open to the team. Without this the chat is private and nobody can test it.
+  channels: [{ access: "public" }],
   maxSteps: 40,
   capabilities: { threadRead: true, toolsInvoke: "all" },
   concurrency: "queue",

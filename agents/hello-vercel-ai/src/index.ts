@@ -39,6 +39,8 @@ export const agent = defineAgent({
   description: "Says hello, rolls dice, searches the web and runs code, on the Vercel AI SDK.",
   // Tilde inference: a model ID and no `inference` connection is Tilde's managed inference.
   model: MODEL,
+  // Its own Tilde chat, open to the team. Without this the chat is private and nobody can test it.
+  channels: [{ access: "public" }],
   capabilities: { threadRead: true, toolsInvoke: "all" },
   concurrency: "queue",
   // Tilde-hosted tools: every tool of the Parallel Search connection. Tilde runs them, so the
