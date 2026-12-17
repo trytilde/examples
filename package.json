@@ -9,10 +9,10 @@
     "node": ">=22.15"
   },
   "devDependencies": {
-    "@trytilde/agent": "0.0.20",
-    "@trytilde/cli": "0.0.20",
-    "@trytilde/iac": "0.0.20",
-    "@types/node": "24.3.0",
+    "@trytilde/agent": "0.0.25",
+    "@trytilde/cli": "0.1.0",
+    "@trytilde/iac": "0.0.25",
+    "@types/node": "24.19.5",
     "typescript": "5.9.3"
   }
 }
