@@ -6,13 +6,13 @@
   "type": "module",
   "dependencies": {
     "@opentelemetry/api": "1.10.0",
-    "@trytilde/agent": "0.0.20",
-    "@trytilde/iac": "0.0.20",
+    "@trytilde/agent": "0.0.34",
+    "@trytilde/iac": "0.0.34",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@types/node": "24.3.0",
-    "esbuild": "0.25.12",
+    "@types/node": "24.19.5",
+    "esbuild": "0.28.2",
     "typescript": "5.9.3"
   }
 }
